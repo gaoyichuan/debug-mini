@@ -357,7 +357,7 @@
 		(layer "F.Cu")
 		(uuid "050affce-60c3-5593-b64c-76821753097e")
 		(transform
-			(translate 42.2 9.5)
+			(translate 42 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -948,7 +948,7 @@
 		(layer "F.Cu")
 		(uuid "06cf0454-7b98-524b-b6c4-eef1b7b69f70")
 		(transform
-			(translate 34.4 12.1)
+			(translate 37.4 12.1)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1315,7 +1315,7 @@
 		(layer "F.Cu")
 		(uuid "09017903-e927-513a-9ce9-f477a2f33f0e")
 		(transform
-			(translate 53.8 16.8)
+			(translate 53.8 16.6)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -1505,7 +1505,7 @@
 		(layer "F.Cu")
 		(uuid "094e9403-3914-5b52-a32b-0dbd8f9ac5c6")
 		(transform
-			(translate 28.5 44.3)
+			(translate 28.5 45.3)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -1695,7 +1695,7 @@
 		(layer "F.Cu")
 		(uuid "0ad9c104-7df0-57f9-aa03-119f19eab976")
 		(transform
-			(translate 34.4 10.8)
+			(translate 37.4 10.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1885,7 +1885,7 @@
 		(layer "F.Cu")
 		(uuid "0e7249be-e052-5a40-be54-d2f9988694b9")
 		(transform
-			(translate 29 21.8)
+			(translate 29 22.8)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -2075,14 +2075,14 @@
 		(layer "F.Cu")
 		(uuid "121b586e-56e7-53c1-af94-c9b54b0967c6")
 		(transform
-			(translate 31.5 10.6)
+			(translate 34.6 10.6)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "https://www.ti.com/lit/ds/symlink/tps62933.pdf")
 		(tags "SOT-583-8")
 		(property "Reference" "U4"
-			(at 0 -2.2 0)
+			(at 0.4 -2.4 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "f0167ac4-5c70-43c2-b60c-1d0f74c31e43")
@@ -3390,7 +3390,7 @@
 		(layer "F.Cu")
 		(uuid "16de76ef-dd45-5eab-846b-4f58634ab2a0")
 		(transform
-			(translate 36.5 6.6)
+			(translate 36.5 6.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -3580,14 +3580,14 @@
 		(layer "F.Cu")
 		(uuid "19e29411-9da6-5803-b42e-4ded7da500be")
 		(transform
-			(translate 13.4 18.2)
+			(translate 26.2 12.8)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Inductor, Changjiang, FNR4020S, 4.0x4.0x2.0mm, (https://datasheet.lcsc.com/lcsc/1806131217_cjiang-Changjiang-Microelectronics-Tech-FNR5040S3R3NT_C167960.pdf)")
 		(tags "wirewound power shielded")
 		(property "Reference" "L2"
-			(at 0 -2.95 0)
+			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "36cfdf74-eebe-4be8-a198-baa6523ce4fa")
 			(effects
@@ -3890,7 +3890,7 @@
 		(layer "F.Cu")
 		(uuid "1b2f40db-7bc8-5ff8-8ec6-3d6b5875edef")
 		(transform
-			(translate 42.2 23.8)
+			(translate 43 24.4)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -4080,7 +4080,7 @@
 		(layer "F.Cu")
 		(uuid "1ba2aa5a-ea21-5cc6-8cd0-6ef4f9bdf158")
 		(transform
-			(translate 26 44.3)
+			(translate 26 45.3)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -4270,7 +4270,7 @@
 		(layer "F.Cu")
 		(uuid "1d531f84-f2f6-5aa5-88d9-9b617bab7cb5")
 		(transform
-			(translate 26.15 58.3)
+			(translate 26.15 58.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -4460,7 +4460,7 @@
 		(layer "F.Cu")
 		(uuid "1e0cf58a-143f-59a2-83d5-d7b5fa0dc385")
 		(transform
-			(translate 25.2 49.4)
+			(translate 25.2 50.2)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -4856,7 +4856,7 @@
 		(layer "F.Cu")
 		(uuid "203fd821-cbbe-55ba-a465-e54c8c0dce89")
 		(transform
-			(translate 27.6 19.3)
+			(translate 27.6 20.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -5066,7 +5066,7 @@
 		(descr "SHOU HAN MSK13C02 right-angle miniature SP3T SMD slide switch, 9.6x2.8x1.4mm, pin 3=COM, pins 1/2/4=throws, LCSC C2681567 (https://www.lcsc.com/datasheet/lcsc_datasheet_2407161403_SHOU-HAN-MSK13C02_C2681567.pdf)")
 		(tags "switch slide SP3T right-angle horizontal SMD MSK13C02 Shouhan")
 		(property "Reference" "SW2"
-			(at 0 -3.1 0)
+			(at 0 -2.8 0)
 			(layer "F.SilkS")
 			(uuid "b2c3d4e5-2002-4000-8000-000000000001")
 			(effects
@@ -5475,7 +5475,7 @@
 		(layer "F.Cu")
 		(uuid "26810968-81c8-59e4-be69-2ba460e42b76")
 		(transform
-			(translate 13.8 37)
+			(translate 13.8 38)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -5916,7 +5916,7 @@
 		(layer "F.Cu")
 		(uuid "284e1209-846a-5320-8fab-67a6235d1fbb")
 		(transform
-			(translate 19.6 51.4)
+			(translate 19.4 52)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6106,7 +6106,7 @@
 		(layer "F.Cu")
 		(uuid "2881ae9e-1708-512b-b57f-8de508681182")
 		(transform
-			(translate 30.6 13)
+			(translate 33.8 13)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -6486,7 +6486,7 @@
 		(layer "F.Cu")
 		(uuid "2aaf25ec-bd41-5fba-9f5a-64bbc431138d")
 		(transform
-			(translate 6.8 43.6)
+			(translate 6.6 43.8)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -6866,7 +6866,7 @@
 		(layer "F.Cu")
 		(uuid "2dce2cc1-659f-5b2d-8793-69437354c236")
 		(transform
-			(translate 40.5 34)
+			(translate 40.6 35)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -7728,7 +7728,7 @@
 		(layer "F.Cu")
 		(uuid "30843621-5422-514b-8085-fd7d398b6c85")
 		(transform
-			(translate 39.6 11.4)
+			(translate 42 11.4)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -7918,14 +7918,14 @@
 		(layer "F.Cu")
 		(uuid "3167cafc-4443-5c1f-aaaf-4259770e5e9e")
 		(transform
-			(translate 11.8 11.2)
+			(translate 11.5 11.2)
 			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U2"
-			(at 0 -2.7 0)
+			(at 2.4 -2.1 0)
 			(layer "F.SilkS")
 			(uuid "00bf147f-2646-4eda-b51d-89a9e6fb186c")
 			(effects
@@ -8313,7 +8313,7 @@
 		(layer "F.Cu")
 		(uuid "34e9b754-96ab-561d-84ca-57dc2e157f3f")
 		(transform
-			(translate 34.4 52.3)
+			(translate 34.2 53)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -8503,7 +8503,7 @@
 		(layer "F.Cu")
 		(uuid "35331e19-58f3-5891-917d-86aff7bd2dd9")
 		(transform
-			(translate 13.8 42)
+			(translate 13.8 42.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -8693,14 +8693,14 @@
 		(layer "F.Cu")
 		(uuid "36f2b565-c5bb-5066-a58e-a798cd97dd74")
 		(transform
-			(translate 4.8 53.4)
+			(translate 4.8 54)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q2"
-			(at 3 0 0)
+			(at 2.8 0 0)
 			(layer "F.SilkS")
 			(uuid "4ababb96-cd0a-424e-879a-4ec7b07864b3")
 			(effects
@@ -9114,7 +9114,7 @@
 		(layer "F.Cu")
 		(uuid "384d2bc8-da72-5dff-baa5-ac73b8472134")
 		(transform
-			(translate 35.35 58.3)
+			(translate 35.15 58.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -9304,14 +9304,14 @@
 		(layer "F.Cu")
 		(uuid "3bbb3c32-e9a4-51cb-8446-c08d40848d04")
 		(transform
-			(translate 35.2 14.4)
+			(translate 37 15)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R19"
-			(at 0 -2 0)
+			(at 0 -1.8 0)
 			(layer "F.SilkS")
 			(uuid "efdac1c6-c9f1-4ae0-a8cc-a0883b58f611")
 			(effects
@@ -9695,7 +9695,7 @@
 		(layer "F.Cu")
 		(uuid "402c4059-0fa9-5052-92c8-6e694833bbad")
 		(transform
-			(translate 25 7.5)
+			(translate 23.8 6.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -9885,7 +9885,7 @@
 		(layer "F.Cu")
 		(uuid "40dc0878-2f2d-5870-845f-1a20534510cb")
 		(transform
-			(translate 24.4 19.3)
+			(translate 24.4 20.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10075,7 +10075,7 @@
 		(layer "F.Cu")
 		(uuid "413363e5-162d-5883-bb4d-fb3473e0bb7e")
 		(transform
-			(translate 16.4 48.6)
+			(translate 16.4 49.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10265,7 +10265,7 @@
 		(layer "F.Cu")
 		(uuid "41624a4f-28df-5da6-a586-87de147ab7e1")
 		(transform
-			(translate 30.6 8.2)
+			(translate 33.8 8.2)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -10455,7 +10455,7 @@
 		(layer "F.Cu")
 		(uuid "44745d2b-b83c-521f-ab6f-c06c796aed81")
 		(transform
-			(translate 40.8 20)
+			(translate 41.4 21.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10645,7 +10645,7 @@
 		(layer "F.Cu")
 		(uuid "44855859-b655-53dc-8a2d-7937c343e720")
 		(transform
-			(translate 7.2 9.2)
+			(translate 7.2 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10835,7 +10835,7 @@
 		(layer "F.Cu")
 		(uuid "46e375be-8831-5fb6-8df5-d9cc9887b9c6")
 		(transform
-			(translate 35.2 19.2)
+			(translate 37 19.6)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -11262,7 +11262,7 @@
 		(layer "F.Cu")
 		(uuid "48c83401-e417-5326-b51c-ab7118b3e1f3")
 		(transform
-			(translate 6.8 21.4)
+			(translate 20.4 16)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -11452,14 +11452,14 @@
 		(layer "F.Cu")
 		(uuid "49438195-6073-5e0f-b9b9-422fa6df337e")
 		(transform
-			(translate 4.8 48.6)
+			(translate 4.8 49.4)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q1"
-			(at 3 0 0)
+			(at 2.8 0 0)
 			(layer "F.SilkS")
 			(uuid "7ab2d644-8626-41a9-bf26-befdb52683a8")
 			(effects
@@ -11873,7 +11873,7 @@
 		(layer "F.Cu")
 		(uuid "4bc4cbb4-3299-5811-b1c6-276ba205c95d")
 		(transform
-			(translate 40.8 17.2)
+			(translate 41.4 19.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12063,7 +12063,7 @@
 		(layer "F.Cu")
 		(uuid "4dcc2cc9-9726-5fff-b7c9-0dabbba22a0a")
 		(transform
-			(translate 41.5 40.8)
+			(translate 42.4 41.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12253,7 +12253,7 @@
 		(layer "F.Cu")
 		(uuid "4f947d7c-b082-527c-8768-034b0169e846")
 		(transform
-			(translate 36.3 39.4)
+			(translate 36.3 40.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12443,7 +12443,7 @@
 		(layer "F.Cu")
 		(uuid "525bf9be-2dc2-51f2-8fc1-b4cbb22322e6")
 		(transform
-			(translate 40.8 18.6)
+			(translate 41.4 20.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12633,7 +12633,7 @@
 		(layer "F.Cu")
 		(uuid "53d38913-19f0-5cb1-9265-b16fdf8cf808")
 		(transform
-			(translate 12.9 46.6)
+			(translate 12.5 47.4)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -12823,7 +12823,7 @@
 		(layer "F.Cu")
 		(uuid "58083f05-1617-5a0a-b398-406886fd1dd5")
 		(transform
-			(translate 4.8 56.6)
+			(translate 4.8 57.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -13020,7 +13020,7 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D10"
-			(at 0 -2.6 0)
+			(at 0 -2.4 0)
 			(layer "F.SilkS")
 			(uuid "408efe3e-80ce-42c0-8e7b-d96e9edab343")
 			(effects
@@ -13408,7 +13408,7 @@
 		(layer "F.Cu")
 		(uuid "59a3bdb7-53f0-5d82-8efb-66488b4799b6")
 		(transform
-			(translate 25.2 52.3)
+			(translate 25.2 53)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -13598,13 +13598,13 @@
 		(layer "F.Cu")
 		(uuid "5c270173-0416-5df3-8746-204041ec4828")
 		(transform
-			(translate 12.8 24.4)
+			(translate 12.2 25.4)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "SMD3225/4, Crystal, 3.2x2.5mm package, SMD, http://www.txccrystal.com/images/pdf/7m-accuracy.pdf")
 		(property "Reference" "Y1"
-			(at 0 -2.45 0)
+			(at 0 2.8 0)
 			(layer "F.SilkS")
 			(uuid "52c86a24-3ae7-4f28-8d53-5717b8262aad")
 			(effects
@@ -13815,7 +13815,7 @@
 		(layer "F.Cu")
 		(uuid "5cda0f60-98fa-5ef9-a043-26d380c2e02f")
 		(transform
-			(translate 30.75 58.3)
+			(translate 30.65 58.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -14005,7 +14005,7 @@
 		(layer "F.Cu")
 		(uuid "5d1fc267-4ae7-5645-b796-6b98ce406a09")
 		(transform
-			(translate 38.6 17.2)
+			(translate 40.2 17.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -14202,7 +14202,7 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D9"
-			(at 0 -2.6 0)
+			(at 0 -2.4 0)
 			(layer "F.SilkS")
 			(uuid "18478f73-4d96-4f26-8a78-e91503428cdc")
 			(effects
@@ -14590,7 +14590,7 @@
 		(layer "F.Cu")
 		(uuid "64bb5a46-1d0d-587f-a0e5-efce2da2a7bb")
 		(transform
-			(translate 4.2 12)
+			(translate 4.2 12.8)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -14780,7 +14780,7 @@
 		(layer "F.Cu")
 		(uuid "64d9d7e5-306f-5df3-9cc5-c9f311a6c13d")
 		(transform
-			(translate 34.4 9.5)
+			(translate 37.4 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -14970,7 +14970,7 @@
 		(layer "F.Cu")
 		(uuid "650f9dee-824e-59ed-a685-3bad771e7506")
 		(transform
-			(translate 37 9.5)
+			(translate 39.8 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15160,7 +15160,7 @@
 		(layer "F.Cu")
 		(uuid "65a1babc-3880-5497-b7c3-781473dfecc5")
 		(transform
-			(translate 6.8 22.8)
+			(translate 20.4 17.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15350,7 +15350,7 @@
 		(layer "F.Cu")
 		(uuid "65b8f0f3-7175-59ab-b470-bd5d3c48f20b")
 		(transform
-			(translate 44.2 37.5)
+			(translate 44.2 38.4)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -15540,7 +15540,7 @@
 		(layer "F.Cu")
 		(uuid "68c6dfd9-cbba-54fc-9e3c-d14516dcd22d")
 		(transform
-			(translate 16.4 51.4)
+			(translate 16.4 52)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15730,7 +15730,7 @@
 		(layer "F.Cu")
 		(uuid "6b44b61d-7bde-5810-8f2a-1357e6878bde")
 		(transform
-			(translate 4.4 15.6)
+			(translate 21.4 9.5)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -15920,7 +15920,7 @@
 		(layer "F.Cu")
 		(uuid "6cb2d3f3-8d32-5990-9057-8c8cca1ceff6")
 		(transform
-			(translate 11.8 27.6)
+			(translate 11.2 28.6)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -16110,7 +16110,7 @@
 		(layer "F.Cu")
 		(uuid "6cfe216e-f013-518a-a233-dfaf09628b8c")
 		(transform
-			(translate 13.8 43.6)
+			(translate 13.8 44.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16300,7 +16300,7 @@
 		(layer "F.Cu")
 		(uuid "6e78474c-67be-5984-8479-cec13abe10e8")
 		(transform
-			(translate 38.8 40.8)
+			(translate 38.8 41.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16490,7 +16490,7 @@
 		(layer "F.Cu")
 		(uuid "6ff94e87-a0ab-5507-9f8d-4d5fbba5adcc")
 		(transform
-			(translate 17.6 17.4)
+			(translate 26 16.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16680,7 +16680,7 @@
 		(layer "F.Cu")
 		(uuid "74d309f0-f68e-5200-848e-6c241a2640f9")
 		(transform
-			(translate 19.6 50)
+			(translate 19.4 50.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16870,7 +16870,7 @@
 		(layer "F.Cu")
 		(uuid "754260cd-3571-591c-b2d1-8992b70ca2aa")
 		(transform
-			(translate 30.75 46.2)
+			(translate 30.65 47.2)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -17060,7 +17060,7 @@
 		(layer "F.Cu")
 		(uuid "76e450c3-fde5-5f4d-9698-c8de551f433b")
 		(transform
-			(translate 36.3 36.7)
+			(translate 36.3 37.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -17250,7 +17250,7 @@
 		(layer "F.Cu")
 		(uuid "79251b14-ee87-5007-94e2-50aa6ecdf948")
 		(transform
-			(translate 29.8 55.2)
+			(translate 29.7 55.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -17646,14 +17646,14 @@
 		(layer "F.Cu")
 		(uuid "79c32791-188d-5da6-ba8b-95eb2b53af91")
 		(transform
-			(translate 8.6 18.6)
+			(translate 21.4 12.8)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U3"
-			(at 0 -2.4 0)
+			(at 0 -2 0)
 			(layer "F.SilkS")
 			(uuid "903deb1e-6fa6-4091-8aaf-5d6557f5e919")
 			(effects
@@ -18071,7 +18071,7 @@
 		(layer "F.Cu")
 		(uuid "79ce18e6-feb6-5eb0-9426-07e6580b8948")
 		(transform
-			(translate 22.5 6.2)
+			(translate 21.4 6.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18261,8 +18261,8 @@
 		(layer "F.Cu")
 		(uuid "7a0b26f7-4a1d-59a8-b3d5-78f6fb7a2d86")
 		(transform
-			(translate 42.2 29.8)
-			(rotate 180)
+			(translate 45.2 32.4)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -18419,7 +18419,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0 180)
+			(at -0.48 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -18427,7 +18427,7 @@
 			(uuid "482a520c-dbed-4fcf-be67-a39773ac48f6")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0 180)
+			(at 0.48 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -18451,7 +18451,7 @@
 		(layer "F.Cu")
 		(uuid "7a6b2442-ce8d-57b3-abc7-8bc3d491dbed")
 		(transform
-			(translate 36.3 40.8)
+			(translate 36.3 41.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18641,7 +18641,7 @@
 		(layer "F.Cu")
 		(uuid "7c1f68cb-e87c-5247-9c7b-f1e459db6b6e")
 		(transform
-			(translate 7.2 10.6)
+			(translate 7.2 11)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18831,7 +18831,7 @@
 		(layer "F.Cu")
 		(uuid "7d0492f1-6783-5e0d-93e6-f4a5b940eb69")
 		(transform
-			(translate 9.2 21.4)
+			(translate 22.6 16)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -19021,14 +19021,14 @@
 		(layer "F.Cu")
 		(uuid "7e670878-583c-5fac-8234-44831545accb")
 		(transform
-			(translate 46.5 19.6)
+			(translate 47.4 19.4)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "TDK  common-mode choke, 4 Pin (https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_signal_act45b_en.pdf)")
 		(tags "TDK common-mode choke NoLead")
 		(property "Reference" "L3"
-			(at 0 -4.3 0)
+			(at 0 -2.6 0)
 			(layer "F.SilkS")
 			(uuid "3c13a367-469f-4778-b969-e3cfead42837")
 			(effects
@@ -19371,7 +19371,7 @@
 		(layer "F.Cu")
 		(uuid "7f02a413-613f-51ce-ba69-fa32f2aff900")
 		(transform
-			(translate 4.8 45.4)
+			(translate 4.8 46.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -19561,7 +19561,7 @@
 		(layer "F.Cu")
 		(uuid "7f6b489f-810c-5408-a5be-df8f56a858d6")
 		(transform
-			(translate 13.8 31.5)
+			(translate 13.8 32.5)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -20211,8 +20211,8 @@
 		(layer "F.Cu")
 		(uuid "8120df45-61e6-5df6-ac78-0b47d391342a")
 		(transform
-			(translate 14.8 14)
-			(rotate 90)
+			(translate 17.6 11.8)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -20369,7 +20369,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0 90)
+			(at -0.48 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20377,7 +20377,7 @@
 			(uuid "c38a522f-e529-4dcb-98c2-86b7c0620d7b")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0 90)
+			(at 0.48 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20401,7 +20401,7 @@
 		(layer "F.Cu")
 		(uuid "814faf54-a19b-5ba3-920e-768af3823c68")
 		(transform
-			(translate 4.2 7)
+			(translate 4.2 8)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -20591,7 +20591,7 @@
 		(layer "F.Cu")
 		(uuid "818b69ff-a992-54bb-b3d8-488e39e0666b")
 		(transform
-			(translate 9.9 46.6)
+			(translate 9.5 47.4)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -20781,7 +20781,7 @@
 		(layer "F.Cu")
 		(uuid "82b8f7e3-808a-5beb-ba9d-4e27e51d585b")
 		(transform
-			(translate 33 44.3)
+			(translate 32.6 45.3)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -20971,7 +20971,7 @@
 		(layer "F.Cu")
 		(uuid "850db739-4537-5ea8-a6b7-d2cee83a3b3d")
 		(transform
-			(translate 24.4 15.2)
+			(translate 31.6 14.8)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -21412,7 +21412,7 @@
 		(layer "F.Cu")
 		(uuid "88713fc4-1ff7-5fe2-be94-1ebbb77d632b")
 		(transform
-			(translate 36.3 38)
+			(translate 36.3 38.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -21602,7 +21602,7 @@
 		(layer "F.Cu")
 		(uuid "8984995a-94a2-5546-bd37-3e489b89ea44")
 		(transform
-			(translate 17.6 21.6)
+			(translate 22.8 17.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22043,14 +22043,14 @@
 		(layer "F.Cu")
 		(uuid "8e4bfcce-2163-5e79-bd7c-9df067babbc7")
 		(transform
-			(translate 40.5 37.5)
+			(translate 40.6 38.4)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Inductor, Changjiang, FNR3015S, 3.0x3.0x1.5mm, (https://datasheet.lcsc.com/lcsc/1806131217_cjiang-Changjiang-Microelectronics-Tech-FNR5040S3R3NT_C167960.pdf)")
 		(tags "wirewound power shielded")
 		(property "Reference" "L1"
-			(at 3.3 -4.1 0)
+			(at 3.6 -4 0)
 			(layer "F.SilkS")
 			(uuid "4b636e87-d095-40a3-a7de-b01c54645c51")
 			(effects
@@ -22353,7 +22353,7 @@
 		(layer "F.Cu")
 		(uuid "8fed085c-31b9-5340-b210-6c7b11701eef")
 		(transform
-			(translate 22.5 7.5)
+			(translate 21.4 7.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22543,7 +22543,7 @@
 		(layer "F.Cu")
 		(uuid "90de4335-d0f0-5904-9f10-4a95592225e8")
 		(transform
-			(translate 52 27.6)
+			(translate 52.4 27.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22733,7 +22733,7 @@
 		(layer "F.Cu")
 		(uuid "9207d116-1c1f-5d1e-adf4-b9a0b4764d12")
 		(transform
-			(translate 34.4 55.2)
+			(translate 34.2 55.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -23129,7 +23129,7 @@
 		(layer "F.Cu")
 		(uuid "931cfd6b-3a31-551c-9ea6-9c4557c9d674")
 		(transform
-			(translate 41.8 26.8)
+			(translate 48.4 32.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23319,8 +23319,8 @@
 		(layer "F.Cu")
 		(uuid "983b27bf-c878-5b4d-9ae7-5ae69764ed31")
 		(transform
-			(translate 24.2 11.4)
-			(rotate 180)
+			(translate 30.4 7.4)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
@@ -23477,7 +23477,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0 180)
+			(at -0.95 0)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23485,7 +23485,7 @@
 			(uuid "9e089a86-90d3-4597-8375-0510c1eba414")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0 180)
+			(at 0.95 0)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23509,7 +23509,7 @@
 		(layer "F.Cu")
 		(uuid "996dd9cb-dd7f-5780-8ee2-38ab1d026f1f")
 		(transform
-			(translate 17.5 14)
+			(translate 16.6 13.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23699,7 +23699,7 @@
 		(layer "F.Cu")
 		(uuid "9b6850a1-798d-5d17-91b4-544233320015")
 		(transform
-			(translate 39.6 9.5)
+			(translate 39.8 8.1)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23889,7 +23889,7 @@
 		(layer "F.Cu")
 		(uuid "9bd010a7-ac19-58a3-9e8d-8bad8f3e94b1")
 		(transform
-			(translate 21 21.8)
+			(translate 21 22.8)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -24079,7 +24079,7 @@
 		(layer "F.Cu")
 		(uuid "9c2e95bb-cdca-545b-8fd0-23ced01cb4d4")
 		(transform
-			(translate 13.8 27.6)
+			(translate 13.4 28.6)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -24269,7 +24269,7 @@
 		(layer "F.Cu")
 		(uuid "9c33399a-fc0c-5375-a68d-42abea50f4f7")
 		(transform
-			(translate 11.4 46.6)
+			(translate 11 47.4)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -24459,7 +24459,7 @@
 		(layer "F.Cu")
 		(uuid "a06ac22e-61e5-51a5-8d4a-81a9b3e37165")
 		(transform
-			(translate 8.4 46.6)
+			(translate 8 47.4)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -24649,7 +24649,7 @@
 		(layer "F.Cu")
 		(uuid "a4ac885b-ec87-5bb1-8d1f-02b7ca23e127")
 		(transform
-			(translate 17.6 19.8)
+			(translate 26 18.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -24839,8 +24839,8 @@
 		(layer "F.Cu")
 		(uuid "aa207fb9-4e4a-5e36-9d3b-64ffb5e8025f")
 		(transform
-			(translate 5.1 19.2)
-			(rotate 180)
+			(translate 26.6 9.2)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -24997,7 +24997,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0 180)
+			(at -0.51 0)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25005,7 +25005,7 @@
 			(uuid "19ea9e27-83d0-41bc-a046-0fa9319a7da4")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0 180)
+			(at 0.51 0)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25029,7 +25029,7 @@
 		(layer "F.Cu")
 		(uuid "abedd4d2-9714-5471-be08-aaa9a2fb1c15")
 		(transform
-			(translate 10.8 54.6)
+			(translate 10.6 54.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -25424,7 +25424,7 @@
 		(layer "F.Cu")
 		(uuid "ad64a2a7-c61b-58b7-9a04-0b01b8c8da51")
 		(transform
-			(translate 36.3 31.2)
+			(translate 36.3 32.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -25614,7 +25614,7 @@
 		(layer "F.Cu")
 		(uuid "ae4f630c-a1cd-5729-aaab-52f9ae46aef9")
 		(transform
-			(translate 37 11.4)
+			(translate 39.8 11.4)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -27081,7 +27081,7 @@
 		(layer "F.Cu")
 		(uuid "b2c9b9fa-f637-500b-a552-b2bdf143a608")
 		(transform
-			(translate 25 33.2)
+			(translate 25 34.2)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -28304,7 +28304,7 @@
 		(layer "F.Cu")
 		(uuid "b32ce4f5-a24a-5529-8adf-4fbba9910a69")
 		(transform
-			(translate 39.95 58.3)
+			(translate 39.65 58.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -28684,7 +28684,7 @@
 		(layer "F.Cu")
 		(uuid "bfce126d-1936-5212-b494-910795b1b626")
 		(transform
-			(translate 39.95 46.2)
+			(translate 39.65 47.2)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -28874,7 +28874,7 @@
 		(layer "F.Cu")
 		(uuid "bfe4a391-df57-529f-a684-a6130236b172")
 		(transform
-			(translate 19.6 48.6)
+			(translate 19.4 49.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -29064,14 +29064,14 @@
 		(layer "F.Cu")
 		(uuid "c0e65235-07bd-5b56-adc3-9d0a5e9497a9")
 		(transform
-			(translate 10.2 42.4)
+			(translate 10.2 43.2)
 			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "DHVQFN, 16 Pin (JEDEC MO-241/VAB, https://assets.nexperia.com/documents/package-information/SOT763-1.pdf)")
 		(tags "DHVQFN NoLead Nexperia_SOT763-1 Texas_BQB0016A")
 		(property "Reference" "U6"
-			(at -3.8 0 0)
+			(at -3.6 0 0)
 			(layer "F.SilkS")
 			(uuid "aefe0e83-7967-4901-badb-28c59b1ae8a9")
 			(effects
@@ -29666,7 +29666,7 @@
 		(layer "F.Cu")
 		(uuid "c25a9a9b-351d-5396-b33c-1b1c53336a40")
 		(transform
-			(translate 35.35 46.2)
+			(translate 35.15 47.2)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -29856,7 +29856,7 @@
 		(layer "F.Cu")
 		(uuid "c3900de3-390e-54bd-9bf2-b77eb46d5853")
 		(transform
-			(translate 29.8 49.4)
+			(translate 29.7 50.2)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -30252,7 +30252,7 @@
 		(layer "F.Cu")
 		(uuid "c3ab47b8-3602-5bde-aab7-b53e8ffb452c")
 		(transform
-			(translate 54.4 28)
+			(translate 54.4 28.4)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -30693,7 +30693,7 @@
 		(layer "F.Cu")
 		(uuid "cf8c9488-d29e-5123-9336-c39af6630b07")
 		(transform
-			(translate 39 52.3)
+			(translate 38.7 53)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -30883,7 +30883,7 @@
 		(layer "F.Cu")
 		(uuid "cfe3bdbd-6867-54c5-8bf2-da838b164f18")
 		(transform
-			(translate 21 19.3)
+			(translate 21 20.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -31093,7 +31093,7 @@
 		(descr "2x-dip-switch SPST , Piano, row spacing 7.62 mm (300 mils), body size 10.8x6.64mm")
 		(tags "DIP Switch SPST Piano 7.62mm 300mil")
 		(property "Reference" "SW3"
-			(at 3.5 -3.8 0)
+			(at 3.5 -4 0)
 			(layer "F.SilkS")
 			(uuid "36c7b7b7-f06d-400b-8881-0db85d9b72aa")
 			(effects
@@ -31507,7 +31507,7 @@
 		(layer "F.Cu")
 		(uuid "d24058e3-565b-5d67-825c-bdf17415e506")
 		(transform
-			(translate 33.5 6.6)
+			(translate 33.5 6.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -31887,7 +31887,7 @@
 		(layer "F.Cu")
 		(uuid "d86e4487-33b3-5c04-a410-daee3027d44b")
 		(transform
-			(translate 36.8 35)
+			(translate 36.8 35.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -32077,7 +32077,7 @@
 		(layer "F.Cu")
 		(uuid "d9d7d168-65b5-5df0-a2bf-ed9b8932f0be")
 		(transform
-			(translate 28.4 15.2)
+			(translate 31.6 17)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -32267,7 +32267,7 @@
 		(layer "F.Cu")
 		(uuid "db6776f3-b5e7-5e9a-8a90-8c4e1b6fcba6")
 		(transform
-			(translate 39 49.4)
+			(translate 38.7 50.2)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -32663,7 +32663,7 @@
 		(layer "F.Cu")
 		(uuid "ddca243e-8184-5484-81ef-5990ab68bb7f")
 		(transform
-			(translate 25.2 55.2)
+			(translate 25.2 55.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -33059,7 +33059,7 @@
 		(layer "F.Cu")
 		(uuid "de75cb4a-3ed1-56bb-850d-23d2d08fec2a")
 		(transform
-			(translate 26.15 46.2)
+			(translate 26.15 47.2)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -33249,7 +33249,7 @@
 		(layer "F.Cu")
 		(uuid "df272c6f-1bf3-5b70-90e5-d4f144a9eeb6")
 		(transform
-			(translate 17.5 11.8)
+			(translate 15.4 11.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -34400,8 +34400,8 @@
 		(layer "F.Cu")
 		(uuid "e2ab42db-b76a-5fb9-aff6-acd0497b24e7")
 		(transform
-			(translate 5.1 17.65)
-			(rotate 180)
+			(translate 24.6 9.2)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -34558,7 +34558,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0 180)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -34566,7 +34566,7 @@
 			(uuid "94691965-5cfc-44eb-9eea-ea457cd0a673")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0 180)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -34590,7 +34590,7 @@
 		(layer "F.Cu")
 		(uuid "e477ed83-5a1b-5a66-8553-699e1d3903eb")
 		(transform
-			(translate 24.6 21.8)
+			(translate 24.6 22.8)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -34780,14 +34780,14 @@
 		(layer "F.Cu")
 		(uuid "e49db8ad-cce0-5840-bea2-1abf2fe0abbd")
 		(transform
-			(translate 4.3 30)
+			(translate 4.3 29.8)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 1x06, 2.00mm pitch, single row")
 		(tags "Through hole pin header THT 1x06 2.00mm single row")
 		(property "Reference" "J101"
-			(at 0 -2.11 0)
+			(at 0 -2.2 0)
 			(layer "F.SilkS")
 			(uuid "994a27cd-4454-46cb-86c2-7919a5040252")
 			(effects
@@ -35062,7 +35062,7 @@
 		(layer "F.Cu")
 		(uuid "e4baaf02-d78c-5df5-ad0a-4ba184c7f051")
 		(transform
-			(translate 23 21.8)
+			(translate 23 22.8)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -35252,7 +35252,7 @@
 		(layer "F.Cu")
 		(uuid "eceb0168-4426-58a2-9111-1d8fc5879c0c")
 		(transform
-			(translate 34.4 49.4)
+			(translate 34.2 50.2)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -35648,7 +35648,7 @@
 		(layer "F.Cu")
 		(uuid "ecfcdf27-89b5-50c6-9cbd-35a2023637cd")
 		(transform
-			(translate 30.8 19.3)
+			(translate 31 20.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -35838,14 +35838,14 @@
 		(layer "F.Cu")
 		(uuid "f11bae68-978c-532c-8d16-9e85582391f5")
 		(transform
-			(translate 46.5 28.2)
+			(translate 47.4 27.6)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U15"
-			(at -5 0 0)
+			(at -3.6 4.8 0)
 			(layer "F.SilkS")
 			(uuid "0c52518a-d90f-49a6-9a22-9ac874d79af5")
 			(effects
@@ -36426,7 +36426,7 @@
 		(layer "F.Cu")
 		(uuid "f24478b1-b498-5899-aefc-0cb9756e5cd0")
 		(transform
-			(translate 39 55.2)
+			(translate 38.7 55.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -36822,7 +36822,7 @@
 		(layer "F.Cu")
 		(uuid "f395fa1c-1309-5ef6-a691-6929515d8888")
 		(transform
-			(translate 13.6 40.3)
+			(translate 13.6 41.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -37012,7 +37012,7 @@
 		(layer "F.Cu")
 		(uuid "f46cee4b-7ca0-508b-8661-a3c84dbed0c7")
 		(transform
-			(translate 23 44.3)
+			(translate 23 45.3)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -37202,14 +37202,14 @@
 		(layer "F.Cu")
 		(uuid "f4b2e385-1b53-5964-8381-e974dda00dff")
 		(transform
-			(translate 28 10.6)
+			(translate 31.2 10.6)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Inductor, Changjiang, FWP252012P, 2.5x2.0x1.2mm, (https://www.lcsc.com/datasheet/C5179444.pdf)")
 		(tags "cjiang fwp molded power shielded")
 		(property "Reference" "L4"
-			(at 2.2 0 0)
+			(at -2 0 0)
 			(layer "F.SilkS")
 			(uuid "17128459-dcbe-46f0-bdd9-b057e8fb76b4")
 			(effects
@@ -37414,14 +37414,14 @@
 		(layer "F.Cu")
 		(uuid "fa414494-2a90-5e33-9fb7-1478958e8372")
 		(transform
-			(translate 53.2 22)
+			(translate 53.2 21.8)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "MSOP, 8 Pin (https://www.jedec.org/system/files/docs/mo-187F.pdf variant AA)")
 		(tags "MSOP SO")
 		(property "Reference" "U16"
-			(at 0 2.2 0)
+			(at 0 2.4 0)
 			(layer "F.SilkS")
 			(uuid "3cb29aea-f29b-4f01-8492-3da1e6b2849f")
 			(effects
@@ -37825,7 +37825,7 @@
 		(layer "F.Cu")
 		(uuid "fdfc4b47-9e30-5a3f-b0c1-7e678af708de")
 		(transform
-			(translate 16.4 50)
+			(translate 16.4 50.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -38015,14 +38015,14 @@
 		(layer "F.Cu")
 		(uuid "fdfd551e-210f-5b10-8fd0-ca5f2174b714")
 		(transform
-			(translate 17.5 9.6)
+			(translate 16.6 9.6)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Fuse SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "fuse")
 		(property "Reference" "F1"
-			(at 0 -1.83 0)
+			(at 0 -2 0)
 			(layer "F.SilkS")
 			(uuid "c1690fa4-9a07-4516-b835-8f81ac38924b")
 			(effects
@@ -38216,7 +38216,7 @@
 		(layer "F.Cu")
 		(uuid "ff4d517a-bbe2-5274-9498-08ae4bab5774")
 		(transform
-			(translate 29.8 52.3)
+			(translate 29.7 53)
 			(rotate 0)
 			(scale 1 1)
 		)
