@@ -167,8 +167,8 @@
 		(layer "F.Cu")
 		(uuid "03b346f0-598c-5af7-b532-e9013f30e1ae")
 		(transform
-			(translate 119.5 96.75)
-			(rotate 0)
+			(translate 51.2 13.5)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -176,6 +176,7 @@
 		(property "Reference" "R40"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "be37848b-6a21-4022-9140-438b6152995f")
 			(effects
 				(font
@@ -324,7 +325,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -332,7 +333,7 @@
 			(uuid "3168babd-3b25-4a81-9418-386ff48faa44")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -356,7 +357,7 @@
 		(layer "F.Cu")
 		(uuid "050affce-60c3-5593-b64c-76821753097e")
 		(transform
-			(translate 100.5 24.75)
+			(translate 42.4 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -365,6 +366,7 @@
 		(property "Reference" "R46"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "926a0a92-24ab-4699-8a36-5f0619c1c870")
 			(effects
 				(font
@@ -545,19 +547,19 @@
 		(layer "F.Cu")
 		(uuid "0579b772-3727-5738-8ffc-24dafc6dd6b9")
 		(transform
-			(translate 96.5 97.75)
-			(rotate 0)
+			(translate 46.8 54)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
 		(property "Reference" "D6"
-			(at 0 -1.8 0)
+			(at 0 3 0)
 			(layer "F.SilkS")
 			(uuid "0d633bbb-66a5-4529-bad7-cf5f9634e9dd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -906,7 +908,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.8875 -0.65)
+			(at -0.8875 -0.65 270)
 			(size 0.925 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -914,7 +916,7 @@
 			(uuid "3dd84391-db0a-4a3a-969a-101373e49262")
 		)
 		(pad "2" smd roundrect
-			(at -0.8875 0.65)
+			(at -0.8875 0.65 270)
 			(size 0.925 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -922,7 +924,7 @@
 			(uuid "930f66b7-0190-4d2c-a580-9788e8a8a3f1")
 		)
 		(pad "3" smd roundrect
-			(at 0.8875 0)
+			(at 0.8875 0 270)
 			(size 0.925 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -946,7 +948,7 @@
 		(layer "F.Cu")
 		(uuid "06cf0454-7b98-524b-b6c4-eef1b7b69f70")
 		(transform
-			(translate 95.5 24.75)
+			(translate 34.6 12.1)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -955,6 +957,7 @@
 		(property "Reference" "R45"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "20c5613d-0057-4bf0-ae90-4a6cca40e1b7")
 			(effects
 				(font
@@ -1145,6 +1148,7 @@
 		(property "Reference" "TP1"
 			(at 0 -1.998 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c28ddd99-5711-44a3-a273-99758422503e")
 			(effects
 				(font
@@ -1311,7 +1315,7 @@
 		(layer "F.Cu")
 		(uuid "09017903-e927-513a-9ce9-f477a2f33f0e")
 		(transform
-			(translate 85.5 96.75)
+			(translate 53.2 39.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1320,6 +1324,7 @@
 		(property "Reference" "C54"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "03555cc6-4961-47c2-9451-59cf8a28cb4d")
 			(effects
 				(font
@@ -1500,7 +1505,7 @@
 		(layer "F.Cu")
 		(uuid "094e9403-3914-5b52-a32b-0dbd8f9ac5c6")
 		(transform
-			(translate 100.5 38.75)
+			(translate 38.2 39.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1509,6 +1514,7 @@
 		(property "Reference" "C8"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "541c857d-2c3b-47b1-aefe-c2d7f1767f69")
 			(effects
 				(font
@@ -1689,7 +1695,7 @@
 		(layer "F.Cu")
 		(uuid "0ad9c104-7df0-57f9-aa03-119f19eab976")
 		(transform
-			(translate 134.5 14.25)
+			(translate 34.6 10.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1698,6 +1704,7 @@
 		(property "Reference" "R18"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ad2ee65e-4875-4dea-84a5-513dd89c1123")
 			(effects
 				(font
@@ -1878,7 +1885,7 @@
 		(layer "F.Cu")
 		(uuid "0e7249be-e052-5a40-be54-d2f9988694b9")
 		(transform
-			(translate 95.5 44.75)
+			(translate 31.5 42.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1887,6 +1894,7 @@
 		(property "Reference" "C25"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4abb2d5c-a896-4516-bf4e-bb38ff191d8b")
 			(effects
 				(font
@@ -2067,7 +2075,7 @@
 		(layer "F.Cu")
 		(uuid "121b586e-56e7-53c1-af94-c9b54b0967c6")
 		(transform
-			(translate 130.5 25.75)
+			(translate 31.5 10.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -2407,12 +2415,12 @@
 		(descr "Through hole angled pin header, 2x03, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x03 2.54mm double row")
 		(property "Reference" "J4"
-			(at 5.655 7.35 0)
+			(at -2.7 2.54 0)
 			(layer "F.SilkS")
 			(uuid "34d1367b-a09d-4834-8f62-24e635229e19")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -3054,6 +3062,7 @@
 		(property "Reference" "SW1"
 			(at 0 -3.55 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a1b2c3d4-1001-4000-8000-000000000001")
 			(effects
 				(font
@@ -3381,7 +3390,7 @@
 		(layer "F.Cu")
 		(uuid "16de76ef-dd45-5eab-846b-4f58634ab2a0")
 		(transform
-			(translate 90.5 24.75)
+			(translate 36.5 6.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -3390,6 +3399,7 @@
 		(property "Reference" "R44"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "48686cb9-bab8-4889-9995-354517b22779")
 			(effects
 				(font
@@ -3570,7 +3580,7 @@
 		(layer "F.Cu")
 		(uuid "19e29411-9da6-5803-b42e-4ded7da500be")
 		(transform
-			(translate 85 16.5)
+			(translate 13.4 18.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -3880,7 +3890,7 @@
 		(layer "F.Cu")
 		(uuid "1b2f40db-7bc8-5ff8-8ec6-3d6b5875edef")
 		(transform
-			(translate 70.5 96.75)
+			(translate 45.4 33.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -3889,6 +3899,7 @@
 		(property "Reference" "C51"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "bd2dde75-b068-43fb-ba86-b0a0c0b7c6e0")
 			(effects
 				(font
@@ -4069,7 +4080,7 @@
 		(layer "F.Cu")
 		(uuid "1ba2aa5a-ea21-5cc6-8cd0-6ef4f9bdf158")
 		(transform
-			(translate 85.5 44.75)
+			(translate 26 42.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -4078,6 +4089,7 @@
 		(property "Reference" "C23"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "08e30f10-7236-4271-8184-55c523925f77")
 			(effects
 				(font
@@ -4258,7 +4270,7 @@
 		(layer "F.Cu")
 		(uuid "1d531f84-f2f6-5aa5-88d9-9b617bab7cb5")
 		(transform
-			(translate 90.5 66.75)
+			(translate 25.2 56.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -4267,6 +4279,7 @@
 		(property "Reference" "C43"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c42233ca-26ca-4ba9-8720-e77995dac8e6")
 			(effects
 				(font
@@ -4447,8 +4460,8 @@
 		(layer "F.Cu")
 		(uuid "1e0cf58a-143f-59a2-83d5-d7b5fa0dc385")
 		(transform
-			(translate 71.5 86.25)
-			(rotate 0)
+			(translate 25.2 47.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
@@ -4456,6 +4469,7 @@
 		(property "Reference" "U7"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a9af4c54-5f69-49e7-9c5f-96a5a451c15e")
 			(effects
 				(font
@@ -4778,7 +4792,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4786,7 +4800,7 @@
 			(uuid "16f69af5-aefd-40ef-9f24-3952c40aea38")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4794,7 +4808,7 @@
 			(uuid "20a441f7-0416-4f39-943a-9e1c4555504a")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4802,7 +4816,7 @@
 			(uuid "40ca9b2b-6641-4b63-bc7e-0dc8490af35f")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4810,7 +4824,7 @@
 			(uuid "9b0274b6-7a99-45a6-b457-6d632f384d0a")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4818,7 +4832,7 @@
 			(uuid "2f2be64e-f818-4812-88ec-a2b516eb7174")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4842,7 +4856,7 @@
 		(layer "F.Cu")
 		(uuid "203fd821-cbbe-55ba-a465-e54c8c0dce89")
 		(transform
-			(translate 100.5 44.75)
+			(translate 27.4 21.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -4851,6 +4865,7 @@
 		(property "Reference" "FB1"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0c4ef9a3-d7fc-40bb-84fe-1dfb33d8b254")
 			(effects
 				(font
@@ -5051,12 +5066,12 @@
 		(descr "SHOU HAN MSK13C02 right-angle miniature SP3T SMD slide switch, 9.6x2.8x1.4mm, pin 3=COM, pins 1/2/4=throws, LCSC C2681567 (https://www.lcsc.com/datasheet/lcsc_datasheet_2407161403_SHOU-HAN-MSK13C02_C2681567.pdf)")
 		(tags "switch slide SP3T right-angle horizontal SMD MSK13C02 Shouhan")
 		(property "Reference" "SW2"
-			(at 0 -3.5 0)
+			(at 0 -3.1 0)
 			(layer "F.SilkS")
 			(uuid "b2c3d4e5-2002-4000-8000-000000000001")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -5460,8 +5475,8 @@
 		(layer "F.Cu")
 		(uuid "26810968-81c8-59e4-be69-2ba460e42b76")
 		(transform
-			(translate 75.5 44.75)
-			(rotate 0)
+			(translate 15.6 35.6)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -5469,6 +5484,7 @@
 		(property "Reference" "C21"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ab4c7611-94bb-4e4d-bfe8-e47eaf278fc1")
 			(effects
 				(font
@@ -5617,7 +5633,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -5625,7 +5641,7 @@
 			(uuid "772feac3-2731-4738-9fbb-1bb392fa3366")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -5900,7 +5916,7 @@
 		(layer "F.Cu")
 		(uuid "284e1209-846a-5320-8fab-67a6235d1fbb")
 		(transform
-			(translate 85.5 66.75)
+			(translate 19.5 50.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -5909,6 +5925,7 @@
 		(property "Reference" "C42"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "eef773e2-bb34-4280-8e30-e3e6237c119e")
 			(effects
 				(font
@@ -6089,7 +6106,7 @@
 		(layer "F.Cu")
 		(uuid "2881ae9e-1708-512b-b57f-8de508681182")
 		(transform
-			(translate 137.5 6.25)
+			(translate 23.8 12.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6098,6 +6115,7 @@
 		(property "Reference" "C56"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "47316264-3160-40b1-96d2-e6c8d2ce9588")
 			(effects
 				(font
@@ -6278,7 +6296,7 @@
 		(layer "F.Cu")
 		(uuid "28d52335-19d1-5a54-a8d0-49fc7e2ea5a5")
 		(transform
-			(translate 80.5 55.25)
+			(translate 44 60.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6287,6 +6305,7 @@
 		(property "Reference" "R8"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5ee5c84a-8a64-4912-b7f0-ae1a47f85460")
 			(effects
 				(font
@@ -6467,7 +6486,7 @@
 		(layer "F.Cu")
 		(uuid "2aaf25ec-bd41-5fba-9f5a-64bbc431138d")
 		(transform
-			(translate 85.5 74.75)
+			(translate 15.2 41.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6476,6 +6495,7 @@
 		(property "Reference" "R29"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a758f6b9-bc1b-4b76-a35b-72e83be5e7bb")
 			(effects
 				(font
@@ -6656,7 +6676,7 @@
 		(layer "F.Cu")
 		(uuid "2abedf39-08d6-5e61-b553-de5503f7b51b")
 		(transform
-			(translate 70.5 55.25)
+			(translate 31 60.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6665,6 +6685,7 @@
 		(property "Reference" "R6"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d038c8c6-3e01-40e8-b932-db912e45e5b5")
 			(effects
 				(font
@@ -6845,7 +6866,7 @@
 		(layer "F.Cu")
 		(uuid "2dce2cc1-659f-5b2d-8793-69437354c236")
 		(transform
-			(translate 70.5 38.75)
+			(translate 38.2 31.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6854,6 +6875,7 @@
 		(property "Reference" "C2"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5050278b-066a-40cd-a0dd-fe7d6968a371")
 			(effects
 				(font
@@ -7034,19 +7056,19 @@
 		(layer "F.Cu")
 		(uuid "2ddfc859-691d-5437-8967-c2aea960756a")
 		(transform
-			(translate 103.5 97.75)
-			(rotate 0)
+			(translate 53 54.5)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D7"
-			(at 0 -2.4 0)
+			(at 0 -3 0)
 			(layer "F.SilkS")
 			(uuid "8959ca02-890c-49dd-89d7-835a0d2b3795")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -7415,7 +7437,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9375 -0.95)
+			(at -0.9375 -0.95 270)
 			(size 1.475 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7423,7 +7445,7 @@
 			(uuid "c98546e3-48ab-41b0-b925-4300b4af3ad5")
 		)
 		(pad "2" smd roundrect
-			(at -0.9375 0.95)
+			(at -0.9375 0.95 270)
 			(size 1.475 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7431,7 +7453,7 @@
 			(uuid "0479cfdc-ea49-409b-8474-601c43b9ae7a")
 		)
 		(pad "3" smd roundrect
-			(at 0.9375 0)
+			(at 0.9375 0 270)
 			(size 1.475 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7706,7 +7728,7 @@
 		(layer "F.Cu")
 		(uuid "30843621-5422-514b-8085-fd7d398b6c85")
 		(transform
-			(translate 147.5 6.25)
+			(translate 39.8 10.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -7715,6 +7737,7 @@
 		(property "Reference" "C61"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "26c65ab4-b7c2-43c8-bd03-f7dcf2252f30")
 			(effects
 				(font
@@ -7895,19 +7918,19 @@
 		(layer "F.Cu")
 		(uuid "3167cafc-4443-5c1f-aaaf-4259770e5e9e")
 		(transform
-			(translate 116.5 25.75)
-			(rotate 0)
+			(translate 11.8 11.2)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U2"
-			(at 0 -2.4 0)
+			(at 0 -2.7 0)
 			(layer "F.SilkS")
 			(uuid "00bf147f-2646-4eda-b51d-89a9e6fb186c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -8226,7 +8249,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8234,7 +8257,7 @@
 			(uuid "332c63d1-50e6-47f1-aa76-d85036f2661d")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8242,7 +8265,7 @@
 			(uuid "d1e97f08-996a-43bf-a3f3-e0db6a3b48a6")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8250,7 +8273,7 @@
 			(uuid "af0621ce-9cc4-4dce-a277-2a297df5cc2f")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8258,7 +8281,7 @@
 			(uuid "f1d545d6-b030-4a16-a76a-3296896f0ac7")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8266,7 +8289,7 @@
 			(uuid "2201e49b-5e6f-4720-bbd6-d39072044528")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8290,7 +8313,7 @@
 		(layer "F.Cu")
 		(uuid "34e9b754-96ab-561d-84ca-57dc2e157f3f")
 		(transform
-			(translate 130.5 74.75)
+			(translate 34.4 50.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -8299,6 +8322,7 @@
 		(property "Reference" "R38"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "fd253a08-13af-4cfa-9415-dbf9f531ccec")
 			(effects
 				(font
@@ -8479,7 +8503,7 @@
 		(layer "F.Cu")
 		(uuid "35331e19-58f3-5891-917d-86aff7bd2dd9")
 		(transform
-			(translate 80.5 74.75)
+			(translate 15.2 40.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -8488,6 +8512,7 @@
 		(property "Reference" "R28"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "798f7b49-a718-486d-8c24-20e468ee2a24")
 			(effects
 				(font
@@ -8668,19 +8693,19 @@
 		(layer "F.Cu")
 		(uuid "36f2b565-c5bb-5066-a58e-a798cd97dd74")
 		(transform
-			(translate 138.5 67.75)
+			(translate 5.2 52)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q2"
-			(at 0 -2.4 0)
+			(at 3 0 0)
 			(layer "F.SilkS")
 			(uuid "4ababb96-cd0a-424e-879a-4ec7b07864b3")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -9089,7 +9114,7 @@
 		(layer "F.Cu")
 		(uuid "384d2bc8-da72-5dff-baa5-ac73b8472134")
 		(transform
-			(translate 100.5 66.75)
+			(translate 34.4 56.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -9098,6 +9123,7 @@
 		(property "Reference" "C45"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a6d5049a-3e1a-48b4-a767-af4760834332")
 			(effects
 				(font
@@ -9278,19 +9304,19 @@
 		(layer "F.Cu")
 		(uuid "3bbb3c32-e9a4-51cb-8446-c08d40848d04")
 		(transform
-			(translate 140.5 15.25)
+			(translate 35.8 14.6)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R19"
-			(at 0 -1.83 0)
+			(at 0 -2 0)
 			(layer "F.SilkS")
 			(uuid "efdac1c6-c9f1-4ae0-a8cc-a0883b58f611")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -9479,7 +9505,7 @@
 		(layer "F.Cu")
 		(uuid "3e4d0538-3d58-5f18-91b5-c932acc1e9b7")
 		(transform
-			(translate 147.5 44.75)
+			(translate 21.5 60.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -9488,6 +9514,7 @@
 		(property "Reference" "R5"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "51b49179-f233-49cb-9f65-d988620ee19f")
 			(effects
 				(font
@@ -9668,7 +9695,7 @@
 		(layer "F.Cu")
 		(uuid "402c4059-0fa9-5052-92c8-6e694833bbad")
 		(transform
-			(translate 137.5 44.75)
+			(translate 25 7.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -9677,6 +9704,7 @@
 		(property "Reference" "R3"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f746d994-0660-4dbe-ad64-a1d20415ac51")
 			(effects
 				(font
@@ -9857,7 +9885,7 @@
 		(layer "F.Cu")
 		(uuid "40dc0878-2f2d-5870-845f-1a20534510cb")
 		(transform
-			(translate 80.5 38.75)
+			(translate 27.4 19.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -9866,6 +9894,7 @@
 		(property "Reference" "C4"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "de23c7b7-fdc6-4fb2-9d7c-4268812a1d52")
 			(effects
 				(font
@@ -10046,7 +10075,7 @@
 		(layer "F.Cu")
 		(uuid "413363e5-162d-5883-bb4d-fb3473e0bb7e")
 		(transform
-			(translate 100.5 74.75)
+			(translate 16.2 48)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10055,6 +10084,7 @@
 		(property "Reference" "R32"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "93827e9c-b0ac-4ea3-9374-271e6007232b")
 			(effects
 				(font
@@ -10235,8 +10265,8 @@
 		(layer "F.Cu")
 		(uuid "41624a4f-28df-5da6-a586-87de147ab7e1")
 		(transform
-			(translate 142.5 6.25)
-			(rotate 0)
+			(translate 31.5 15)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -10244,6 +10274,7 @@
 		(property "Reference" "C57"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "cf333e7b-85a6-493c-bcb3-6b3591aabde7")
 			(effects
 				(font
@@ -10392,7 +10423,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -10400,7 +10431,7 @@
 			(uuid "6aaaf72f-66b0-4a80-9864-236ff4e1dca4")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -10424,7 +10455,7 @@
 		(layer "F.Cu")
 		(uuid "44745d2b-b83c-521f-ab6f-c06c796aed81")
 		(transform
-			(translate 75.5 24.75)
+			(translate 41.4 20.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10433,6 +10464,7 @@
 		(property "Reference" "R22"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5be33f35-f39a-4433-a27f-868f7b6b9169")
 			(effects
 				(font
@@ -10613,7 +10645,7 @@
 		(layer "F.Cu")
 		(uuid "44855859-b655-53dc-8a2d-7937c343e720")
 		(transform
-			(translate 99.5 14.25)
+			(translate 7.2 9.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10622,6 +10654,7 @@
 		(property "Reference" "R11"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a2fe33f2-a489-4be3-a44b-190675e9175e")
 			(effects
 				(font
@@ -10802,19 +10835,19 @@
 		(layer "F.Cu")
 		(uuid "46e375be-8831-5fb6-8df5-d9cc9887b9c6")
 		(transform
-			(translate 139 27)
-			(rotate 0)
+			(translate 35.8 19.6)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "MSOP, 10 Pin (JEDEC MO-187 variation BA, 0.85mm body thickness, https://www.jedec.org/system/files/docs/mo-187F.pdf)")
 		(tags "MSOP SO TSSOP-10_3x3mm_P0.5mm")
 		(property "Reference" "U5"
-			(at 0 -2.45 0)
+			(at -3.2 0 0)
 			(layer "F.SilkS")
 			(uuid "1216cdeb-779a-4d5d-885c-d92b04ffe7e1")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -11133,7 +11166,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -2.1 -1)
+			(at -2.1 -1 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11141,7 +11174,7 @@
 			(uuid "77c88bfb-e953-4436-9b7c-040e2f047bfe")
 		)
 		(pad "2" smd roundrect
-			(at -2.1 -0.5)
+			(at -2.1 -0.5 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11149,7 +11182,7 @@
 			(uuid "e919cd73-13a7-46e6-b676-cbdc8d9ea1b3")
 		)
 		(pad "3" smd roundrect
-			(at -2.1 0)
+			(at -2.1 0 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11157,7 +11190,7 @@
 			(uuid "e86fc569-8882-4cec-a26a-d42fcd434104")
 		)
 		(pad "4" smd roundrect
-			(at -2.1 0.5)
+			(at -2.1 0.5 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11165,7 +11198,7 @@
 			(uuid "5d68ec2f-ac84-4e39-98b0-784cf6f8da0e")
 		)
 		(pad "5" smd roundrect
-			(at -2.1 1)
+			(at -2.1 1 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11173,7 +11206,7 @@
 			(uuid "9c9d3355-221c-4ebe-b486-b4fdc99ea61c")
 		)
 		(pad "6" smd roundrect
-			(at 2.1 1)
+			(at 2.1 1 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11181,7 +11214,7 @@
 			(uuid "e9b09e2a-4ec0-4520-b853-196e0a226a93")
 		)
 		(pad "7" smd roundrect
-			(at 2.1 0.5)
+			(at 2.1 0.5 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11189,7 +11222,7 @@
 			(uuid "b0d5fce9-faf3-4760-a60a-16b505651cec")
 		)
 		(pad "8" smd roundrect
-			(at 2.1 0)
+			(at 2.1 0 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11197,7 +11230,7 @@
 			(uuid "aaba97fa-6ab0-487f-a351-0781563ec017")
 		)
 		(pad "9" smd roundrect
-			(at 2.1 -0.5)
+			(at 2.1 -0.5 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11205,7 +11238,7 @@
 			(uuid "44fcd348-aa5c-423c-a173-a66d6a44738a")
 		)
 		(pad "10" smd roundrect
-			(at 2.1 -1)
+			(at 2.1 -1 90)
 			(size 1.5 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11229,7 +11262,7 @@
 		(layer "F.Cu")
 		(uuid "48c83401-e417-5326-b51c-ab7118b3e1f3")
 		(transform
-			(translate 119.5 14.25)
+			(translate 8.4 15.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -11238,6 +11271,7 @@
 		(property "Reference" "R15"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "de515dea-b017-4a63-8f5e-893ba07097bc")
 			(effects
 				(font
@@ -11418,19 +11452,19 @@
 		(layer "F.Cu")
 		(uuid "49438195-6073-5e0f-b9b9-422fa6df337e")
 		(transform
-			(translate 131.5 67.75)
+			(translate 5.2 47.2)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q1"
-			(at 0 -2.4 0)
+			(at 3 0 0)
 			(layer "F.SilkS")
 			(uuid "7ab2d644-8626-41a9-bf26-befdb52683a8")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -11839,7 +11873,7 @@
 		(layer "F.Cu")
 		(uuid "4bc4cbb4-3299-5811-b1c6-276ba205c95d")
 		(transform
-			(translate 146.5 14.25)
+			(translate 41.4 17.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -11848,6 +11882,7 @@
 		(property "Reference" "R20"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5ce464ef-7bbd-4aa1-a5fe-0d032423f231")
 			(effects
 				(font
@@ -12028,7 +12063,7 @@
 		(layer "F.Cu")
 		(uuid "4dcc2cc9-9726-5fff-b7c9-0dabbba22a0a")
 		(transform
-			(translate 90.5 38.75)
+			(translate 38.2 37.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12037,6 +12072,7 @@
 		(property "Reference" "C6"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "990b8e2f-440b-463a-a996-8b872fc1bbc1")
 			(effects
 				(font
@@ -12217,7 +12253,7 @@
 		(layer "F.Cu")
 		(uuid "4f947d7c-b082-527c-8768-034b0169e846")
 		(transform
-			(translate 145.5 38.75)
+			(translate 37.2 42.9)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12226,6 +12262,7 @@
 		(property "Reference" "C19"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4cd03036-bfbb-4794-9279-9c9a4a797474")
 			(effects
 				(font
@@ -12406,7 +12443,7 @@
 		(layer "F.Cu")
 		(uuid "525bf9be-2dc2-51f2-8fc1-b4cbb22322e6")
 		(transform
-			(translate 70.5 24.75)
+			(translate 41.4 18.9)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12415,6 +12452,7 @@
 		(property "Reference" "R21"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "646ccabb-db70-4ee7-879a-a08671eda68a")
 			(effects
 				(font
@@ -12595,8 +12633,8 @@
 		(layer "F.Cu")
 		(uuid "53d38913-19f0-5cb1-9265-b16fdf8cf808")
 		(transform
-			(translate 75.5 74.75)
-			(rotate 0)
+			(translate 13.3 45.2)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -12604,6 +12642,7 @@
 		(property "Reference" "R27"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "beb51409-9c97-4f56-a065-4b8178cb699b")
 			(effects
 				(font
@@ -12752,7 +12791,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -12760,7 +12799,7 @@
 			(uuid "297833b3-45a8-4db9-8081-4731552b21bd")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -12784,7 +12823,7 @@
 		(layer "F.Cu")
 		(uuid "58083f05-1617-5a0a-b398-406886fd1dd5")
 		(transform
-			(translate 95.5 74.75)
+			(translate 5.2 55.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12793,6 +12832,7 @@
 		(property "Reference" "R31"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0cfdfba4-fcc2-477f-8c7b-1f9de449c66f")
 			(effects
 				(font
@@ -12973,19 +13013,19 @@
 		(layer "F.Cu")
 		(uuid "599d053f-bae8-5531-83df-34a5f9a158ce")
 		(transform
-			(translate 85.5 111.75)
+			(translate 35.5 59.6)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D10"
-			(at 0 -2.4 0)
+			(at 0 2.2 0)
 			(layer "F.SilkS")
 			(uuid "408efe3e-80ce-42c0-8e7b-d96e9edab343")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -13368,7 +13408,7 @@
 		(layer "F.Cu")
 		(uuid "59a3bdb7-53f0-5d82-8efb-66488b4799b6")
 		(transform
-			(translate 120.5 74.75)
+			(translate 25.2 50.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -13377,6 +13417,7 @@
 		(property "Reference" "R36"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0154b6d4-49b7-4e8b-8513-4bdcfc288334")
 			(effects
 				(font
@@ -13557,7 +13598,7 @@
 		(layer "F.Cu")
 		(uuid "5c270173-0416-5df3-8746-204041ec4828")
 		(transform
-			(translate 96.5 56.25)
+			(translate 13.2 26.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -13774,7 +13815,7 @@
 		(layer "F.Cu")
 		(uuid "5cda0f60-98fa-5ef9-a043-26d380c2e02f")
 		(transform
-			(translate 95.5 66.75)
+			(translate 29.8 56.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -13783,6 +13824,7 @@
 		(property "Reference" "C44"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "51f75b94-d888-447e-a820-d8a2d51cd179")
 			(effects
 				(font
@@ -13963,8 +14005,8 @@
 		(layer "F.Cu")
 		(uuid "5d1fc267-4ae7-5645-b796-6b98ce406a09")
 		(transform
-			(translate 132.5 6.25)
-			(rotate 0)
+			(translate 39.4 17.5)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -13972,6 +14014,7 @@
 		(property "Reference" "C38"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2020348f-2224-4288-95ca-121f82b9d1c4")
 			(effects
 				(font
@@ -14120,7 +14163,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -14128,7 +14171,7 @@
 			(uuid "09da8010-0db8-428b-bf3e-41e8872503a7")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -14152,19 +14195,19 @@
 		(layer "F.Cu")
 		(uuid "61ff3059-591d-5da1-95af-a0708bb23196")
 		(transform
-			(translate 78.5 111.75)
+			(translate 26.5 59.6)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D9"
-			(at 0 -2.4 0)
+			(at 0 2.2 0)
 			(layer "F.SilkS")
 			(uuid "18478f73-4d96-4f26-8a78-e91503428cdc")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -14547,8 +14590,8 @@
 		(layer "F.Cu")
 		(uuid "64bb5a46-1d0d-587f-a0e5-efce2da2a7bb")
 		(transform
-			(translate 71.5 7.25)
-			(rotate 0)
+			(translate 4.2 12)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -14556,6 +14599,7 @@
 		(property "Reference" "C26"
 			(at 0 -1.85 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b7f3a2ec-8a46-4074-938d-852d02eb6fe5")
 			(effects
 				(font
@@ -14704,7 +14748,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.475 0)
+			(at -1.475 0 90)
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -14712,7 +14756,7 @@
 			(uuid "0cd5d8b0-f2c5-4a01-8e02-081a6a4f97d4")
 		)
 		(pad "2" smd roundrect
-			(at 1.475 0)
+			(at 1.475 0 90)
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -14736,7 +14780,7 @@
 		(layer "F.Cu")
 		(uuid "64d9d7e5-306f-5df3-9cc5-c9f311a6c13d")
 		(transform
-			(translate 129.5 14.25)
+			(translate 34.6 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -14745,6 +14789,7 @@
 		(property "Reference" "R17"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5d5959d8-10e2-4881-845e-05de998117d5")
 			(effects
 				(font
@@ -14925,7 +14970,7 @@
 		(layer "F.Cu")
 		(uuid "650f9dee-824e-59ed-a685-3bad771e7506")
 		(transform
-			(translate 110.5 24.75)
+			(translate 37.2 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -14934,6 +14979,7 @@
 		(property "Reference" "R48"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "193e1df7-d555-49af-aa28-e000e0d1b98c")
 			(effects
 				(font
@@ -15114,7 +15160,7 @@
 		(layer "F.Cu")
 		(uuid "65a1babc-3880-5497-b7c3-781473dfecc5")
 		(transform
-			(translate 124.5 14.25)
+			(translate 8.4 14.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15123,6 +15169,7 @@
 		(property "Reference" "R16"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5ad91366-c789-4c1f-a435-d8d9f5996566")
 			(effects
 				(font
@@ -15303,8 +15350,8 @@
 		(layer "F.Cu")
 		(uuid "65b8f0f3-7175-59ab-b470-bd5d3c48f20b")
 		(transform
-			(translate 95.5 38.75)
-			(rotate 0)
+			(translate 41.8 34.5)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
@@ -15312,6 +15359,7 @@
 		(property "Reference" "C7"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "29bc2523-472b-4b81-ace2-4d33723f9f07")
 			(effects
 				(font
@@ -15460,7 +15508,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0)
+			(at -0.95 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -15468,7 +15516,7 @@
 			(uuid "a2739c9c-8ae4-447a-a106-b76f2760d5f1")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0)
+			(at 0.95 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -15492,7 +15540,7 @@
 		(layer "F.Cu")
 		(uuid "68c6dfd9-cbba-54fc-9e3c-d14516dcd22d")
 		(transform
-			(translate 80.5 66.75)
+			(translate 16.2 50.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15501,6 +15549,7 @@
 		(property "Reference" "C41"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c0d2ae09-8172-4c52-af49-070b35014128")
 			(effects
 				(font
@@ -15681,7 +15730,7 @@
 		(layer "F.Cu")
 		(uuid "6b44b61d-7bde-5810-8f2a-1357e6878bde")
 		(transform
-			(translate 87.5 6.25)
+			(translate 4.4 17.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15690,6 +15739,7 @@
 		(property "Reference" "C29"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "8f5b618a-8d0a-4fe2-9d63-30fb9e84b16c")
 			(effects
 				(font
@@ -15870,7 +15920,7 @@
 		(layer "F.Cu")
 		(uuid "6cb2d3f3-8d32-5990-9057-8c8cca1ceff6")
 		(transform
-			(translate 135.5 38.75)
+			(translate 13.2 30.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15879,6 +15929,7 @@
 		(property "Reference" "C17"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "1e0190ae-5421-413b-9612-3ff923a7db8a")
 			(effects
 				(font
@@ -16059,7 +16110,7 @@
 		(layer "F.Cu")
 		(uuid "6cfe216e-f013-518a-a233-dfaf09628b8c")
 		(transform
-			(translate 75.5 66.75)
+			(translate 12.8 37.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16068,6 +16119,7 @@
 		(property "Reference" "C40"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "17c874ba-dba3-4370-bc8f-a4bbdb7c2db5")
 			(effects
 				(font
@@ -16248,7 +16300,7 @@
 		(layer "F.Cu")
 		(uuid "6e78474c-67be-5984-8479-cec13abe10e8")
 		(transform
-			(translate 90.5 55.25)
+			(translate 39.8 41.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16257,6 +16309,7 @@
 		(property "Reference" "R10"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4e57d05c-4c61-4b02-b331-980858fb4d99")
 			(effects
 				(font
@@ -16437,7 +16490,7 @@
 		(layer "F.Cu")
 		(uuid "6ff94e87-a0ab-5507-9f8d-4d5fbba5adcc")
 		(transform
-			(translate 97.5 6.25)
+			(translate 17.5 17.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16446,6 +16499,7 @@
 		(property "Reference" "C31"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "212f045a-6c91-47cb-bdc7-9fc94a65a43c")
 			(effects
 				(font
@@ -16626,7 +16680,7 @@
 		(layer "F.Cu")
 		(uuid "74d309f0-f68e-5200-848e-6c241a2640f9")
 		(transform
-			(translate 115.5 74.75)
+			(translate 19.5 49.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16635,6 +16689,7 @@
 		(property "Reference" "R35"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ba976e10-7ca9-4433-bf36-2ec0af58c015")
 			(effects
 				(font
@@ -16815,7 +16870,7 @@
 		(layer "F.Cu")
 		(uuid "754260cd-3571-591c-b2d1-8992b70ca2aa")
 		(transform
-			(translate 115.5 66.75)
+			(translate 29.8 44.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16824,6 +16879,7 @@
 		(property "Reference" "C48"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "8da8b528-bd31-432a-93c9-13e32a983d40")
 			(effects
 				(font
@@ -17004,7 +17060,7 @@
 		(layer "F.Cu")
 		(uuid "76e450c3-fde5-5f4d-9698-c8de551f433b")
 		(transform
-			(translate 115.5 38.75)
+			(translate 38.2 28)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -17013,6 +17069,7 @@
 		(property "Reference" "C11"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "8af5c6d0-0f34-45b4-bfc1-d2452603a1e6")
 			(effects
 				(font
@@ -17193,8 +17250,8 @@
 		(layer "F.Cu")
 		(uuid "79251b14-ee87-5007-94e2-50aa6ecdf948")
 		(transform
-			(translate 106.5 86.25)
-			(rotate 0)
+			(translate 29.8 53.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
@@ -17202,6 +17259,7 @@
 		(property "Reference" "U12"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "259fe90b-10cf-47c5-8575-24ae5a0ac5fa")
 			(effects
 				(font
@@ -17524,7 +17582,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17532,7 +17590,7 @@
 			(uuid "b0380d43-a013-4c3b-b31c-91e227d00202")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17540,7 +17598,7 @@
 			(uuid "f13bcdb0-409c-45e2-8364-ebe44bd42d62")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17548,7 +17606,7 @@
 			(uuid "4f7a1e61-52c8-4e0f-9b11-06c0def998fa")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17556,7 +17614,7 @@
 			(uuid "1b833616-ff04-4401-950b-5272f40e1d0d")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17564,7 +17622,7 @@
 			(uuid "c1e83afe-b0d4-423d-ac1c-1670d136a9a9")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17588,8 +17646,8 @@
 		(layer "F.Cu")
 		(uuid "79c32791-188d-5da6-ba8b-95eb2b53af91")
 		(transform
-			(translate 123.5 25.75)
-			(rotate 0)
+			(translate 8.4 18.6)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
@@ -17957,7 +18015,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17965,7 +18023,7 @@
 			(uuid "4cc55bdf-da34-450d-b80c-cd7c7815c0cf")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17973,7 +18031,7 @@
 			(uuid "884e7c0e-27c8-4fe6-992f-c7d8d80d66c5")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17981,7 +18039,7 @@
 			(uuid "ab8741be-74d4-43ed-8931-4b3e68b522b3")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17989,7 +18047,7 @@
 			(uuid "f938e68e-9e06-4353-b48b-882f9bfbf29c")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -18013,7 +18071,7 @@
 		(layer "F.Cu")
 		(uuid "79ce18e6-feb6-5eb0-9426-07e6580b8948")
 		(transform
-			(translate 132.5 44.75)
+			(translate 22.5 6.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18022,6 +18080,7 @@
 		(property "Reference" "R2"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "627da4e7-7e0a-4055-80ae-ab3c5f4e82af")
 			(effects
 				(font
@@ -18202,7 +18261,7 @@
 		(layer "F.Cu")
 		(uuid "7a0b26f7-4a1d-59a8-b3d5-78f6fb7a2d86")
 		(transform
-			(translate 75.5 96.75)
+			(translate 48 33.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18211,6 +18270,7 @@
 		(property "Reference" "C52"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6d02b3c4-e187-4309-bda9-15c5255bc58d")
 			(effects
 				(font
@@ -18391,7 +18451,7 @@
 		(layer "F.Cu")
 		(uuid "7a6b2442-ce8d-57b3-abc7-8bc3d491dbed")
 		(transform
-			(translate 85.5 55.25)
+			(translate 37.2 41.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18400,6 +18460,7 @@
 		(property "Reference" "R9"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4911e5df-28c7-4fc6-b4cc-6f016ebfe2bf")
 			(effects
 				(font
@@ -18580,7 +18641,7 @@
 		(layer "F.Cu")
 		(uuid "7c1f68cb-e87c-5247-9c7b-f1e459db6b6e")
 		(transform
-			(translate 104.5 14.25)
+			(translate 7.2 10.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18589,6 +18650,7 @@
 		(property "Reference" "R12"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "17d6772e-5b97-4c92-9f6b-48e023939ec1")
 			(effects
 				(font
@@ -18769,7 +18831,7 @@
 		(layer "F.Cu")
 		(uuid "7d0492f1-6783-5e0d-93e6-f4a5b940eb69")
 		(transform
-			(translate 112.5 6.25)
+			(translate 11 15.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18778,6 +18840,7 @@
 		(property "Reference" "C34"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c0b58205-8921-4e2a-aef1-68fb8b9b4bef")
 			(effects
 				(font
@@ -18958,19 +19021,19 @@
 		(layer "F.Cu")
 		(uuid "7e670878-583c-5fac-8234-44831545accb")
 		(transform
-			(translate 112 99)
-			(rotate 0)
+			(translate 46.8 47.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "TDK  common-mode choke, 4 Pin (https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_signal_act45b_en.pdf)")
 		(tags "TDK common-mode choke NoLead")
 		(property "Reference" "L3"
-			(at 0 -2.65 0)
+			(at 0 -3.4 0)
 			(layer "F.SilkS")
 			(uuid "3c13a367-469f-4778-b969-e3cfead42837")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -19260,7 +19323,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -2.275 -1.25)
+			(at -2.275 -1.25 270)
 			(size 1.35 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -19268,7 +19331,7 @@
 			(uuid "03514a40-74cc-4fa8-bdd3-fcbd4972023b")
 		)
 		(pad "2" smd roundrect
-			(at -2.275 1.25)
+			(at -2.275 1.25 270)
 			(size 1.35 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -19276,7 +19339,7 @@
 			(uuid "e096fa50-c79f-4b69-adb7-008c2c317dd8")
 		)
 		(pad "3" smd roundrect
-			(at 2.275 1.25)
+			(at 2.275 1.25 270)
 			(size 1.35 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -19284,7 +19347,7 @@
 			(uuid "c65acd97-7772-4242-8e71-84843e3ba558")
 		)
 		(pad "4" smd roundrect
-			(at 2.275 -1.25)
+			(at 2.275 -1.25 270)
 			(size 1.35 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -19308,7 +19371,7 @@
 		(layer "F.Cu")
 		(uuid "7f02a413-613f-51ce-ba69-fa32f2aff900")
 		(transform
-			(translate 90.5 74.75)
+			(translate 5.2 44.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -19317,6 +19380,7 @@
 		(property "Reference" "R30"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b4d64d05-9616-4d5b-b84c-0525ef2d8db3")
 			(effects
 				(font
@@ -19497,8 +19561,8 @@
 		(layer "F.Cu")
 		(uuid "7f6b489f-810c-5408-a5be-df8f56a858d6")
 		(transform
-			(translate 70.5 44.75)
-			(rotate 0)
+			(translate 15.6 31.8)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -19506,6 +19570,7 @@
 		(property "Reference" "C20"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e06e0fee-0b44-4cb3-98bc-d62d6e402e32")
 			(effects
 				(font
@@ -19654,7 +19719,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -19662,7 +19727,7 @@
 			(uuid "4d5a5fc1-59cc-45fc-b9dc-ed5572d67c8d")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -19694,12 +19759,12 @@
 		(descr "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf")
 		(tags "usb usb-c 2.0 pd")
 		(property "Reference" "J1"
-			(at 0 -5.645 0)
+			(at 0 -5.45 0)
 			(layer "F.SilkS")
 			(uuid "a144ce76-cc23-44fb-8108-bf18e64a4c3d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -20146,8 +20211,8 @@
 		(layer "F.Cu")
 		(uuid "8120df45-61e6-5df6-ac78-0b47d391342a")
 		(transform
-			(translate 82.5 6.25)
-			(rotate 0)
+			(translate 14.8 14)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -20155,6 +20220,7 @@
 		(property "Reference" "C28"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6326767d-9d5d-4351-adce-ff596a367b70")
 			(effects
 				(font
@@ -20303,7 +20369,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20311,7 +20377,7 @@
 			(uuid "c38a522f-e529-4dcb-98c2-86b7c0620d7b")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20335,8 +20401,8 @@
 		(layer "F.Cu")
 		(uuid "814faf54-a19b-5ba3-920e-768af3823c68")
 		(transform
-			(translate 109.5 14.25)
-			(rotate 0)
+			(translate 4.2 7)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -20344,6 +20410,7 @@
 		(property "Reference" "R13"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f82520ac-8d13-4eba-bedf-5dcc5693f722")
 			(effects
 				(font
@@ -20492,7 +20559,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20500,7 +20567,7 @@
 			(uuid "d706761c-9986-4125-9126-dc97a9e8aa9f")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20524,8 +20591,8 @@
 		(layer "F.Cu")
 		(uuid "818b69ff-a992-54bb-b3d8-488e39e0666b")
 		(transform
-			(translate 149.5 66.75)
-			(rotate 0)
+			(translate 10.3 45.2)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -20533,6 +20600,7 @@
 		(property "Reference" "R25"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c3febde3-6dd9-443e-8d6d-04ae02aa2469")
 			(effects
 				(font
@@ -20681,7 +20749,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20689,7 +20757,7 @@
 			(uuid "850f4b44-9662-4ee8-a773-926ebf55d1dd")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20713,7 +20781,7 @@
 		(layer "F.Cu")
 		(uuid "82b8f7e3-808a-5beb-ba9d-4e27e51d585b")
 		(transform
-			(translate 125.5 38.75)
+			(translate 38.2 24.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -20722,6 +20790,7 @@
 		(property "Reference" "C14"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "afd327b4-db09-4b39-9cc3-197dc18ca3f8")
 			(effects
 				(font
@@ -20902,7 +20971,7 @@
 		(layer "F.Cu")
 		(uuid "850db739-4537-5ea8-a6b7-d2cee83a3b3d")
 		(transform
-			(translate 122.5 6.25)
+			(translate 24.5 15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -20911,6 +20980,7 @@
 		(property "Reference" "C36"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0436f708-7380-4d3c-912b-0243a6f36ec8")
 			(effects
 				(font
@@ -21342,7 +21412,7 @@
 		(layer "F.Cu")
 		(uuid "88713fc4-1ff7-5fe2-be94-1ebbb77d632b")
 		(transform
-			(translate 75.5 38.75)
+			(translate 38.2 29.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -21351,6 +21421,7 @@
 		(property "Reference" "C3"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ca7052fe-d965-4197-98c0-de8514398b09")
 			(effects
 				(font
@@ -21531,7 +21602,7 @@
 		(layer "F.Cu")
 		(uuid "8984995a-94a2-5546-bd37-3e489b89ea44")
 		(transform
-			(translate 107.5 6.25)
+			(translate 17.5 21.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -21540,6 +21611,7 @@
 		(property "Reference" "C33"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2bc8f90d-45f0-4611-8c38-bd1350bbdfb5")
 			(effects
 				(font
@@ -21971,19 +22043,19 @@
 		(layer "F.Cu")
 		(uuid "8e4bfcce-2163-5e79-bd7c-9df067babbc7")
 		(transform
-			(translate 121.5 45.75)
+			(translate 38.2 34.5)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Inductor, Changjiang, FNR3015S, 3.0x3.0x1.5mm, (https://datasheet.lcsc.com/lcsc/1806131217_cjiang-Changjiang-Microelectronics-Tech-FNR5040S3R3NT_C167960.pdf)")
 		(tags "wirewound power shielded")
 		(property "Reference" "L1"
-			(at 0 -2.45 0)
+			(at 3.6 -2.7 0)
 			(layer "F.SilkS")
 			(uuid "4b636e87-d095-40a3-a7de-b01c54645c51")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -22281,7 +22353,7 @@
 		(layer "F.Cu")
 		(uuid "8fed085c-31b9-5340-b210-6c7b11701eef")
 		(transform
-			(translate 127.5 44.75)
+			(translate 22.5 7.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22290,6 +22362,7 @@
 		(property "Reference" "R1"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "47a5034c-6c49-40c0-b9e6-611bdd0a958f")
 			(effects
 				(font
@@ -22470,7 +22543,7 @@
 		(layer "F.Cu")
 		(uuid "90de4335-d0f0-5904-9f10-4a95592225e8")
 		(transform
-			(translate 129.5 96.75)
+			(translate 53.2 41.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22479,6 +22552,7 @@
 		(property "Reference" "R42"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7e9515c2-f6ff-466b-9e45-55e94c3f48c7")
 			(effects
 				(font
@@ -22659,8 +22733,8 @@
 		(layer "F.Cu")
 		(uuid "9207d116-1c1f-5d1e-adf4-b9a0b4764d12")
 		(transform
-			(translate 113.5 86.25)
-			(rotate 0)
+			(translate 34.4 53.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
@@ -22668,6 +22742,7 @@
 		(property "Reference" "U13"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2608dc90-ebd8-4a5a-981a-ea2dbdf6a382")
 			(effects
 				(font
@@ -22990,7 +23065,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -22998,7 +23073,7 @@
 			(uuid "478e36d8-aafa-4651-b80c-7707a622f95b")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23006,7 +23081,7 @@
 			(uuid "9cdce7c7-15c2-4926-851f-7a31da322c35")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23014,7 +23089,7 @@
 			(uuid "9f096495-5678-4775-a791-bfeefd966684")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23022,7 +23097,7 @@
 			(uuid "ae3cf2a2-fd3b-44d1-94ac-0d09057e0eaf")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23030,7 +23105,7 @@
 			(uuid "44f9f873-e094-43a4-a89b-bbcd52f478fe")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23054,7 +23129,7 @@
 		(layer "F.Cu")
 		(uuid "931cfd6b-3a31-551c-9ea6-9c4557c9d674")
 		(transform
-			(translate 80.5 96.75)
+			(translate 51.2 33.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23063,6 +23138,7 @@
 		(property "Reference" "C53"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "020dc34a-ca07-4377-83ed-73b84842ff40")
 			(effects
 				(font
@@ -23243,7 +23319,7 @@
 		(layer "F.Cu")
 		(uuid "983b27bf-c878-5b4d-9ae7-5ae69764ed31")
 		(transform
-			(translate 117.5 6.25)
+			(translate 23.8 10.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23252,6 +23328,7 @@
 		(property "Reference" "C35"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "17ac2ff8-852e-4d6b-aa2f-6edcd2fe0b0f")
 			(effects
 				(font
@@ -23432,7 +23509,7 @@
 		(layer "F.Cu")
 		(uuid "996dd9cb-dd7f-5780-8ee2-38ab1d026f1f")
 		(transform
-			(translate 77.5 6.25)
+			(translate 17.5 14)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23441,6 +23518,7 @@
 		(property "Reference" "C27"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ed42e88f-cd8d-4bd5-b0a0-2221fece467b")
 			(effects
 				(font
@@ -23621,7 +23699,7 @@
 		(layer "F.Cu")
 		(uuid "9b6850a1-798d-5d17-91b4-544233320015")
 		(transform
-			(translate 105.5 24.75)
+			(translate 39.8 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23630,6 +23708,7 @@
 		(property "Reference" "R47"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "238bb2d5-69a2-41ac-9e64-f1aafb884833")
 			(effects
 				(font
@@ -23810,7 +23889,7 @@
 		(layer "F.Cu")
 		(uuid "9bd010a7-ac19-58a3-9e8d-8bad8f3e94b1")
 		(transform
-			(translate 140.5 38.75)
+			(translate 24.3 21.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23819,6 +23898,7 @@
 		(property "Reference" "C18"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5bba1dae-92ea-437c-a1ba-54e1ed197115")
 			(effects
 				(font
@@ -23999,7 +24079,7 @@
 		(layer "F.Cu")
 		(uuid "9c2e95bb-cdca-545b-8fd0-23ced01cb4d4")
 		(transform
-			(translate 130.5 38.75)
+			(translate 13.2 29)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -24008,6 +24088,7 @@
 		(property "Reference" "C16"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e54013db-5fa9-4cb4-964f-cdfdf566e60e")
 			(effects
 				(font
@@ -24188,8 +24269,8 @@
 		(layer "F.Cu")
 		(uuid "9c33399a-fc0c-5375-a68d-42abea50f4f7")
 		(transform
-			(translate 70.5 74.75)
-			(rotate 0)
+			(translate 11.8 45.2)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -24197,6 +24278,7 @@
 		(property "Reference" "R26"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b6f44ee9-ffbe-489e-a64b-f4c3627e0440")
 			(effects
 				(font
@@ -24345,7 +24427,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24353,7 +24435,7 @@
 			(uuid "7741d1db-35ff-4785-aed5-7a93b9631305")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24377,8 +24459,8 @@
 		(layer "F.Cu")
 		(uuid "a06ac22e-61e5-51a5-8d4a-81a9b3e37165")
 		(transform
-			(translate 144.5 66.75)
-			(rotate 0)
+			(translate 8.8 45.2)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -24386,6 +24468,7 @@
 		(property "Reference" "R24"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6e3c64e6-7bb6-4505-aae8-edf9912b0c9e")
 			(effects
 				(font
@@ -24534,7 +24617,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24542,7 +24625,7 @@
 			(uuid "55d3311c-18bb-495d-a41b-8b04b6246f0f")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24566,7 +24649,7 @@
 		(layer "F.Cu")
 		(uuid "a4ac885b-ec87-5bb1-8d1f-02b7ca23e127")
 		(transform
-			(translate 102.5 6.25)
+			(translate 17.5 20)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -24575,6 +24658,7 @@
 		(property "Reference" "C32"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "21514462-984a-4143-b628-9f84ab7836a0")
 			(effects
 				(font
@@ -24755,7 +24839,7 @@
 		(layer "F.Cu")
 		(uuid "aa207fb9-4e4a-5e36-9d3b-64ffb5e8025f")
 		(transform
-			(translate 114.5 14.25)
+			(translate 4.4 20.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -24764,6 +24848,7 @@
 		(property "Reference" "R14"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "664864f4-2c1e-4c40-bf4a-0cc3dea350d8")
 			(effects
 				(font
@@ -24944,19 +25029,19 @@
 		(layer "F.Cu")
 		(uuid "abedd4d2-9714-5471-be08-aaa9a2fb1c15")
 		(transform
-			(translate 71.5 111.75)
+			(translate 11.2 53.8)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D8"
-			(at 0 -2.4 0)
+			(at 0 -2.8 0)
 			(layer "F.SilkS")
 			(uuid "1ce8fb76-d56d-4d9f-beb0-bcb7263f7dd9")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -25339,8 +25424,8 @@
 		(layer "F.Cu")
 		(uuid "ad64a2a7-c61b-58b7-9a04-0b01b8c8da51")
 		(transform
-			(translate 90.5 44.75)
-			(rotate 0)
+			(translate 35.5 26.5)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -25348,6 +25433,7 @@
 		(property "Reference" "C24"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ce26664e-8669-4641-9ec9-4d3249eba251")
 			(effects
 				(font
@@ -25496,7 +25582,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25504,7 +25590,7 @@
 			(uuid "8db6cbe7-5d66-4f77-8a74-c9a398143334")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25528,7 +25614,7 @@
 		(layer "F.Cu")
 		(uuid "ae4f630c-a1cd-5729-aaab-52f9ae46aef9")
 		(transform
-			(translate 70.5 14.25)
+			(translate 37.2 10.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -25537,6 +25623,7 @@
 		(property "Reference" "C62"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5094bf54-5735-4e31-a13a-6bd566a6dea1")
 			(effects
 				(font
@@ -25725,12 +25812,12 @@
 		(descr "Through hole angled pin header, 2x07, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x07 2.54mm double row")
 		(property "Reference" "J3"
-			(at 5.655 17.51 0)
+			(at -2.7 7.62 0)
 			(layer "F.SilkS")
 			(uuid "6db1b840-24d7-442f-9eba-641b1f0f0206")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -26994,19 +27081,19 @@
 		(layer "F.Cu")
 		(uuid "b2c9b9fa-f637-500b-a552-b2bdf143a608")
 		(transform
-			(translate 29.5 34)
-			(rotate 0)
+			(translate 25.5 32.5)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "LQFP, 100 Pin (https://www.nxp.com/docs/en/package-information/SOT407-1.pdf)")
 		(tags "LQFP QFP")
 		(property "Reference" "U1"
-			(at 0 -9.43 0)
+			(at 8.7 0 0)
 			(layer "F.SilkS")
 			(uuid "7eb54c5d-9075-49a9-9ae5-0698ae443892")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -27401,7 +27488,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -7.675 -6)
+			(at -7.675 -6 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27409,7 +27496,7 @@
 			(uuid "c5a1add6-1d06-420b-a32a-4ce9f16ea40d")
 		)
 		(pad "2" smd roundrect
-			(at -7.675 -5.5)
+			(at -7.675 -5.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27417,7 +27504,7 @@
 			(uuid "ae6012d2-c9fc-466d-9773-278301163cae")
 		)
 		(pad "3" smd roundrect
-			(at -7.675 -5)
+			(at -7.675 -5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27425,7 +27512,7 @@
 			(uuid "748738b5-dc1e-42ee-860f-fc84500531a9")
 		)
 		(pad "4" smd roundrect
-			(at -7.675 -4.5)
+			(at -7.675 -4.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27433,7 +27520,7 @@
 			(uuid "0b7895d9-600b-4488-afbc-35ec7a0b0c22")
 		)
 		(pad "5" smd roundrect
-			(at -7.675 -4)
+			(at -7.675 -4 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27441,7 +27528,7 @@
 			(uuid "00c8508d-3e96-4ff6-b8fd-0ba0de584434")
 		)
 		(pad "6" smd roundrect
-			(at -7.675 -3.5)
+			(at -7.675 -3.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27449,7 +27536,7 @@
 			(uuid "25026ee4-5708-4ca4-94b9-bb1d3f1f2654")
 		)
 		(pad "7" smd roundrect
-			(at -7.675 -3)
+			(at -7.675 -3 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27457,7 +27544,7 @@
 			(uuid "c1d2a64f-232f-462d-b74d-d26ed7db7316")
 		)
 		(pad "8" smd roundrect
-			(at -7.675 -2.5)
+			(at -7.675 -2.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27465,7 +27552,7 @@
 			(uuid "5e0a159f-cb13-4753-bf1b-30ed434a7d72")
 		)
 		(pad "9" smd roundrect
-			(at -7.675 -2)
+			(at -7.675 -2 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27473,7 +27560,7 @@
 			(uuid "1d41975a-d40d-4981-b609-bf6a679db3dd")
 		)
 		(pad "10" smd roundrect
-			(at -7.675 -1.5)
+			(at -7.675 -1.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27481,7 +27568,7 @@
 			(uuid "512d570c-d9bb-4ace-9207-eb50a3a3a251")
 		)
 		(pad "11" smd roundrect
-			(at -7.675 -1)
+			(at -7.675 -1 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27489,7 +27576,7 @@
 			(uuid "054dc52b-c016-4d27-bea4-4ed28bf9c403")
 		)
 		(pad "12" smd roundrect
-			(at -7.675 -0.5)
+			(at -7.675 -0.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27497,7 +27584,7 @@
 			(uuid "c8d61244-7189-47cd-9d50-ae2c2d9107ce")
 		)
 		(pad "13" smd roundrect
-			(at -7.675 0)
+			(at -7.675 0 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27505,7 +27592,7 @@
 			(uuid "df3159b3-9a26-4adc-a32a-8dd1060ab09f")
 		)
 		(pad "14" smd roundrect
-			(at -7.675 0.5)
+			(at -7.675 0.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27513,7 +27600,7 @@
 			(uuid "cbe770b1-f162-4e9e-baf6-344062d91036")
 		)
 		(pad "15" smd roundrect
-			(at -7.675 1)
+			(at -7.675 1 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27521,7 +27608,7 @@
 			(uuid "50866c7a-f40e-49b4-ae9c-83deb46a59d5")
 		)
 		(pad "16" smd roundrect
-			(at -7.675 1.5)
+			(at -7.675 1.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27529,7 +27616,7 @@
 			(uuid "1c11640f-f607-4ee6-b4ed-257b488eb618")
 		)
 		(pad "17" smd roundrect
-			(at -7.675 2)
+			(at -7.675 2 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27537,7 +27624,7 @@
 			(uuid "316b99a7-0e9a-4082-a936-27b5131e7e1e")
 		)
 		(pad "18" smd roundrect
-			(at -7.675 2.5)
+			(at -7.675 2.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27545,7 +27632,7 @@
 			(uuid "bcbf46a1-0a18-4ef4-a267-36ffa2d4d155")
 		)
 		(pad "19" smd roundrect
-			(at -7.675 3)
+			(at -7.675 3 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27553,7 +27640,7 @@
 			(uuid "e721be95-e623-4655-a5dc-6f1e24e200f5")
 		)
 		(pad "20" smd roundrect
-			(at -7.675 3.5)
+			(at -7.675 3.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27561,7 +27648,7 @@
 			(uuid "415c54c4-50a5-42c4-b4e3-bb0f313f3a21")
 		)
 		(pad "21" smd roundrect
-			(at -7.675 4)
+			(at -7.675 4 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27569,7 +27656,7 @@
 			(uuid "c2d9c1b6-1023-4665-99c6-56db0bb18aaa")
 		)
 		(pad "22" smd roundrect
-			(at -7.675 4.5)
+			(at -7.675 4.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27577,7 +27664,7 @@
 			(uuid "39178de0-0ae9-4d3d-a508-9993c5b285d8")
 		)
 		(pad "23" smd roundrect
-			(at -7.675 5)
+			(at -7.675 5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27585,7 +27672,7 @@
 			(uuid "9ed17049-e36f-4646-b1c4-b8b6ce23d7b9")
 		)
 		(pad "24" smd roundrect
-			(at -7.675 5.5)
+			(at -7.675 5.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27593,7 +27680,7 @@
 			(uuid "128059a8-a3a7-4226-a189-a07f1daacc45")
 		)
 		(pad "25" smd roundrect
-			(at -7.675 6)
+			(at -7.675 6 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27601,7 +27688,7 @@
 			(uuid "e59d56c8-f709-4b6d-93c2-5d7df570ac96")
 		)
 		(pad "26" smd roundrect
-			(at -6 7.675)
+			(at -6 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27609,7 +27696,7 @@
 			(uuid "61d168b2-9c3a-4f37-a615-ff83db45cf7b")
 		)
 		(pad "27" smd roundrect
-			(at -5.5 7.675)
+			(at -5.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27617,7 +27704,7 @@
 			(uuid "162c3ceb-577d-4d0d-ab69-76aaf2b59064")
 		)
 		(pad "28" smd roundrect
-			(at -5 7.675)
+			(at -5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27625,7 +27712,7 @@
 			(uuid "3ea18cd5-93de-4a1d-bb19-0b08fd188d1c")
 		)
 		(pad "29" smd roundrect
-			(at -4.5 7.675)
+			(at -4.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27633,7 +27720,7 @@
 			(uuid "c4797ef3-92c9-43b2-8602-6343d0bdab63")
 		)
 		(pad "30" smd roundrect
-			(at -4 7.675)
+			(at -4 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27641,7 +27728,7 @@
 			(uuid "5d1755cd-93d6-4a31-aa8f-69696642d155")
 		)
 		(pad "31" smd roundrect
-			(at -3.5 7.675)
+			(at -3.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27649,7 +27736,7 @@
 			(uuid "70f60307-1c0e-47be-af42-846c364b6438")
 		)
 		(pad "32" smd roundrect
-			(at -3 7.675)
+			(at -3 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27657,7 +27744,7 @@
 			(uuid "d4e95ef0-a49d-420a-8fb9-16a9648bf241")
 		)
 		(pad "33" smd roundrect
-			(at -2.5 7.675)
+			(at -2.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27665,7 +27752,7 @@
 			(uuid "d4681cab-2919-47c9-920f-4035c685d6c2")
 		)
 		(pad "34" smd roundrect
-			(at -2 7.675)
+			(at -2 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27673,7 +27760,7 @@
 			(uuid "4442f102-c3d6-4f87-8738-011eefe92921")
 		)
 		(pad "35" smd roundrect
-			(at -1.5 7.675)
+			(at -1.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27681,7 +27768,7 @@
 			(uuid "9cdc367d-ab1a-40ee-8ac2-012798a072c1")
 		)
 		(pad "36" smd roundrect
-			(at -1 7.675)
+			(at -1 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27689,7 +27776,7 @@
 			(uuid "5b80a320-2b41-43bd-a13b-36b19435bc5c")
 		)
 		(pad "37" smd roundrect
-			(at -0.5 7.675)
+			(at -0.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27697,7 +27784,7 @@
 			(uuid "2097ab71-ffe1-450e-9ab0-6c8f5d0d4bff")
 		)
 		(pad "38" smd roundrect
-			(at 0 7.675)
+			(at 0 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27705,7 +27792,7 @@
 			(uuid "baf447d7-55dd-47b3-ad49-5e8957db23d7")
 		)
 		(pad "39" smd roundrect
-			(at 0.5 7.675)
+			(at 0.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27713,7 +27800,7 @@
 			(uuid "0664dfae-d0d8-4d5b-8fbe-771762228d18")
 		)
 		(pad "40" smd roundrect
-			(at 1 7.675)
+			(at 1 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27721,7 +27808,7 @@
 			(uuid "3aea3945-70ac-4197-8ff0-d3dce7800778")
 		)
 		(pad "41" smd roundrect
-			(at 1.5 7.675)
+			(at 1.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27729,7 +27816,7 @@
 			(uuid "f76dee3b-e34d-4c9e-bb2d-75511d3553f8")
 		)
 		(pad "42" smd roundrect
-			(at 2 7.675)
+			(at 2 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27737,7 +27824,7 @@
 			(uuid "604d63ef-22b7-4ac9-a268-b2452003d9fa")
 		)
 		(pad "43" smd roundrect
-			(at 2.5 7.675)
+			(at 2.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27745,7 +27832,7 @@
 			(uuid "c889f6a4-6a84-4bbe-ae34-0470d0734ba5")
 		)
 		(pad "44" smd roundrect
-			(at 3 7.675)
+			(at 3 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27753,7 +27840,7 @@
 			(uuid "d602b671-821c-4ff3-bd87-73fec8353ea0")
 		)
 		(pad "45" smd roundrect
-			(at 3.5 7.675)
+			(at 3.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27761,7 +27848,7 @@
 			(uuid "f6912be2-6452-4987-ac31-598d83e658ad")
 		)
 		(pad "46" smd roundrect
-			(at 4 7.675)
+			(at 4 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27769,7 +27856,7 @@
 			(uuid "52cf5a78-adf7-4257-adc7-1948b99f3c93")
 		)
 		(pad "47" smd roundrect
-			(at 4.5 7.675)
+			(at 4.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27777,7 +27864,7 @@
 			(uuid "a7e6db8d-9228-4fcf-9368-b7ab61584923")
 		)
 		(pad "48" smd roundrect
-			(at 5 7.675)
+			(at 5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27785,7 +27872,7 @@
 			(uuid "383bad30-ebbf-440e-a038-7ff9f9de7c82")
 		)
 		(pad "49" smd roundrect
-			(at 5.5 7.675)
+			(at 5.5 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27793,7 +27880,7 @@
 			(uuid "f104e155-fa44-4bce-893f-2fbd29008309")
 		)
 		(pad "50" smd roundrect
-			(at 6 7.675)
+			(at 6 7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27801,7 +27888,7 @@
 			(uuid "90a3bc16-c5e2-47b8-9fbe-98c5d9d17406")
 		)
 		(pad "51" smd roundrect
-			(at 7.675 6)
+			(at 7.675 6 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27809,7 +27896,7 @@
 			(uuid "34e429bb-9074-4898-ada1-e526b3ad5427")
 		)
 		(pad "52" smd roundrect
-			(at 7.675 5.5)
+			(at 7.675 5.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27817,7 +27904,7 @@
 			(uuid "168a65e1-13a5-4c5b-92ab-0d9bb09d9e96")
 		)
 		(pad "53" smd roundrect
-			(at 7.675 5)
+			(at 7.675 5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27825,7 +27912,7 @@
 			(uuid "1e24b7a6-7cc7-42e4-b85b-788432311a75")
 		)
 		(pad "54" smd roundrect
-			(at 7.675 4.5)
+			(at 7.675 4.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27833,7 +27920,7 @@
 			(uuid "ebb888f3-3395-4d92-a084-4f3137fe7195")
 		)
 		(pad "55" smd roundrect
-			(at 7.675 4)
+			(at 7.675 4 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27841,7 +27928,7 @@
 			(uuid "ef17e6da-2cca-4e68-ab59-415f39677d99")
 		)
 		(pad "56" smd roundrect
-			(at 7.675 3.5)
+			(at 7.675 3.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27849,7 +27936,7 @@
 			(uuid "01ac4f59-0561-408e-bafa-b04f1c71dd3d")
 		)
 		(pad "57" smd roundrect
-			(at 7.675 3)
+			(at 7.675 3 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27857,7 +27944,7 @@
 			(uuid "12bf78ee-d41f-4ff6-be35-51792ed702d9")
 		)
 		(pad "58" smd roundrect
-			(at 7.675 2.5)
+			(at 7.675 2.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27865,7 +27952,7 @@
 			(uuid "902e2c1d-7aeb-4abf-b855-4458604bf8b6")
 		)
 		(pad "59" smd roundrect
-			(at 7.675 2)
+			(at 7.675 2 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27873,7 +27960,7 @@
 			(uuid "48d8f4b1-ca1e-42c7-8b80-82d947523ee0")
 		)
 		(pad "60" smd roundrect
-			(at 7.675 1.5)
+			(at 7.675 1.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27881,7 +27968,7 @@
 			(uuid "1b5736a9-48a7-4f69-9cd3-337500146132")
 		)
 		(pad "61" smd roundrect
-			(at 7.675 1)
+			(at 7.675 1 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27889,7 +27976,7 @@
 			(uuid "467c8782-36dd-4e36-a8c9-4114a1d62d36")
 		)
 		(pad "62" smd roundrect
-			(at 7.675 0.5)
+			(at 7.675 0.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27897,7 +27984,7 @@
 			(uuid "532fe2c5-1ff9-45b6-bfbb-b01c24476de5")
 		)
 		(pad "63" smd roundrect
-			(at 7.675 0)
+			(at 7.675 0 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27905,7 +27992,7 @@
 			(uuid "d94c0878-c81b-42ca-89dc-7b6291902b0f")
 		)
 		(pad "64" smd roundrect
-			(at 7.675 -0.5)
+			(at 7.675 -0.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27913,7 +28000,7 @@
 			(uuid "df40cf9f-092a-4fde-9cb7-aca23a51707d")
 		)
 		(pad "65" smd roundrect
-			(at 7.675 -1)
+			(at 7.675 -1 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27921,7 +28008,7 @@
 			(uuid "9782e1e5-4e5f-4883-8971-2be49af3baab")
 		)
 		(pad "66" smd roundrect
-			(at 7.675 -1.5)
+			(at 7.675 -1.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27929,7 +28016,7 @@
 			(uuid "68fbc1c4-cb97-4083-9550-090b36eca7c7")
 		)
 		(pad "67" smd roundrect
-			(at 7.675 -2)
+			(at 7.675 -2 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27937,7 +28024,7 @@
 			(uuid "e9d70cc0-2da3-4930-95e4-dd4262f70520")
 		)
 		(pad "68" smd roundrect
-			(at 7.675 -2.5)
+			(at 7.675 -2.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27945,7 +28032,7 @@
 			(uuid "624b5aee-700f-411e-b405-e8744b95cee2")
 		)
 		(pad "69" smd roundrect
-			(at 7.675 -3)
+			(at 7.675 -3 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27953,7 +28040,7 @@
 			(uuid "56a76593-8249-4957-80e5-a31be2fa9761")
 		)
 		(pad "70" smd roundrect
-			(at 7.675 -3.5)
+			(at 7.675 -3.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27961,7 +28048,7 @@
 			(uuid "5f3d0d60-17ea-475a-8677-ce939f479b65")
 		)
 		(pad "71" smd roundrect
-			(at 7.675 -4)
+			(at 7.675 -4 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27969,7 +28056,7 @@
 			(uuid "f679caec-7829-4fb9-8b7c-00dd9d7f104b")
 		)
 		(pad "72" smd roundrect
-			(at 7.675 -4.5)
+			(at 7.675 -4.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27977,7 +28064,7 @@
 			(uuid "ee814403-f790-45c8-9b4e-0ede636f62a8")
 		)
 		(pad "73" smd roundrect
-			(at 7.675 -5)
+			(at 7.675 -5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27985,7 +28072,7 @@
 			(uuid "0358cbca-0b54-4d47-a0b6-3eb87153f3b5")
 		)
 		(pad "74" smd roundrect
-			(at 7.675 -5.5)
+			(at 7.675 -5.5 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27993,7 +28080,7 @@
 			(uuid "0edb5e2f-5e15-4638-87cf-815460c652aa")
 		)
 		(pad "75" smd roundrect
-			(at 7.675 -6)
+			(at 7.675 -6 90)
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28001,7 +28088,7 @@
 			(uuid "b0b7c0a6-7102-46aa-b8d3-00505744cd1f")
 		)
 		(pad "76" smd roundrect
-			(at 6 -7.675)
+			(at 6 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28009,7 +28096,7 @@
 			(uuid "52d90325-7a33-4ef2-92f3-b16680605baa")
 		)
 		(pad "77" smd roundrect
-			(at 5.5 -7.675)
+			(at 5.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28017,7 +28104,7 @@
 			(uuid "4bc22292-617d-4881-bce7-14dc259668eb")
 		)
 		(pad "78" smd roundrect
-			(at 5 -7.675)
+			(at 5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28025,7 +28112,7 @@
 			(uuid "99736d8d-e2d3-4275-91b7-dace7c3d3e39")
 		)
 		(pad "79" smd roundrect
-			(at 4.5 -7.675)
+			(at 4.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28033,7 +28120,7 @@
 			(uuid "113de241-b659-47b4-90be-230cddab1597")
 		)
 		(pad "80" smd roundrect
-			(at 4 -7.675)
+			(at 4 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28041,7 +28128,7 @@
 			(uuid "33269f02-4c11-4c79-b825-0ebb1ef80319")
 		)
 		(pad "81" smd roundrect
-			(at 3.5 -7.675)
+			(at 3.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28049,7 +28136,7 @@
 			(uuid "dc803cef-c1df-4388-b7a4-3a786b7dead8")
 		)
 		(pad "82" smd roundrect
-			(at 3 -7.675)
+			(at 3 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28057,7 +28144,7 @@
 			(uuid "27f14f8a-b83e-4420-aa60-4b80f6946c02")
 		)
 		(pad "83" smd roundrect
-			(at 2.5 -7.675)
+			(at 2.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28065,7 +28152,7 @@
 			(uuid "aeecef03-9edb-43d4-bcf1-0ced0a29642e")
 		)
 		(pad "84" smd roundrect
-			(at 2 -7.675)
+			(at 2 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28073,7 +28160,7 @@
 			(uuid "f319e280-cb56-408b-bf52-2b82d540da7d")
 		)
 		(pad "85" smd roundrect
-			(at 1.5 -7.675)
+			(at 1.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28081,7 +28168,7 @@
 			(uuid "7c65e02e-4640-4809-b58d-321be2ac4c32")
 		)
 		(pad "86" smd roundrect
-			(at 1 -7.675)
+			(at 1 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28089,7 +28176,7 @@
 			(uuid "4cac0444-4206-4c3f-9240-4f5843931b16")
 		)
 		(pad "87" smd roundrect
-			(at 0.5 -7.675)
+			(at 0.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28097,7 +28184,7 @@
 			(uuid "375a4bec-79fa-4de7-818b-24b119fb3ca7")
 		)
 		(pad "88" smd roundrect
-			(at 0 -7.675)
+			(at 0 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28105,7 +28192,7 @@
 			(uuid "a16e9e76-f234-4775-af9b-641023c6c408")
 		)
 		(pad "89" smd roundrect
-			(at -0.5 -7.675)
+			(at -0.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28113,7 +28200,7 @@
 			(uuid "859684a6-9562-49eb-a8fb-f9297b44fcd3")
 		)
 		(pad "90" smd roundrect
-			(at -1 -7.675)
+			(at -1 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28121,7 +28208,7 @@
 			(uuid "814942f4-dd45-4d88-a392-fccb49b129d7")
 		)
 		(pad "91" smd roundrect
-			(at -1.5 -7.675)
+			(at -1.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28129,7 +28216,7 @@
 			(uuid "9a003491-3259-4219-b9d9-d7cf825bf749")
 		)
 		(pad "92" smd roundrect
-			(at -2 -7.675)
+			(at -2 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28137,7 +28224,7 @@
 			(uuid "8ada19ea-f671-4945-b4fd-f635ac56ef32")
 		)
 		(pad "93" smd roundrect
-			(at -2.5 -7.675)
+			(at -2.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28145,7 +28232,7 @@
 			(uuid "995c3843-2b11-41aa-94b3-573d571b81b2")
 		)
 		(pad "94" smd roundrect
-			(at -3 -7.675)
+			(at -3 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28153,7 +28240,7 @@
 			(uuid "c0ad9de7-306c-4026-9153-68312a888e13")
 		)
 		(pad "95" smd roundrect
-			(at -3.5 -7.675)
+			(at -3.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28161,7 +28248,7 @@
 			(uuid "bb732862-3dc6-4ba7-a452-cb2d8aece02a")
 		)
 		(pad "96" smd roundrect
-			(at -4 -7.675)
+			(at -4 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28169,7 +28256,7 @@
 			(uuid "fbabf3f8-943c-403d-8f7b-1face1198f02")
 		)
 		(pad "97" smd roundrect
-			(at -4.5 -7.675)
+			(at -4.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28177,7 +28264,7 @@
 			(uuid "b63992f9-b784-4368-9843-ff50aa6c331f")
 		)
 		(pad "98" smd roundrect
-			(at -5 -7.675)
+			(at -5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28185,7 +28272,7 @@
 			(uuid "f2f2cae5-f6b0-45a9-9340-af56ae8e072b")
 		)
 		(pad "99" smd roundrect
-			(at -5.5 -7.675)
+			(at -5.5 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28193,7 +28280,7 @@
 			(uuid "48772e8b-44bf-4da7-8b50-35bfe8a74e51")
 		)
 		(pad "100" smd roundrect
-			(at -6 -7.675)
+			(at -6 -7.675 90)
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28217,7 +28304,7 @@
 		(layer "F.Cu")
 		(uuid "b32ce4f5-a24a-5529-8adf-4fbba9910a69")
 		(transform
-			(translate 105.5 66.75)
+			(translate 39 56.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -28226,6 +28313,7 @@
 		(property "Reference" "C46"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "411ba204-46aa-4a1a-a9d2-c01ba7b67827")
 			(effects
 				(font
@@ -28406,7 +28494,7 @@
 		(layer "F.Cu")
 		(uuid "bc055834-b7d0-596c-998a-b30a1516d3a4")
 		(transform
-			(translate 142.5 44.75)
+			(translate 13.5 60.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -28415,6 +28503,7 @@
 		(property "Reference" "R4"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "281424ae-68af-45aa-9feb-2853350b2ca0")
 			(effects
 				(font
@@ -28595,7 +28684,7 @@
 		(layer "F.Cu")
 		(uuid "bfce126d-1936-5212-b494-910795b1b626")
 		(transform
-			(translate 125.5 66.75)
+			(translate 39 44.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -28604,6 +28693,7 @@
 		(property "Reference" "C50"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3bee07f9-d24b-4a4e-ab7d-bc0fd914eea0")
 			(effects
 				(font
@@ -28784,7 +28874,7 @@
 		(layer "F.Cu")
 		(uuid "bfe4a391-df57-529f-a684-a6130236b172")
 		(transform
-			(translate 110.5 74.75)
+			(translate 19.5 48)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -28793,6 +28883,7 @@
 		(property "Reference" "R34"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5eeefbab-415f-4eed-aa1b-ec5f1e8fb6a1")
 			(effects
 				(font
@@ -28973,19 +29064,19 @@
 		(layer "F.Cu")
 		(uuid "c0e65235-07bd-5b56-adc3-9d0a5e9497a9")
 		(transform
-			(translate 143 77)
-			(rotate 0)
+			(translate 11 41.2)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "DHVQFN, 16 Pin (JEDEC MO-241/VAB, https://assets.nexperia.com/documents/package-information/SOT763-1.pdf)")
 		(tags "DHVQFN NoLead Nexperia_SOT763-1 Texas_BQB0016A")
 		(property "Reference" "U6"
-			(at 0 -3.05 0)
+			(at -5.4 0 0)
 			(layer "F.SilkS")
 			(uuid "aefe0e83-7967-4901-badb-28c59b1ae8a9")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -29408,21 +29499,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at 0 -0.5)
+			(at 0 -0.5 270)
 			(size 0.81 0.81)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "f9db4f7d-203a-40fc-a247-b4302aeab416")
 		)
 		(pad "" smd roundrect
-			(at 0 0.5)
+			(at 0 0.5 270)
 			(size 0.81 0.81)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "6fcd5183-bae4-4c86-ada6-72555e4c7e22")
 		)
 		(pad "1" smd roundrect
-			(at -0.25 -1.6875)
+			(at -0.25 -1.6875 270)
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29430,7 +29521,7 @@
 			(uuid "86642f88-10bc-4003-9d95-eeb6073fb62c")
 		)
 		(pad "2" smd roundrect
-			(at -1.1875 -1.25)
+			(at -1.1875 -1.25 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29438,7 +29529,7 @@
 			(uuid "7c72f0ce-b2ac-4189-9f25-912a28774ff5")
 		)
 		(pad "3" smd roundrect
-			(at -1.1875 -0.75)
+			(at -1.1875 -0.75 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29446,7 +29537,7 @@
 			(uuid "b0937fc6-2e46-423c-877a-b0d481f176e3")
 		)
 		(pad "4" smd roundrect
-			(at -1.1875 -0.25)
+			(at -1.1875 -0.25 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29454,7 +29545,7 @@
 			(uuid "cb2cce0f-89dd-4932-b155-dd598218a093")
 		)
 		(pad "5" smd roundrect
-			(at -1.1875 0.25)
+			(at -1.1875 0.25 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29462,7 +29553,7 @@
 			(uuid "1ee26007-aca3-4665-88d0-d2638774929a")
 		)
 		(pad "6" smd roundrect
-			(at -1.1875 0.75)
+			(at -1.1875 0.75 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29470,7 +29561,7 @@
 			(uuid "d8c56811-aa6b-4eb3-8272-783dde3f7958")
 		)
 		(pad "7" smd roundrect
-			(at -1.1875 1.25)
+			(at -1.1875 1.25 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29478,7 +29569,7 @@
 			(uuid "b1538a50-42c7-4cbf-963a-a65657fa73d0")
 		)
 		(pad "8" smd roundrect
-			(at -0.25 1.6875)
+			(at -0.25 1.6875 270)
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29486,7 +29577,7 @@
 			(uuid "9a68ee7f-857b-4bd3-a80b-2b900319e550")
 		)
 		(pad "9" smd roundrect
-			(at 0.25 1.6875)
+			(at 0.25 1.6875 270)
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29494,7 +29585,7 @@
 			(uuid "e011c051-b157-40da-8383-858778d6d84b")
 		)
 		(pad "10" smd roundrect
-			(at 1.1875 1.25)
+			(at 1.1875 1.25 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29502,7 +29593,7 @@
 			(uuid "120ed7b4-33b9-4859-bf66-39e49bd7fd28")
 		)
 		(pad "11" smd roundrect
-			(at 1.1875 0.75)
+			(at 1.1875 0.75 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29510,7 +29601,7 @@
 			(uuid "85636f4a-df10-4edc-960f-2abd6986f433")
 		)
 		(pad "12" smd roundrect
-			(at 1.1875 0.25)
+			(at 1.1875 0.25 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29518,7 +29609,7 @@
 			(uuid "2dff04af-37ad-4887-91dd-0e223466a33d")
 		)
 		(pad "13" smd roundrect
-			(at 1.1875 -0.25)
+			(at 1.1875 -0.25 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29526,7 +29617,7 @@
 			(uuid "29f6e189-8d2e-46de-b19e-3f66e5535262")
 		)
 		(pad "14" smd roundrect
-			(at 1.1875 -0.75)
+			(at 1.1875 -0.75 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29534,7 +29625,7 @@
 			(uuid "211cf2a9-04f9-4db9-8ca9-320b58963065")
 		)
 		(pad "15" smd roundrect
-			(at 1.1875 -1.25)
+			(at 1.1875 -1.25 270)
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29542,7 +29633,7 @@
 			(uuid "54fb22b5-e257-43cb-9c19-6691aa3add1b")
 		)
 		(pad "16" smd roundrect
-			(at 0.25 -1.6875)
+			(at 0.25 -1.6875 270)
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29550,7 +29641,7 @@
 			(uuid "ae56decc-51d6-4260-b9ff-a7ce3a59d9dc")
 		)
 		(pad "17" smd rect
-			(at 0 0)
+			(at 0 0 270)
 			(size 1 2)
 			(property pad_prop_heatsink)
 			(layers "F.Cu" "F.Mask")
@@ -29575,7 +29666,7 @@
 		(layer "F.Cu")
 		(uuid "c25a9a9b-351d-5396-b33c-1b1c53336a40")
 		(transform
-			(translate 120.5 66.75)
+			(translate 34.4 44.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -29584,6 +29675,7 @@
 		(property "Reference" "C49"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "195e1039-cb4b-408c-8ded-5f5f1ff0113d")
 			(effects
 				(font
@@ -29764,8 +29856,8 @@
 		(layer "F.Cu")
 		(uuid "c3900de3-390e-54bd-9bf2-b77eb46d5853")
 		(transform
-			(translate 78.5 86.25)
-			(rotate 0)
+			(translate 29.8 47.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
@@ -29773,6 +29865,7 @@
 		(property "Reference" "U8"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "39d7dfbe-8b8c-4232-8f73-8a9ebd9de6b8")
 			(effects
 				(font
@@ -30095,7 +30188,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -30103,7 +30196,7 @@
 			(uuid "9b20100a-a93e-4e43-a238-f4f1bfb8d3f4")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -30111,7 +30204,7 @@
 			(uuid "ba24c9ae-8794-438d-9a1b-27660c30b0bd")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -30119,7 +30212,7 @@
 			(uuid "4195065d-a8c5-47ba-8535-bb3feed6b229")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -30127,7 +30220,7 @@
 			(uuid "7dde377f-47ac-4e97-8ba1-4a3c93b43bc1")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -30135,7 +30228,7 @@
 			(uuid "ba080c45-9075-4732-93db-74074676cbc3")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -30159,7 +30252,7 @@
 		(layer "F.Cu")
 		(uuid "c3ab47b8-3602-5bde-aab7-b53e8ffb452c")
 		(transform
-			(translate 90.5 96.75)
+			(translate 53.2 37.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -30168,6 +30261,7 @@
 		(property "Reference" "C55"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e2d3aa0d-9503-48f1-be53-c55ee7f2b694")
 			(effects
 				(font
@@ -30599,7 +30693,7 @@
 		(layer "F.Cu")
 		(uuid "cf8c9488-d29e-5123-9336-c39af6630b07")
 		(transform
-			(translate 135.5 74.75)
+			(translate 39 50.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -30608,6 +30702,7 @@
 		(property "Reference" "R39"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "20139909-bc18-4fa4-aa5e-f3c9b0048ac0")
 			(effects
 				(font
@@ -30788,7 +30883,7 @@
 		(layer "F.Cu")
 		(uuid "cfe3bdbd-6867-54c5-8bf2-da838b164f18")
 		(transform
-			(translate 105.5 44.75)
+			(translate 21.5 21.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -30797,6 +30892,7 @@
 		(property "Reference" "FB2"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6edc7c17-c020-4a16-bef5-c5afbd825113")
 			(effects
 				(font
@@ -30997,12 +31093,12 @@
 		(descr "2x-dip-switch SPST , Piano, row spacing 7.62 mm (300 mils), body size 10.8x6.64mm")
 		(tags "DIP Switch SPST Piano 7.62mm 300mil")
 		(property "Reference" "SW3"
-			(at 3.81 -3.11 0)
+			(at 3.5 -3.8 0)
 			(layer "F.SilkS")
 			(uuid "36c7b7b7-f06d-400b-8881-0db85d9b72aa")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -31411,7 +31507,7 @@
 		(layer "F.Cu")
 		(uuid "d24058e3-565b-5d67-825c-bdf17415e506")
 		(transform
-			(translate 85.5 24.75)
+			(translate 33.5 6.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -31420,6 +31516,7 @@
 		(property "Reference" "R43"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "66b407b9-7154-44f5-be1d-bf4d315f85c1")
 			(effects
 				(font
@@ -31600,8 +31697,8 @@
 		(layer "F.Cu")
 		(uuid "d5be547c-773c-5e5b-888f-894d978bc871")
 		(transform
-			(translate 124.5 96.75)
-			(rotate 0)
+			(translate 48.2 13.5)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -31609,6 +31706,7 @@
 		(property "Reference" "R41"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e5c0255d-d0e8-46f0-a939-afc45604f627")
 			(effects
 				(font
@@ -31757,7 +31855,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -31765,7 +31863,7 @@
 			(uuid "856c3970-54ee-4d7d-8bd4-ce27adec026b")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -31789,7 +31887,7 @@
 		(layer "F.Cu")
 		(uuid "d86e4487-33b3-5c04-a410-daee3027d44b")
 		(transform
-			(translate 120.5 38.75)
+			(translate 38.2 26.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -31798,6 +31896,7 @@
 		(property "Reference" "C12"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0384206b-c887-40c5-9be3-7a5fd4da6ef8")
 			(effects
 				(font
@@ -31978,7 +32077,7 @@
 		(layer "F.Cu")
 		(uuid "d9d7d168-65b5-5df0-a2bf-ed9b8932f0be")
 		(transform
-			(translate 127.5 6.25)
+			(translate 28.5 15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -31987,6 +32086,7 @@
 		(property "Reference" "C37"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "901f0b85-93f6-4cdc-bd44-533533c669d2")
 			(effects
 				(font
@@ -32167,8 +32267,8 @@
 		(layer "F.Cu")
 		(uuid "db6776f3-b5e7-5e9a-8a90-8c4e1b6fcba6")
 		(transform
-			(translate 92.5 86.25)
-			(rotate 0)
+			(translate 39 47.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
@@ -32176,6 +32276,7 @@
 		(property "Reference" "U10"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "9ef332dc-5cca-455e-98b7-dd1ae9948de4")
 			(effects
 				(font
@@ -32498,7 +32599,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32506,7 +32607,7 @@
 			(uuid "83e4203b-b633-4cbb-8c2a-f0f669f2f5a6")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32514,7 +32615,7 @@
 			(uuid "8e5f49a8-061c-46cf-a9ab-729d29cc3a34")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32522,7 +32623,7 @@
 			(uuid "55e4b02c-3d08-48e9-a644-bb471cf44508")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32530,7 +32631,7 @@
 			(uuid "ae8c163c-1da8-4c63-9b62-f53a9776d4cb")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32538,7 +32639,7 @@
 			(uuid "5ce73de0-41bb-40f5-a6bb-6fd81b67a24f")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32562,8 +32663,8 @@
 		(layer "F.Cu")
 		(uuid "ddca243e-8184-5484-81ef-5990ab68bb7f")
 		(transform
-			(translate 99.5 86.25)
-			(rotate 0)
+			(translate 25.2 53.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
@@ -32571,6 +32672,7 @@
 		(property "Reference" "U11"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "525cc0e9-8a27-4425-a06f-823cce2762ed")
 			(effects
 				(font
@@ -32893,7 +32995,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32901,7 +33003,7 @@
 			(uuid "c73dd3ae-27b1-460b-b617-a00700670c74")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32909,7 +33011,7 @@
 			(uuid "a2939f4c-c8d3-4225-a22e-c375171418c7")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32917,7 +33019,7 @@
 			(uuid "444ec6b9-e407-4dcb-9ca5-332b3ceea700")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32925,7 +33027,7 @@
 			(uuid "455dc670-8c98-4d07-bf3d-c2489eefa8ad")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32933,7 +33035,7 @@
 			(uuid "638e2454-35a7-4dd4-96f3-92eca7de1832")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32957,7 +33059,7 @@
 		(layer "F.Cu")
 		(uuid "de75cb4a-3ed1-56bb-850d-23d2d08fec2a")
 		(transform
-			(translate 110.5 66.75)
+			(translate 25.2 44.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -32966,6 +33068,7 @@
 		(property "Reference" "C47"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "194f2e09-d909-4e95-ba23-a00893d20e4f")
 			(effects
 				(font
@@ -33146,7 +33249,7 @@
 		(layer "F.Cu")
 		(uuid "df272c6f-1bf3-5b70-90e5-d4f144a9eeb6")
 		(transform
-			(translate 80.5 24.75)
+			(translate 17.5 11.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -33155,6 +33258,7 @@
 		(property "Reference" "R23"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d5eaf77c-e6b1-498c-bf69-6d09889309c4")
 			(effects
 				(font
@@ -33343,12 +33447,12 @@
 		(descr "Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x05 2.54mm double row")
 		(property "Reference" "J2"
-			(at 5.655 12.43 0)
+			(at -2.7 5.08 0)
 			(layer "F.SilkS")
 			(uuid "c90850e3-830a-434c-941a-52c204f7ae9b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -34296,7 +34400,7 @@
 		(layer "F.Cu")
 		(uuid "e2ab42db-b76a-5fb9-aff6-acd0497b24e7")
 		(transform
-			(translate 92.5 6.25)
+			(translate 4.4 19.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -34305,6 +34409,7 @@
 		(property "Reference" "C30"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "207af4c1-bb7f-4f60-bb44-6ee54ca139f8")
 			(effects
 				(font
@@ -34485,7 +34590,7 @@
 		(layer "F.Cu")
 		(uuid "e477ed83-5a1b-5a66-8553-699e1d3903eb")
 		(transform
-			(translate 110.5 38.75)
+			(translate 32.6 21.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -34494,6 +34599,7 @@
 		(property "Reference" "C10"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "1ddf0620-1019-43fc-9f78-020d7347c254")
 			(effects
 				(font
@@ -34674,7 +34780,7 @@
 		(layer "F.Cu")
 		(uuid "e49db8ad-cce0-5840-bea2-1abf2fe0abbd")
 		(transform
-			(translate 113 47)
+			(translate 4.3 31.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -34956,7 +35062,7 @@
 		(layer "F.Cu")
 		(uuid "e4baaf02-d78c-5df5-ad0a-4ba184c7f051")
 		(transform
-			(translate 85.5 38.75)
+			(translate 30.2 21.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -34965,6 +35071,7 @@
 		(property "Reference" "C5"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "77cc029b-6c5a-47d0-9a38-2e63f38d428f")
 			(effects
 				(font
@@ -35145,8 +35252,8 @@
 		(layer "F.Cu")
 		(uuid "eceb0168-4426-58a2-9111-1d8fc5879c0c")
 		(transform
-			(translate 85.5 86.25)
-			(rotate 0)
+			(translate 34.4 47.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
@@ -35154,6 +35261,7 @@
 		(property "Reference" "U9"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "708c1d34-dcaa-40ba-8d7a-42dcca229f21")
 			(effects
 				(font
@@ -35476,7 +35584,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -35484,7 +35592,7 @@
 			(uuid "c16a855b-31ee-46e6-a0bd-2e33f8bff140")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -35492,7 +35600,7 @@
 			(uuid "276a332b-5c80-4e27-8a32-d5963be89f1a")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -35500,7 +35608,7 @@
 			(uuid "c2182c6d-940e-448d-af5d-d11bab5c8615")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -35508,7 +35616,7 @@
 			(uuid "9c781e09-05d1-49ee-b217-d6cb32e1b341")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -35516,7 +35624,7 @@
 			(uuid "dc663418-e742-4b53-8a90-d88a12f1672e")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -35540,7 +35648,7 @@
 		(layer "F.Cu")
 		(uuid "ecfcdf27-89b5-50c6-9cbd-35a2023637cd")
 		(transform
-			(translate 105.5 38.75)
+			(translate 31.2 19.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -35549,6 +35657,7 @@
 		(property "Reference" "C9"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "273667dc-9fcd-46fb-bad7-9f15fe4e444d")
 			(effects
 				(font
@@ -35729,19 +35838,19 @@
 		(layer "F.Cu")
 		(uuid "f11bae68-978c-532c-8d16-9e85582391f5")
 		(transform
-			(translate 137 99)
-			(rotate 0)
+			(translate 47.2 39)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U15"
-			(at 0 -3.4 0)
+			(at 0 -4.6 0)
 			(layer "F.SilkS")
 			(uuid "0c52518a-d90f-49a6-9a22-9ac874d79af5")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -36060,7 +36169,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -2.475 -1.905)
+			(at -2.475 -1.905 270)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36068,7 +36177,7 @@
 			(uuid "72f5a56e-52b7-452d-80b2-aa5b92ffaab3")
 		)
 		(pad "2" smd roundrect
-			(at -2.475 -0.635)
+			(at -2.475 -0.635 270)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36076,7 +36185,7 @@
 			(uuid "1803f601-9263-4560-88a9-d3cd11998cb8")
 		)
 		(pad "3" smd roundrect
-			(at -2.475 0.635)
+			(at -2.475 0.635 270)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36084,7 +36193,7 @@
 			(uuid "0fc75bcd-cea2-4c98-bf19-1079cfd08907")
 		)
 		(pad "4" smd roundrect
-			(at -2.475 1.905)
+			(at -2.475 1.905 270)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36092,7 +36201,7 @@
 			(uuid "c2804cce-8926-4e40-a512-004fc0ea2ccc")
 		)
 		(pad "5" smd roundrect
-			(at 2.475 1.905)
+			(at 2.475 1.905 270)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36100,7 +36209,7 @@
 			(uuid "5f88133d-209e-4d39-bf40-d298233afe12")
 		)
 		(pad "6" smd roundrect
-			(at 2.475 0.635)
+			(at 2.475 0.635 270)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36108,7 +36217,7 @@
 			(uuid "b9a1b9d3-7729-426d-a98e-3c34e5d0d378")
 		)
 		(pad "7" smd roundrect
-			(at 2.475 -0.635)
+			(at 2.475 -0.635 270)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36116,7 +36225,7 @@
 			(uuid "407f91f0-34f0-422d-b01b-266cfb3a86c9")
 		)
 		(pad "8" smd roundrect
-			(at 2.475 -1.905)
+			(at 2.475 -1.905 270)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36150,6 +36259,7 @@
 		(property "Reference" "TP2"
 			(at 0 -1.998 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7981c334-b874-49dd-b7d3-6842416abb56")
 			(effects
 				(font
@@ -36316,8 +36426,8 @@
 		(layer "F.Cu")
 		(uuid "f24478b1-b498-5899-aefc-0cb9756e5cd0")
 		(transform
-			(translate 120.5 86.25)
-			(rotate 0)
+			(translate 39 53.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
@@ -36325,6 +36435,7 @@
 		(property "Reference" "U14"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "14e09c4d-ad9e-4de0-a9d0-17c78e43a078")
 			(effects
 				(font
@@ -36647,7 +36758,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36655,7 +36766,7 @@
 			(uuid "3f397697-2f22-4bb3-8c22-d6d13a3cc4b7")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36663,7 +36774,7 @@
 			(uuid "f0b79e08-922c-4539-b16d-e27e2d04aab8")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36671,7 +36782,7 @@
 			(uuid "5ac6689b-20b1-4c97-8262-379014e0a0a8")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36679,7 +36790,7 @@
 			(uuid "1bb7117a-9844-408f-a809-9dd2bdabe08b")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36687,7 +36798,7 @@
 			(uuid "aba75e7a-0c12-4ab1-8f25-39317d99ccd3")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 270)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -36711,7 +36822,7 @@
 		(layer "F.Cu")
 		(uuid "f395fa1c-1309-5ef6-a691-6929515d8888")
 		(transform
-			(translate 70.5 66.75)
+			(translate 9.2 37.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -36720,6 +36831,7 @@
 		(property "Reference" "C39"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "65a58790-3af2-4b7d-9516-20c3dedde620")
 			(effects
 				(font
@@ -36900,7 +37012,7 @@
 		(layer "F.Cu")
 		(uuid "f46cee4b-7ca0-508b-8661-a3c84dbed0c7")
 		(transform
-			(translate 80.5 44.75)
+			(translate 20.5 42.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -36909,6 +37021,7 @@
 		(property "Reference" "C22"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c1f49a73-2d4d-4335-92c4-945c7fbc666e")
 			(effects
 				(font
@@ -37089,19 +37202,19 @@
 		(layer "F.Cu")
 		(uuid "f4b2e385-1b53-5964-8381-e974dda00dff")
 		(transform
-			(translate 93.5 15.25)
-			(rotate 0)
+			(translate 27.8 10.6)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Inductor, Changjiang, FWP252012P, 2.5x2.0x1.2mm, (https://www.lcsc.com/datasheet/C5179444.pdf)")
 		(tags "cjiang fwp molded power shielded")
 		(property "Reference" "L4"
-			(at 0 -1.95 0)
+			(at 2.2 0 0)
 			(layer "F.SilkS")
 			(uuid "17128459-dcbe-46f0-bdd9-b057e8fb76b4")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -37269,7 +37382,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1 0)
+			(at -1 0 90)
 			(size 0.8 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37277,7 +37390,7 @@
 			(uuid "e796fcfa-a7b1-42b9-95ca-fdb0cadc6b11")
 		)
 		(pad "2" smd roundrect
-			(at 1 0)
+			(at 1 0 90)
 			(size 0.8 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37301,19 +37414,19 @@
 		(layer "F.Cu")
 		(uuid "fa414494-2a90-5e33-9fb7-1478958e8372")
 		(transform
-			(translate 147 99)
-			(rotate 0)
+			(translate 53.2 46.5)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "MSOP, 8 Pin (https://www.jedec.org/system/files/docs/mo-187F.pdf variant AA)")
 		(tags "MSOP SO")
 		(property "Reference" "U16"
-			(at 0 -2.45 0)
+			(at 0 -3 0)
 			(layer "F.SilkS")
 			(uuid "3cb29aea-f29b-4f01-8492-3da1e6b2849f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -37632,7 +37745,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -2.1125 -0.975)
+			(at -2.1125 -0.975 270)
 			(size 1.625 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37640,7 +37753,7 @@
 			(uuid "f5af48a7-924a-4f3b-b795-701909e41864")
 		)
 		(pad "2" smd roundrect
-			(at -2.1125 -0.325)
+			(at -2.1125 -0.325 270)
 			(size 1.625 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37648,7 +37761,7 @@
 			(uuid "8520f94d-4148-4db6-b0d4-56edafd8ccdd")
 		)
 		(pad "3" smd roundrect
-			(at -2.1125 0.325)
+			(at -2.1125 0.325 270)
 			(size 1.625 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37656,7 +37769,7 @@
 			(uuid "c888e877-e45e-4cbd-b96f-d61de3c84691")
 		)
 		(pad "4" smd roundrect
-			(at -2.1125 0.975)
+			(at -2.1125 0.975 270)
 			(size 1.625 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37664,7 +37777,7 @@
 			(uuid "8bed744c-fbde-4616-aba2-c50c18359496")
 		)
 		(pad "5" smd roundrect
-			(at 2.1125 0.975)
+			(at 2.1125 0.975 270)
 			(size 1.625 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37672,7 +37785,7 @@
 			(uuid "da26673b-45e1-4089-a305-5167e3218740")
 		)
 		(pad "6" smd roundrect
-			(at 2.1125 0.325)
+			(at 2.1125 0.325 270)
 			(size 1.625 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37680,7 +37793,7 @@
 			(uuid "da488c6c-4fe9-43b6-b8b2-12e68e519cdb")
 		)
 		(pad "7" smd roundrect
-			(at 2.1125 -0.325)
+			(at 2.1125 -0.325 270)
 			(size 1.625 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37688,7 +37801,7 @@
 			(uuid "4fe6756d-6cdc-4057-9110-015d3a3aba80")
 		)
 		(pad "8" smd roundrect
-			(at 2.1125 -0.975)
+			(at 2.1125 -0.975 270)
 			(size 1.625 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37712,7 +37825,7 @@
 		(layer "F.Cu")
 		(uuid "fdfc4b47-9e30-5a3f-b0c1-7e678af708de")
 		(transform
-			(translate 105.5 74.75)
+			(translate 16.2 49.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -37721,6 +37834,7 @@
 		(property "Reference" "R33"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ca1322ea-1125-4fce-b947-705bba079cb5")
 			(effects
 				(font
@@ -37901,7 +38015,7 @@
 		(layer "F.Cu")
 		(uuid "fdfd551e-210f-5b10-8fd0-ca5f2174b714")
 		(transform
-			(translate 76.5 15.25)
+			(translate 17.5 9.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -38102,7 +38216,7 @@
 		(layer "F.Cu")
 		(uuid "ff4d517a-bbe2-5274-9498-08ae4bab5774")
 		(transform
-			(translate 125.5 74.75)
+			(translate 29.8 50.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -38111,6 +38225,7 @@
 		(property "Reference" "R37"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b7e1a6a2-6834-498b-95df-d0d44ab9d2ce")
 			(effects
 				(font
@@ -38291,7 +38406,7 @@
 		(layer "F.Cu")
 		(uuid "ffd0d8a6-17c9-59df-94eb-b1f96d2c2ee0")
 		(transform
-			(translate 75.5 55.25)
+			(translate 39.6 60.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -38300,6 +38415,7 @@
 		(property "Reference" "R7"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "81ef721a-1f23-4c31-9e2f-fab2eb6febea")
 			(effects
 				(font
