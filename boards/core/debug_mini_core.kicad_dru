@@ -1,29 +1,47 @@
 (version 1)
 
-# Debug Mini Core — Custom DRC Rules Skeleton (4-layer JLCPCB standard 1.6 mm)
-# Refine netclass/diffpair dimensions after confirming exact JLC 4-layer stackup
-# (e.g. JLC04161H-7628 vs JLC04161H-3313) per pcb-layout/references/usb-impedance.md.
+# Debug Mini Core — JLCPCB 4-Layer 1.6 mm Standard Rules (JLC04161H-7628, 1oz/0.5oz, ENIG, Black Mask)
+# Reference: https://jlcpcb.com/impedance & https://jlcpcb.com/capabilities/pcb-capabilities
+# Stackup: F.Cu(35um) / 7628(210.4um, Er=4.4) / In1.Cu(GND, 15.2um) / Core(1065um, Er=4.6) / In2.Cu(PWR, 15.2um) / 7628(210.4um, Er=4.4) / B.Cu(35um)
 
-# Keep USB 2.0 HS differential pair separated from unrelated copper by >= 0.25 mm.
-(rule "USB HS diff pair isolation"
+# 1. Free-tier JLCPCB 4-layer via drill floor (0.20 mm drill / 0.45 mm pad = zero surcharge).
+(rule "JLCPCB 4L free via drill floor"
+	(constraint hole_size (min 0.20mm))
+	(condition "A.Type == 'Via'")
+)
+
+# 2. USB 2.0 HS 90-ohm differential pair isolation from unrelated copper (>= 0.25 mm on routes/zones; 0.22/0.15 mm pair on 7628).
+(rule "USB HS 90R diff pair isolation"
 	(constraint clearance (min 0.25mm))
-	(condition "A.inDiffPair('USB_D') && !B.inDiffPair('USB_D')")
+	(condition "A.NetClass == 'USB_Diff90' && B.NetClass != 'USB_Diff90' && !(A.Type == 'Pad' && B.Type == 'Pad')")
 )
 
-# Keep CAN-FD and RS485 differential bus traces well-cleared from low-voltage logic.
-(rule "Industrial bus clearance"
+# 3. CAN-FD & RS485 120-ohm differential bus clearance from unrelated low-voltage nets (>= 0.20 mm on routes/zones).
+(rule "Industrial bus 120R isolation"
 	(constraint clearance (min 0.20mm))
-	(condition "(A.NetName == '/04 Industrial Bus PHYs/CAN_H' || A.NetName == '/04 Industrial Bus PHYs/CAN_L' || A.NetName == '/04 Industrial Bus PHYs/RS485_A' || A.NetName == '/04 Industrial Bus PHYs/RS485_B') && !(B.NetName == '/04 Industrial Bus PHYs/CAN_H' || B.NetName == '/04 Industrial Bus PHYs/CAN_L' || B.NetName == '/04 Industrial Bus PHYs/RS485_A' || B.NetName == '/04 Industrial Bus PHYs/RS485_B')")
+	(condition "A.NetClass == 'Bus_Diff120' && B.NetClass != 'Bus_Diff120' && !(A.Type == 'Pad' && B.Type == 'Pad')")
 )
 
-# Standard copper-to-board-edge clearance (K30 aluminum slot guide rails on left/right edges
-# additionally have dedicated keepout zones >= 1.8 mm on the PCB; CHASSIS_SHIELD pads TP1/TP2 intentionally contact rails).
+# 4. Power net routing & plane clearance (>= 0.20 mm on tracks/vias/zones; allows 0.15 mm fine-pitch IC pads like MSOP-10).
+(rule "Power track and zone clearance"
+	(constraint clearance (min 0.20mm))
+	(condition "A.NetClass == 'Power' && B.NetName != A.NetName && !(A.Type == 'Pad' && B.Type == 'Pad')")
+)
+
+# 5. CHASSIS_SHIELD (K30 aluminum enclosure bleed net) clearance from internal signal/power copper (>= 0.30 mm on routes/zones).
+(rule "Chassis shield clearance"
+	(constraint clearance (min 0.30mm))
+	(condition "A.NetName == '/01 Power & USB-C/CHASSIS_SHIELD' && B.NetName != '/01 Power & USB-C/CHASSIS_SHIELD' && !(A.Type == 'Pad' && B.Type == 'Pad')")
+)
+
+# 6. Board edge copper clearance (JLCPCB routed min 0.20 mm -> 0.35 mm engineering margin;
+#    K30 side slide rails additionally have 1.8 mm Keepout Rule Areas; TP1/TP2 CHASSIS_SHIELD sit 0.05 mm inside edge).
 (rule "General board edge copper clearance"
-	(constraint edge_clearance (min 0.40mm))
+	(constraint edge_clearance (min 0.35mm))
 	(condition "A.NetName != '/01 Power & USB-C/CHASSIS_SHIELD'")
 )
 
 (rule "Allow K30 CHASSIS_SHIELD rail contact pads"
-	(constraint edge_clearance (min 0.0mm))
+	(constraint edge_clearance (min 0.04mm))
 	(condition "A.NetName == '/01 Power & USB-C/CHASSIS_SHIELD'")
 )

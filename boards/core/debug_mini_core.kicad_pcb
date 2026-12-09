@@ -48,7 +48,7 @@
 			(layer "F.Mask"
 				(type "Top Solder Mask")
 				(color "Black")
-				(thickness 0.01)
+				(thickness 0.015)
 			)
 			(layer "F.Cu"
 				(type "copper")
@@ -57,8 +57,8 @@
 			(layer "dielectric 1"
 				(type "prepreg")
 				(thickness 0.2104)
-				(material "FR4")
-				(epsilon_r 4.6)
+				(material "FR4-7628")
+				(epsilon_r 4.4)
 				(loss_tangent 0.02)
 				(spec_frequency 1000000000)
 				(dielectric_model constant)
@@ -70,7 +70,7 @@
 			(layer "dielectric 2"
 				(type "core")
 				(thickness 1.065)
-				(material "FR4")
+				(material "FR4-Core")
 				(epsilon_r 4.6)
 				(loss_tangent 0.02)
 				(spec_frequency 1000000000)
@@ -83,8 +83,8 @@
 			(layer "dielectric 3"
 				(type "prepreg")
 				(thickness 0.2104)
-				(material "FR4")
-				(epsilon_r 4.6)
+				(material "FR4-7628")
+				(epsilon_r 4.4)
 				(loss_tangent 0.02)
 				(spec_frequency 1000000000)
 				(dielectric_model constant)
@@ -96,7 +96,7 @@
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
 				(color "Black")
-				(thickness 0.01)
+				(thickness 0.015)
 			)
 			(layer "B.Paste"
 				(type "Bottom Solder Paste")
@@ -106,7 +106,7 @@
 				(color "White")
 			)
 			(copper_finish "ENIG")
-			(dielectric_constraints no)
+			(dielectric_constraints yes)
 		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
@@ -1136,7 +1136,7 @@
 		(layer "F.Cu")
 		(uuid "08104c90-b2c0-5aac-afe9-faa5b80748ae")
 		(transform
-			(translate 1 36.5)
+			(translate 1.05 36.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -36141,7 +36141,7 @@
 		(layer "F.Cu")
 		(uuid "f1a48eba-5386-5700-bc4a-17e299feff21")
 		(transform
-			(translate 58 36.5)
+			(translate 57.95 36.5)
 			(rotate 0)
 			(scale 1 1)
 		)
