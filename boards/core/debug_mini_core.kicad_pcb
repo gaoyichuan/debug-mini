@@ -556,6 +556,7 @@
 		(property "Reference" "D6"
 			(at 0 2.9 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0d633bbb-66a5-4529-bad7-cf5f9634e9dd")
 			(effects
 				(font
@@ -2384,14 +2385,14 @@
 		(descr "https://www.ti.com/lit/ds/symlink/tps62933.pdf")
 		(tags "SOT-583-8")
 		(property "Reference" "U4"
-			(at 0.4 -2.4 0)
+			(at 2 -2.6 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "f0167ac4-5c70-43c2-b60c-1d0f74c31e43")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -2717,13 +2718,13 @@
 		(descr "Through hole angled pin header, 2x03, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x03 2.54mm double row")
 		(property "Reference" "J4"
-			(at -2.35 0 0)
+			(at -2.1 2.54 0)
 			(layer "F.SilkS")
 			(uuid "34d1367b-a09d-4834-8f62-24e635229e19")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3362,14 +3363,13 @@
 		(descr "SHOU HAN TS24CA right-angle side-actuated SPST-NO micro tactile switch, 4.7x2.25x1.9mm, LCSC C393942 (https://www.lcsc.com/datasheet/lcsc_datasheet_2404241539_SHOU-HAN-TS24CA_C393942.pdf)")
 		(tags "switch tactile push SPST right-angle horizontal SMD TS24CA Shouhan")
 		(property "Reference" "SW1"
-			(at 0 -3.55 0)
+			(at 0 2.3 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "a1b2c3d4-1001-4000-8000-000000000001")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3891,6 +3891,7 @@
 		(property "Reference" "L2"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "36cfdf74-eebe-4be8-a198-baa6523ce4fa")
 			(effects
 				(font
@@ -4769,14 +4770,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U7"
-			(at 0 -2.4 0)
+			(at -4.2 0.6 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "a9af4c54-5f69-49e7-9c5f-96a5a451c15e")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5368,13 +5368,13 @@
 		(descr "SHOU HAN MSK13C02 right-angle miniature SP3T SMD slide switch, 9.6x2.8x1.4mm, pin 3=COM, pins 1/2/4=throws, LCSC C2681567 (https://www.lcsc.com/datasheet/lcsc_datasheet_2407161403_SHOU-HAN-MSK13C02_C2681567.pdf)")
 		(tags "switch slide SP3T right-angle horizontal SMD MSK13C02 Shouhan")
 		(property "Reference" "SW2"
-			(at 0 -2.8 0)
+			(at 6.2 -2.3 0)
 			(layer "F.SilkS")
 			(uuid "b2c3d4e5-2002-4000-8000-000000000001")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5975,13 +5975,13 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D2"
-			(at 0 -1.43 0)
+			(at 0 -2.1 0)
 			(layer "F.SilkS")
 			(uuid "5db72e25-f2ba-48e3-8ef2-86281f65109f")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -7367,6 +7367,7 @@
 		(property "Reference" "D7"
 			(at 0 -3 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "8959ca02-890c-49dd-89d7-835a0d2b3795")
 			(effects
 				(font
@@ -7787,13 +7788,13 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D3"
-			(at 0 -1.43 0)
+			(at 0 -2.1 0)
 			(layer "F.SilkS")
 			(uuid "c056d1b3-b62b-40ea-8b06-4a71b2ce40d7")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8227,13 +8228,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U2"
-			(at 2.4 -2.1 0)
+			(at 2.4 2.5 0)
 			(layer "F.SilkS")
 			(uuid "00bf147f-2646-4eda-b51d-89a9e6fb186c")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -9004,6 +9005,7 @@
 		(property "Reference" "Q2"
 			(at 2.8 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4ababb96-cd0a-424e-879a-4ec7b07864b3")
 			(effects
 				(font
@@ -9615,6 +9617,7 @@
 		(property "Reference" "R19"
 			(at 0 -1.8 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "efdac1c6-c9f1-4ae0-a8cc-a0883b58f611")
 			(effects
 				(font
@@ -9815,13 +9818,13 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D13"
-			(at 0 -1.43 0)
+			(at 0 -2.1 0)
 			(layer "F.SilkS")
 			(uuid "650f8081-3e16-4a15-990a-e84f731fb346")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -11507,13 +11510,13 @@
 		(descr "MSOP, 10 Pin (JEDEC MO-187 variation BA, 0.85mm body thickness, https://www.jedec.org/system/files/docs/mo-187F.pdf)")
 		(tags "MSOP SO TSSOP-10_3x3mm_P0.5mm")
 		(property "Reference" "U5"
-			(at -3.2 0 0)
+			(at -3.8 0 0)
 			(layer "F.SilkS")
 			(uuid "1216cdeb-779a-4d5d-885c-d92b04ffe7e1")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -12126,6 +12129,7 @@
 		(property "Reference" "Q1"
 			(at 2.8 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7ab2d644-8626-41a9-bf26-befdb52683a8")
 			(effects
 				(font
@@ -13687,6 +13691,7 @@
 		(property "Reference" "D10"
 			(at -2.9 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "408efe3e-80ce-42c0-8e7b-d96e9edab343")
 			(effects
 				(font
@@ -14271,6 +14276,7 @@
 		(property "Reference" "Y1"
 			(at 0 2.8 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "52c86a24-3ae7-4f28-8d53-5717b8262aad")
 			(effects
 				(font
@@ -15059,6 +15065,7 @@
 		(property "Reference" "D9"
 			(at -2.9 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "18478f73-4d96-4f26-8a78-e91503428cdc")
 			(effects
 				(font
@@ -17543,13 +17550,13 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D12"
-			(at 0 -1.43 0)
+			(at 0 -2.1 0)
 			(layer "F.SilkS")
 			(uuid "90decbf7-4d41-4f89-afeb-925599f045c2")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18363,14 +18370,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U12"
-			(at 0 -2.4 0)
+			(at -4.4 0 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "259fe90b-10cf-47c5-8575-24ae5a0ac5fa")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18759,13 +18765,13 @@
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U3"
-			(at 0 -2 0)
+			(at 3.2 -3.2 0)
 			(layer "F.SilkS")
 			(uuid "903deb1e-6fa6-4091-8aaf-5d6557f5e919")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -20136,6 +20142,7 @@
 		(property "Reference" "L3"
 			(at 0 -2.6 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3c13a367-469f-4778-b969-e3cfead42837")
 			(effects
 				(font
@@ -20870,8 +20877,8 @@
 			(uuid "a144ce76-cc23-44fb-8108-bf18e64a4c3d")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -22465,13 +22472,13 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D4"
-			(at 0 -1.43 0)
+			(at 0 -2.1 0)
 			(layer "F.SilkS")
 			(uuid "9cb35250-1617-4398-a5c3-e4c85a7cbaeb")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -23096,13 +23103,13 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D5"
-			(at 0 -1.43 0)
+			(at 0 -2.1 0)
 			(layer "F.SilkS")
 			(uuid "1afef0b5-cfe6-488d-97cf-f22143d72b53")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -23348,6 +23355,7 @@
 		(property "Reference" "L1"
 			(at 3.6 -4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4b636e87-d095-40a3-a7de-b01c54645c51")
 			(effects
 				(font
@@ -24036,14 +24044,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U13"
-			(at 0 -2.4 0)
+			(at -4.4 0 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "2608dc90-ebd8-4a5a-981a-ea2dbdf6a382")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -26334,6 +26341,7 @@
 		(property "Reference" "D8"
 			(at 0 -2.8 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "1ce8fb76-d56d-4d9f-beb0-bcb7263f7dd9")
 			(effects
 				(font
@@ -27108,13 +27116,13 @@
 		(descr "Through hole angled pin header, 2x07, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x07 2.54mm double row")
 		(property "Reference" "J3"
-			(at -2.35 10.16 0)
+			(at -2.1 7.62 0)
 			(layer "F.SilkS")
 			(uuid "6db1b840-24d7-442f-9eba-641b1f0f0206")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -28384,13 +28392,13 @@
 		(descr "LQFP, 100 Pin (https://www.nxp.com/docs/en/package-information/SOT407-1.pdf)")
 		(tags "LQFP QFP")
 		(property "Reference" "U1"
-			(at 9.6 0 0)
+			(at 9.8 0 0)
 			(layer "F.SilkS")
 			(uuid "7eb54c5d-9075-49a9-9ae5-0698ae443892")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -30367,13 +30375,13 @@
 		(descr "DHVQFN, 16 Pin (JEDEC MO-241/VAB, https://assets.nexperia.com/documents/package-information/SOT763-1.pdf)")
 		(tags "DHVQFN NoLead Nexperia_SOT763-1 Texas_BQB0016A")
 		(property "Reference" "U6"
-			(at -3.6 0 0)
+			(at -3.4 0 0)
 			(layer "F.SilkS")
 			(uuid "aefe0e83-7967-4901-badb-28c59b1ae8a9")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -31159,14 +31167,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U8"
-			(at 0 -2.4 0)
+			(at -4.2 1.2 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "39d7dfbe-8b8c-4232-8f73-8a9ebd9de6b8")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -31746,13 +31753,13 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D1"
-			(at 0 -1.43 0)
+			(at 0 -2.1 0)
 			(layer "F.SilkS")
 			(uuid "d3a7ef25-1db3-4938-8dab-468b876bf938")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -32389,13 +32396,13 @@
 		(descr "2x-dip-switch SPST , Piano, row spacing 7.62 mm (300 mils), body size 10.8x6.64mm")
 		(tags "DIP Switch SPST Piano 7.62mm 300mil")
 		(property "Reference" "SW3"
-			(at 3.5 -4 0)
+			(at 3.5 -4.4 0)
 			(layer "F.SilkS")
 			(uuid "36c7b7b7-f06d-400b-8881-0db85d9b72aa")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -33001,13 +33008,13 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D11"
-			(at 0 -1.43 0)
+			(at 0 -2.1 0)
 			(layer "F.SilkS")
 			(uuid "21dc27a1-4f62-4723-8e07-601c18502f7e")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -33821,14 +33828,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U10"
-			(at 0 -2.4 0)
+			(at 4.5 -2 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "9ef332dc-5cca-455e-98b7-dd1ae9948de4")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -34217,14 +34223,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U11"
-			(at 0 -2.4 0)
+			(at 4.5 -1.8 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "525cc0e9-8a27-4425-a06f-823cce2762ed")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -34994,13 +34999,13 @@
 		(descr "Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x05 2.54mm double row")
 		(property "Reference" "J2"
-			(at -2.35 10.16 0)
+			(at -2.1 5.08 0)
 			(layer "F.SilkS")
 			(uuid "c90850e3-830a-434c-941a-52c204f7ae9b")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -36340,7 +36345,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -36806,14 +36811,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U9"
-			(at 0 -2.4 0)
+			(at 4.5 -2.1 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "708c1d34-dcaa-40ba-8d7a-42dcca229f21")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -37392,13 +37396,13 @@
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U15"
-			(at -3.6 4.8 0)
+			(at -3.6 5 0)
 			(layer "F.SilkS")
 			(uuid "0c52518a-d90f-49a6-9a22-9ac874d79af5")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -37980,14 +37984,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U14"
-			(at 0 -2.4 0)
+			(at -4.4 0 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "14e09c4d-ad9e-4de0-a9d0-17c78e43a078")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -38758,6 +38761,7 @@
 		(property "Reference" "L4"
 			(at -2 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "17128459-dcbe-46f0-bdd9-b057e8fb76b4")
 			(effects
 				(font
@@ -38968,13 +38972,13 @@
 		(descr "MSOP, 8 Pin (https://www.jedec.org/system/files/docs/mo-187F.pdf variant AA)")
 		(tags "MSOP SO")
 		(property "Reference" "U16"
-			(at 0 2.4 0)
+			(at -3.6 2.2 0)
 			(layer "F.SilkS")
 			(uuid "3cb29aea-f29b-4f01-8492-3da1e6b2849f")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 1 1)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -39571,6 +39575,7 @@
 		(property "Reference" "F1"
 			(at 0 -2 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c1690fa4-9a07-4516-b835-8f81ac38924b")
 			(effects
 				(font
