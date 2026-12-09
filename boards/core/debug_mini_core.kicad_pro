@@ -675,10 +675,10 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.127,
+        "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.22,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -686,10 +686,29 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
+        "track_width": 0.16,
         "tuning_profile": "",
-        "via_diameter": 0.5,
-        "via_drill": 0.3,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.22,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB_Diff90",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.22,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
         "wire_width": 6
       },
       {
@@ -697,36 +716,17 @@
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.25,
+        "diff_pair_width": 0.15,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "Bus_Diff",
+        "name": "Bus_Diff120",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 5,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.15,
         "tuning_profile": "",
-        "via_diameter": 0.5,
-        "via_drill": 0.3,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.15,
-        "diff_pair_gap": 0.2,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.25,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 10,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.4,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.55,
         "via_drill": 0.3,
         "wire_width": 6
       },
@@ -735,17 +735,55 @@
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.25,
+        "diff_pair_width": 0.22,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "USB_Diff90",
+        "name": "DAP_Fast",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.15,
         "tuning_profile": "",
-        "via_diameter": 0.5,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.22,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Analog_Kelvin",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.22,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 10,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.55,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -759,32 +797,124 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "Power",
-        "pattern": "*VBUS*"
+        "netclass": "USB_Diff90",
+        "pattern": "*USB_DP"
+      },
+      {
+        "netclass": "USB_Diff90",
+        "pattern": "*USB_DM"
+      },
+      {
+        "netclass": "USB_Diff90",
+        "pattern": "Net-(J1-D+*)"
+      },
+      {
+        "netclass": "USB_Diff90",
+        "pattern": "Net-(J1-D-*)"
+      },
+      {
+        "netclass": "Bus_Diff120",
+        "pattern": "*/CAN_H"
+      },
+      {
+        "netclass": "Bus_Diff120",
+        "pattern": "*/CAN_L"
+      },
+      {
+        "netclass": "Bus_Diff120",
+        "pattern": "Net-(U15-CAN*)"
+      },
+      {
+        "netclass": "Bus_Diff120",
+        "pattern": "*/RS485_A"
+      },
+      {
+        "netclass": "Bus_Diff120",
+        "pattern": "*/RS485_B"
+      },
+      {
+        "netclass": "DAP_Fast",
+        "pattern": "*DAP_SWCLK*"
+      },
+      {
+        "netclass": "DAP_Fast",
+        "pattern": "*DAP_SWDIO*"
+      },
+      {
+        "netclass": "DAP_Fast",
+        "pattern": "*DAP_SWO*"
+      },
+      {
+        "netclass": "DAP_Fast",
+        "pattern": "*DAP_TDI*"
+      },
+      {
+        "netclass": "DAP_Fast",
+        "pattern": "*TGT_SWCLK*"
+      },
+      {
+        "netclass": "DAP_Fast",
+        "pattern": "*TGT_SWDIO*"
+      },
+      {
+        "netclass": "DAP_Fast",
+        "pattern": "*TGT_SWO*"
+      },
+      {
+        "netclass": "DAP_Fast",
+        "pattern": "*TGT_TDI*"
+      },
+      {
+        "netclass": "Analog_Kelvin",
+        "pattern": "*ADC_*"
+      },
+      {
+        "netclass": "Analog_Kelvin",
+        "pattern": "*VOUT_FB"
+      },
+      {
+        "netclass": "Analog_Kelvin",
+        "pattern": "*XTAL*"
       },
       {
         "netclass": "Power",
-        "pattern": "*VDD*"
+        "pattern": "+5V"
       },
       {
         "netclass": "Power",
-        "pattern": "*VOUT*"
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3.3VA"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VDD_SOC"
       },
       {
         "netclass": "Power",
         "pattern": "GND"
       },
       {
-        "netclass": "Bus_Diff",
-        "pattern": "*CAN_*"
+        "netclass": "Power",
+        "pattern": "*/VBUS_RAW"
       },
       {
-        "netclass": "Bus_Diff",
-        "pattern": "*RS485_*"
+        "netclass": "Power",
+        "pattern": "*/VOUT"
       },
       {
-        "netclass": "USB_Diff90",
-        "pattern": "*USB_D*"
+        "netclass": "Power",
+        "pattern": "*/VOUT_SENSE_P"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/VTREF_DAP"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/VREF_IO"
       }
     ]
   },
