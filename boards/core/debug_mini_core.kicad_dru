@@ -13,12 +13,17 @@
 # Keep CAN-FD and RS485 differential bus traces well-cleared from low-voltage logic.
 (rule "Industrial bus clearance"
 	(constraint clearance (min 0.20mm))
-	(condition "(A.NetName == 'CAN_H' || A.NetName == 'CAN_L' || A.NetName == 'RS485_A' || A.NetName == 'RS485_B') && !(B.NetName == 'CAN_H' || B.NetName == 'CAN_L' || B.NetName == 'RS485_A' || B.NetName == 'RS485_B')")
+	(condition "(A.NetName == '/04 Industrial Bus PHYs/CAN_H' || A.NetName == '/04 Industrial Bus PHYs/CAN_L' || A.NetName == '/04 Industrial Bus PHYs/RS485_A' || A.NetName == '/04 Industrial Bus PHYs/RS485_B') && !(B.NetName == '/04 Industrial Bus PHYs/CAN_H' || B.NetName == '/04 Industrial Bus PHYs/CAN_L' || B.NetName == '/04 Industrial Bus PHYs/RS485_A' || B.NetName == '/04 Industrial Bus PHYs/RS485_B')")
 )
 
 # Standard copper-to-board-edge clearance (K30 aluminum slot guide rails on left/right edges
-# additionally require dedicated courtyard/component keepout zones >= 1.8 mm on the PCB).
+# additionally have dedicated keepout zones >= 1.8 mm on the PCB; CHASSIS_SHIELD pads TP1/TP2 intentionally contact rails).
 (rule "General board edge copper clearance"
 	(constraint edge_clearance (min 0.40mm))
-	(condition "A.NetName != 'CHASSIS_SHIELD'")
+	(condition "A.NetName != '/01 Power & USB-C/CHASSIS_SHIELD'")
+)
+
+(rule "Allow K30 CHASSIS_SHIELD rail contact pads"
+	(constraint edge_clearance (min 0.0mm))
+	(condition "A.NetName == '/01 Power & USB-C/CHASSIS_SHIELD'")
 )
