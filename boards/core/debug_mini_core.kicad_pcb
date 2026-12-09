@@ -357,7 +357,7 @@
 		(layer "F.Cu")
 		(uuid "050affce-60c3-5593-b64c-76821753097e")
 		(transform
-			(translate 42.4 9.5)
+			(translate 42.2 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -948,7 +948,7 @@
 		(layer "F.Cu")
 		(uuid "06cf0454-7b98-524b-b6c4-eef1b7b69f70")
 		(transform
-			(translate 34.6 12.1)
+			(translate 34.4 12.1)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1315,8 +1315,8 @@
 		(layer "F.Cu")
 		(uuid "09017903-e927-513a-9ce9-f477a2f33f0e")
 		(transform
-			(translate 53.2 39.8)
-			(rotate 0)
+			(translate 54.5 50.8)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -1473,7 +1473,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1481,7 +1481,7 @@
 			(uuid "59750801-a5b7-417f-832e-65f55e8ccfc3")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1505,8 +1505,8 @@
 		(layer "F.Cu")
 		(uuid "094e9403-3914-5b52-a32b-0dbd8f9ac5c6")
 		(transform
-			(translate 38.2 39.6)
-			(rotate 0)
+			(translate 29 42.3)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -1663,7 +1663,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1671,7 +1671,7 @@
 			(uuid "21138170-57e2-4d27-9ec0-50ed3844f560")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1695,7 +1695,7 @@
 		(layer "F.Cu")
 		(uuid "0ad9c104-7df0-57f9-aa03-119f19eab976")
 		(transform
-			(translate 34.6 10.8)
+			(translate 34.4 10.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1885,8 +1885,8 @@
 		(layer "F.Cu")
 		(uuid "0e7249be-e052-5a40-be54-d2f9988694b9")
 		(transform
-			(translate 31.5 42.6)
-			(rotate 0)
+			(translate 29.5 22.8)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -2043,7 +2043,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -2051,7 +2051,7 @@
 			(uuid "8383e3c9-e3ad-4abf-85bf-367ba2a05080")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3580,7 +3580,7 @@
 		(layer "F.Cu")
 		(uuid "19e29411-9da6-5803-b42e-4ded7da500be")
 		(transform
-			(translate 13.4 18.6)
+			(translate 13.4 18.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -3890,8 +3890,8 @@
 		(layer "F.Cu")
 		(uuid "1b2f40db-7bc8-5ff8-8ec6-3d6b5875edef")
 		(transform
-			(translate 45.4 33.4)
-			(rotate 0)
+			(translate 43.2 42.2)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -4048,7 +4048,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4056,7 +4056,7 @@
 			(uuid "7024d250-dded-4d6c-8f90-834a6c53e0cb")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4080,8 +4080,8 @@
 		(layer "F.Cu")
 		(uuid "1ba2aa5a-ea21-5cc6-8cd0-6ef4f9bdf158")
 		(transform
-			(translate 26 42.6)
-			(rotate 0)
+			(translate 26.5 42.3)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -4238,7 +4238,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4246,7 +4246,7 @@
 			(uuid "808c0e87-6533-486f-bb02-136294caa6d6")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4270,8 +4270,8 @@
 		(layer "F.Cu")
 		(uuid "1d531f84-f2f6-5aa5-88d9-9b617bab7cb5")
 		(transform
-			(translate 25.2 56.4)
-			(rotate 0)
+			(translate 26.15 56.9)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -4428,7 +4428,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4436,7 +4436,7 @@
 			(uuid "531ea90e-7f79-4b96-944c-199707e7baab")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4856,7 +4856,7 @@
 		(layer "F.Cu")
 		(uuid "203fd821-cbbe-55ba-a465-e54c8c0dce89")
 		(transform
-			(translate 27.4 21.8)
+			(translate 28 20.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -5475,8 +5475,8 @@
 		(layer "F.Cu")
 		(uuid "26810968-81c8-59e4-be69-2ba460e42b76")
 		(transform
-			(translate 15.6 35.6)
-			(rotate 90)
+			(translate 15.6 36.5)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -5633,7 +5633,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0 90)
+			(at -0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -5641,7 +5641,7 @@
 			(uuid "772feac3-2731-4738-9fbb-1bb392fa3366")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0 90)
+			(at 0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -5916,7 +5916,7 @@
 		(layer "F.Cu")
 		(uuid "284e1209-846a-5320-8fab-67a6235d1fbb")
 		(transform
-			(translate 19.5 50.8)
+			(translate 19.6 50.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6106,8 +6106,8 @@
 		(layer "F.Cu")
 		(uuid "2881ae9e-1708-512b-b57f-8de508681182")
 		(transform
-			(translate 23.8 12.4)
-			(rotate 0)
+			(translate 30.6 13)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -6264,7 +6264,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -6272,7 +6272,7 @@
 			(uuid "1e4de302-b75c-42d3-82e2-a74d6e478645")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -6486,8 +6486,8 @@
 		(layer "F.Cu")
 		(uuid "2aaf25ec-bd41-5fba-9f5a-64bbc431138d")
 		(transform
-			(translate 15.2 41.6)
-			(rotate 0)
+			(translate 7.2 41.2)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -6644,7 +6644,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 180)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -6652,7 +6652,7 @@
 			(uuid "2b763b79-f9c3-45ab-8e9d-d54ed1b6ccc9")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 180)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -6866,7 +6866,7 @@
 		(layer "F.Cu")
 		(uuid "2dce2cc1-659f-5b2d-8793-69437354c236")
 		(transform
-			(translate 38.2 31.2)
+			(translate 39.6 33.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -7728,8 +7728,8 @@
 		(layer "F.Cu")
 		(uuid "30843621-5422-514b-8085-fd7d398b6c85")
 		(transform
-			(translate 39.8 10.8)
-			(rotate 0)
+			(translate 39.6 11.4)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -7886,7 +7886,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7894,7 +7894,7 @@
 			(uuid "7857c9d7-6e4c-41f3-a4f6-631c26353b3f")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8503,7 +8503,7 @@
 		(layer "F.Cu")
 		(uuid "35331e19-58f3-5891-917d-86aff7bd2dd9")
 		(transform
-			(translate 15.2 40.2)
+			(translate 14.6 40.7)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -9114,8 +9114,8 @@
 		(layer "F.Cu")
 		(uuid "384d2bc8-da72-5dff-baa5-ac73b8472134")
 		(transform
-			(translate 34.4 56.4)
-			(rotate 0)
+			(translate 35.35 56.9)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -9272,7 +9272,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -9280,7 +9280,7 @@
 			(uuid "11cf49f2-019e-464a-85ce-b1456e5328fd")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -9885,7 +9885,7 @@
 		(layer "F.Cu")
 		(uuid "40dc0878-2f2d-5870-845f-1a20534510cb")
 		(transform
-			(translate 27.4 19.6)
+			(translate 24.8 20.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10075,7 +10075,7 @@
 		(layer "F.Cu")
 		(uuid "413363e5-162d-5883-bb4d-fb3473e0bb7e")
 		(transform
-			(translate 16.2 48)
+			(translate 16.4 47.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10265,7 +10265,7 @@
 		(layer "F.Cu")
 		(uuid "41624a4f-28df-5da6-a586-87de147ab7e1")
 		(transform
-			(translate 31.5 15)
+			(translate 30.6 8.2)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -11262,7 +11262,7 @@
 		(layer "F.Cu")
 		(uuid "48c83401-e417-5326-b51c-ab7118b3e1f3")
 		(transform
-			(translate 8.4 15.6)
+			(translate 6.8 21.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12063,7 +12063,7 @@
 		(layer "F.Cu")
 		(uuid "4dcc2cc9-9726-5fff-b7c9-0dabbba22a0a")
 		(transform
-			(translate 38.2 37.8)
+			(translate 41.2 40.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12253,7 +12253,7 @@
 		(layer "F.Cu")
 		(uuid "4f947d7c-b082-527c-8768-034b0169e846")
 		(transform
-			(translate 37.2 42.9)
+			(translate 35.4 38.7)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -13598,8 +13598,8 @@
 		(layer "F.Cu")
 		(uuid "5c270173-0416-5df3-8746-204041ec4828")
 		(transform
-			(translate 13.2 26.2)
-			(rotate 0)
+			(translate 14 24.4)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "SMD3225/4, Crystal, 3.2x2.5mm package, SMD, http://www.txccrystal.com/images/pdf/7m-accuracy.pdf")
@@ -13767,7 +13767,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1 0.85)
+			(at -1.1 0.85 180)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -13775,7 +13775,7 @@
 			(uuid "c747545a-272c-487d-80b5-4ae04ae61f1b")
 		)
 		(pad "2" smd roundrect
-			(at 1.1 0.85)
+			(at 1.1 0.85 180)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -13783,7 +13783,7 @@
 			(uuid "2e783112-3e4e-43e0-8307-5925ffd90fbe")
 		)
 		(pad "3" smd roundrect
-			(at 1.1 -0.85)
+			(at 1.1 -0.85 180)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -13791,7 +13791,7 @@
 			(uuid "0242ec41-0ba2-41f1-b0ec-9c812808978a")
 		)
 		(pad "4" smd roundrect
-			(at -1.1 -0.85)
+			(at -1.1 -0.85 180)
 			(size 1.4 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -13815,8 +13815,8 @@
 		(layer "F.Cu")
 		(uuid "5cda0f60-98fa-5ef9-a043-26d380c2e02f")
 		(transform
-			(translate 29.8 56.4)
-			(rotate 0)
+			(translate 30.75 56.9)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -13973,7 +13973,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -13981,7 +13981,7 @@
 			(uuid "b66f5fab-61ac-4fa5-9dc0-a98b5e40785e")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -14005,8 +14005,8 @@
 		(layer "F.Cu")
 		(uuid "5d1fc267-4ae7-5645-b796-6b98ce406a09")
 		(transform
-			(translate 39.4 17.5)
-			(rotate 90)
+			(translate 39 17.5)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -14163,7 +14163,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0 90)
+			(at -0.48 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -14171,7 +14171,7 @@
 			(uuid "09da8010-0db8-428b-bf3e-41e8872503a7")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0 90)
+			(at 0.48 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -14780,7 +14780,7 @@
 		(layer "F.Cu")
 		(uuid "64d9d7e5-306f-5df3-9cc5-c9f311a6c13d")
 		(transform
-			(translate 34.6 9.5)
+			(translate 34.4 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -14970,7 +14970,7 @@
 		(layer "F.Cu")
 		(uuid "650f9dee-824e-59ed-a685-3bad771e7506")
 		(transform
-			(translate 37.2 9.5)
+			(translate 37 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15160,7 +15160,7 @@
 		(layer "F.Cu")
 		(uuid "65a1babc-3880-5497-b7c3-781473dfecc5")
 		(transform
-			(translate 8.4 14.3)
+			(translate 6.8 22.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15350,7 +15350,7 @@
 		(layer "F.Cu")
 		(uuid "65b8f0f3-7175-59ab-b470-bd5d3c48f20b")
 		(transform
-			(translate 41.8 34.5)
+			(translate 43.2 36.8)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -15540,7 +15540,7 @@
 		(layer "F.Cu")
 		(uuid "68c6dfd9-cbba-54fc-9e3c-d14516dcd22d")
 		(transform
-			(translate 16.2 50.8)
+			(translate 16.4 50.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15730,8 +15730,8 @@
 		(layer "F.Cu")
 		(uuid "6b44b61d-7bde-5810-8f2a-1357e6878bde")
 		(transform
-			(translate 4.4 17.5)
-			(rotate 0)
+			(translate 4.4 15.6)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
@@ -15888,7 +15888,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0)
+			(at -0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -15896,7 +15896,7 @@
 			(uuid "94932cf5-dd94-4338-9d7d-bfda30809894")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0)
+			(at 0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -15920,8 +15920,8 @@
 		(layer "F.Cu")
 		(uuid "6cb2d3f3-8d32-5990-9057-8c8cca1ceff6")
 		(transform
-			(translate 13.2 30.3)
-			(rotate 0)
+			(translate 13.2 27.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -16078,7 +16078,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -16086,7 +16086,7 @@
 			(uuid "841f38ac-4b91-47fd-b9a1-741b2e383a3c")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -16110,7 +16110,7 @@
 		(layer "F.Cu")
 		(uuid "6cfe216e-f013-518a-a233-dfaf09628b8c")
 		(transform
-			(translate 12.8 37.6)
+			(translate 14.6 42.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16300,7 +16300,7 @@
 		(layer "F.Cu")
 		(uuid "6e78474c-67be-5984-8479-cec13abe10e8")
 		(transform
-			(translate 39.8 41.6)
+			(translate 37.8 40.1)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16490,7 +16490,7 @@
 		(layer "F.Cu")
 		(uuid "6ff94e87-a0ab-5507-9f8d-4d5fbba5adcc")
 		(transform
-			(translate 17.5 17.6)
+			(translate 17.6 17.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16680,7 +16680,7 @@
 		(layer "F.Cu")
 		(uuid "74d309f0-f68e-5200-848e-6c241a2640f9")
 		(transform
-			(translate 19.5 49.4)
+			(translate 19.6 49)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -16870,8 +16870,8 @@
 		(layer "F.Cu")
 		(uuid "754260cd-3571-591c-b2d1-8992b70ca2aa")
 		(transform
-			(translate 29.8 44.8)
-			(rotate 0)
+			(translate 30.75 44.3)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -17028,7 +17028,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17036,7 +17036,7 @@
 			(uuid "c0859460-f1d4-4c0e-ab76-9e33e2b0ca13")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17060,7 +17060,7 @@
 		(layer "F.Cu")
 		(uuid "76e450c3-fde5-5f4d-9698-c8de551f433b")
 		(transform
-			(translate 38.2 28)
+			(translate 35.4 36)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -17646,7 +17646,7 @@
 		(layer "F.Cu")
 		(uuid "79c32791-188d-5da6-ba8b-95eb2b53af91")
 		(transform
-			(translate 8.4 18.6)
+			(translate 8.6 18.6)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -18261,8 +18261,8 @@
 		(layer "F.Cu")
 		(uuid "7a0b26f7-4a1d-59a8-b3d5-78f6fb7a2d86")
 		(transform
-			(translate 48 33.4)
-			(rotate 0)
+			(translate 46.6 33.8)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -18419,7 +18419,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -18427,7 +18427,7 @@
 			(uuid "482a520c-dbed-4fcf-be67-a39773ac48f6")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -18451,7 +18451,7 @@
 		(layer "F.Cu")
 		(uuid "7a6b2442-ce8d-57b3-abc7-8bc3d491dbed")
 		(transform
-			(translate 37.2 41.6)
+			(translate 35.4 40.1)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18831,7 +18831,7 @@
 		(layer "F.Cu")
 		(uuid "7d0492f1-6783-5e0d-93e6-f4a5b940eb69")
 		(transform
-			(translate 11 15.6)
+			(translate 9.2 21.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -19561,8 +19561,8 @@
 		(layer "F.Cu")
 		(uuid "7f6b489f-810c-5408-a5be-df8f56a858d6")
 		(transform
-			(translate 15.6 31.8)
-			(rotate 90)
+			(translate 15.6 31)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -19719,7 +19719,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0 90)
+			(at -0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -19727,7 +19727,7 @@
 			(uuid "4d5a5fc1-59cc-45fc-b9dc-ed5572d67c8d")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0 90)
+			(at 0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20781,8 +20781,8 @@
 		(layer "F.Cu")
 		(uuid "82b8f7e3-808a-5beb-ba9d-4e27e51d585b")
 		(transform
-			(translate 38.2 24.5)
-			(rotate 0)
+			(translate 31.4 42.6)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -20939,7 +20939,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 180)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20947,7 +20947,7 @@
 			(uuid "27e8de99-1d33-4ca8-a0c0-739723f836d2")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 180)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20971,8 +20971,8 @@
 		(layer "F.Cu")
 		(uuid "850db739-4537-5ea8-a6b7-d2cee83a3b3d")
 		(transform
-			(translate 24.5 15)
-			(rotate 0)
+			(translate 24.4 15.2)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
@@ -21129,7 +21129,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0)
+			(at -0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -21137,7 +21137,7 @@
 			(uuid "10d29d20-5586-4413-83b7-f1fa4860bff5")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0)
+			(at 0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -21412,7 +21412,7 @@
 		(layer "F.Cu")
 		(uuid "88713fc4-1ff7-5fe2-be94-1ebbb77d632b")
 		(transform
-			(translate 38.2 29.4)
+			(translate 35.4 37.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -21602,7 +21602,7 @@
 		(layer "F.Cu")
 		(uuid "8984995a-94a2-5546-bd37-3e489b89ea44")
 		(transform
-			(translate 17.5 21.8)
+			(translate 17.6 21.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22043,7 +22043,7 @@
 		(layer "F.Cu")
 		(uuid "8e4bfcce-2163-5e79-bd7c-9df067babbc7")
 		(transform
-			(translate 38.2 34.5)
+			(translate 39.4 36.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22543,7 +22543,7 @@
 		(layer "F.Cu")
 		(uuid "90de4335-d0f0-5904-9f10-4a95592225e8")
 		(transform
-			(translate 53.2 41.2)
+			(translate 53.2 42.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23129,7 +23129,7 @@
 		(layer "F.Cu")
 		(uuid "931cfd6b-3a31-551c-9ea6-9c4557c9d674")
 		(transform
-			(translate 51.2 33.4)
+			(translate 49.6 33.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23319,8 +23319,8 @@
 		(layer "F.Cu")
 		(uuid "983b27bf-c878-5b4d-9ae7-5ae69764ed31")
 		(transform
-			(translate 23.8 10.6)
-			(rotate 0)
+			(translate 24.2 11.4)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
@@ -23477,7 +23477,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0)
+			(at -0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23485,7 +23485,7 @@
 			(uuid "9e089a86-90d3-4597-8375-0510c1eba414")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0)
+			(at 0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -23699,7 +23699,7 @@
 		(layer "F.Cu")
 		(uuid "9b6850a1-798d-5d17-91b4-544233320015")
 		(transform
-			(translate 39.8 9.5)
+			(translate 39.6 9.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23889,8 +23889,8 @@
 		(layer "F.Cu")
 		(uuid "9bd010a7-ac19-58a3-9e8d-8bad8f3e94b1")
 		(transform
-			(translate 24.3 21.8)
-			(rotate 0)
+			(translate 21.5 22.8)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -24047,7 +24047,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24055,7 +24055,7 @@
 			(uuid "5cefdfdf-7dde-4d7a-8f0f-533ca716059f")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24079,8 +24079,8 @@
 		(layer "F.Cu")
 		(uuid "9c2e95bb-cdca-545b-8fd0-23ced01cb4d4")
 		(transform
-			(translate 13.2 29)
-			(rotate 0)
+			(translate 15.2 27.6)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -24237,7 +24237,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24245,7 +24245,7 @@
 			(uuid "60d58cd7-4791-4e9f-bf8a-fbae61ecf2c2")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24649,7 +24649,7 @@
 		(layer "F.Cu")
 		(uuid "a4ac885b-ec87-5bb1-8d1f-02b7ca23e127")
 		(transform
-			(translate 17.5 20)
+			(translate 17.6 19.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -24839,8 +24839,8 @@
 		(layer "F.Cu")
 		(uuid "aa207fb9-4e4a-5e36-9d3b-64ffb5e8025f")
 		(transform
-			(translate 4.4 20.8)
-			(rotate 0)
+			(translate 5.1 19.2)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -24997,7 +24997,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 180)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25005,7 +25005,7 @@
 			(uuid "19ea9e27-83d0-41bc-a046-0fa9319a7da4")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 180)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25424,8 +25424,8 @@
 		(layer "F.Cu")
 		(uuid "ad64a2a7-c61b-58b7-9a04-0b01b8c8da51")
 		(transform
-			(translate 35.5 26.5)
-			(rotate 90)
+			(translate 35.3 30.5)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -25582,7 +25582,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0 90)
+			(at -0.48 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25590,7 +25590,7 @@
 			(uuid "8db6cbe7-5d66-4f77-8a74-c9a398143334")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0 90)
+			(at 0.48 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25614,8 +25614,8 @@
 		(layer "F.Cu")
 		(uuid "ae4f630c-a1cd-5729-aaab-52f9ae46aef9")
 		(transform
-			(translate 37.2 10.8)
-			(rotate 0)
+			(translate 37 11.4)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -25772,7 +25772,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25780,7 +25780,7 @@
 			(uuid "a8eef0b6-f68f-45b3-bb25-4ed7709b15c0")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -27532,7 +27532,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/UART1_DTR")
+			(net "/02 MCU Core (HPM5321)/AUX_DIR1")
 			(uuid "25026ee4-5708-4ca4-94b9-bb1d3f1f2654")
 		)
 		(pad "7" smd roundrect
@@ -27572,7 +27572,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1D-PA12-Pad11)")
+			(net "/02 MCU Core (HPM5321)/LED_DAP_N")
 			(uuid "054dc52b-c016-4d27-bea4-4ed28bf9c403")
 		)
 		(pad "12" smd roundrect
@@ -27580,7 +27580,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/RS485_DE")
+			(net "/02 MCU Core (HPM5321)/AUX_DIR2")
 			(uuid "c8d61244-7189-47cd-9d50-ae2c2d9107ce")
 		)
 		(pad "13" smd roundrect
@@ -27588,7 +27588,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/RS485_RX")
+			(net "/02 MCU Core (HPM5321)/AUX_DIR3")
 			(uuid "df3159b3-9a26-4adc-a32a-8dd1060ab09f")
 		)
 		(pad "14" smd roundrect
@@ -27596,7 +27596,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/RS485_TX")
+			(net "/02 MCU Core (HPM5321)/UART1_DTR")
 			(uuid "cbe770b1-f162-4e9e-baf6-344062d91036")
 		)
 		(pad "15" smd roundrect
@@ -27756,7 +27756,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1F-PY07-Pad34)")
+			(net "/02 MCU Core (HPM5321)/LED_UART_N")
 			(uuid "4442f102-c3d6-4f87-8738-011eefe92921")
 		)
 		(pad "35" smd roundrect
@@ -27764,7 +27764,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1F-PY06-Pad35)")
+			(net "/02 MCU Core (HPM5321)/LED_BUS_N")
 			(uuid "9cdc367d-ab1a-40ee-8ac2-012798a072c1")
 		)
 		(pad "36" smd roundrect
@@ -27788,7 +27788,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/LED_BUS_N")
+			(net "unconnected-(U1F-PY03-Pad38)")
 			(uuid "baf447d7-55dd-47b3-ad49-5e8957db23d7")
 		)
 		(pad "39" smd roundrect
@@ -27796,7 +27796,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/LED_UART_N")
+			(net "unconnected-(U1F-PY02-Pad39)")
 			(uuid "0664dfae-d0d8-4d5b-8fbe-771762228d18")
 		)
 		(pad "40" smd roundrect
@@ -27804,7 +27804,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/LED_DAP_N")
+			(net "unconnected-(U1F-PY01-Pad40)")
 			(uuid "3aea3945-70ac-4197-8ff0-d3dce7800778")
 		)
 		(pad "41" smd roundrect
@@ -27812,7 +27812,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/LED_VOUT_N")
+			(net "unconnected-(U1F-PY00-Pad41)")
 			(uuid "f76dee3b-e34d-4c9e-bb2d-75511d3553f8")
 		)
 		(pad "42" smd roundrect
@@ -27844,7 +27844,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/01 Power & USB-C/VOUT_SW_3V3")
+			(net "/02 MCU Core (HPM5321)/RS485_TX")
 			(uuid "f6912be2-6452-4987-ac31-598d83e658ad")
 		)
 		(pad "46" smd roundrect
@@ -27852,7 +27852,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/01 Power & USB-C/VOUT_SW_5V")
+			(net "/02 MCU Core (HPM5321)/RS485_RX")
 			(uuid "52cf5a78-adf7-4257-adc7-1948b99f3c93")
 		)
 		(pad "47" smd roundrect
@@ -27860,7 +27860,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/01 Power & USB-C/VOUT_PWM")
+			(net "/02 MCU Core (HPM5321)/RS485_DE")
 			(uuid "a7e6db8d-9228-4fcf-9368-b7ab61584923")
 		)
 		(pad "48" smd roundrect
@@ -27868,7 +27868,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/01 Power & USB-C/VOUT_EN")
+			(net "unconnected-(U1E-PB12-Pad48)")
 			(uuid "383bad30-ebbf-440e-a038-7ff9f9de7c82")
 		)
 		(pad "49" smd roundrect
@@ -27876,7 +27876,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1E-PB11-Pad49)")
+			(net "/01 Power & USB-C/INA_ALERT_N")
 			(uuid "f104e155-fa44-4bce-893f-2fbd29008309")
 		)
 		(pad "50" smd roundrect
@@ -27884,7 +27884,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/01 Power & USB-C/INA_ALERT_N")
+			(net "/01 Power & USB-C/VOUT_PWM")
 			(uuid "90a3bc16-c5e2-47b8-9fbe-98c5d9d17406")
 		)
 		(pad "51" smd roundrect
@@ -27892,7 +27892,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/ADC_VREF_IO")
+			(net "/01 Power & USB-C/VOUT_SW_3V3")
 			(uuid "34e429bb-9074-4898-ada1-e526b3ad5427")
 		)
 		(pad "52" smd roundrect
@@ -27900,7 +27900,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/ADC_VTREF_DAP")
+			(net "/01 Power & USB-C/VOUT_SW_5V")
 			(uuid "168a65e1-13a5-4c5b-92ab-0d9bb09d9e96")
 		)
 		(pad "53" smd roundrect
@@ -27908,7 +27908,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/AUX_CH0")
+			(net "/01 Power & USB-C/VOUT_EN")
 			(uuid "1e24b7a6-7cc7-42e4-b85b-788432311a75")
 		)
 		(pad "54" smd roundrect
@@ -27916,7 +27916,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/AUX_CH1")
+			(net "unconnected-(U1E-PB06-Pad54)")
 			(uuid "ebb888f3-3395-4d92-a084-4f3137fe7195")
 		)
 		(pad "55" smd roundrect
@@ -27948,7 +27948,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/AUX_CH2")
+			(net "unconnected-(U1E-PB05-Pad58)")
 			(uuid "902e2c1d-7aeb-4abf-b855-4458604bf8b6")
 		)
 		(pad "59" smd roundrect
@@ -27956,7 +27956,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/AUX_CH3")
+			(net "unconnected-(U1E-PB04-Pad59)")
 			(uuid "48d8f4b1-ca1e-42c7-8b80-82d947523ee0")
 		)
 		(pad "60" smd roundrect
@@ -27980,7 +27980,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1E-PB01-Pad62)")
+			(net "/02 MCU Core (HPM5321)/ADC_VREF_IO")
 			(uuid "532fe2c5-1ff9-45b6-bfbb-b01c24476de5")
 		)
 		(pad "63" smd roundrect
@@ -27988,7 +27988,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1E-PB00-Pad63)")
+			(net "/02 MCU Core (HPM5321)/ADC_VTREF_DAP")
 			(uuid "d94c0878-c81b-42ca-89dc-7b6291902b0f")
 		)
 		(pad "64" smd roundrect
@@ -28140,7 +28140,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/DAP_SWDIO_DIR")
+			(net "unconnected-(U1D-PA26-Pad82)")
 			(uuid "27f14f8a-b83e-4420-aa60-4b80f6946c02")
 		)
 		(pad "83" smd roundrect
@@ -28172,7 +28172,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/DAP_NTRST_OPT")
+			(net "unconnected-(U1D-PA25-Pad86)")
 			(uuid "4cac0444-4206-4c3f-9240-4f5843931b16")
 		)
 		(pad "87" smd roundrect
@@ -28188,7 +28188,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1D-PA23-Pad88)")
+			(net "/02 MCU Core (HPM5321)/AUX_CH0")
 			(uuid "a16e9e76-f234-4775-af9b-641023c6c408")
 		)
 		(pad "89" smd roundrect
@@ -28196,7 +28196,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1D-PA22-Pad89)")
+			(net "/02 MCU Core (HPM5321)/AUX_CH1")
 			(uuid "859684a6-9562-49eb-a8fb-f9297b44fcd3")
 		)
 		(pad "90" smd roundrect
@@ -28204,7 +28204,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1D-PA21-Pad90)")
+			(net "/02 MCU Core (HPM5321)/AUX_CH2")
 			(uuid "814942f4-dd45-4d88-a392-fccb49b129d7")
 		)
 		(pad "91" smd roundrect
@@ -28212,7 +28212,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1D-PA20-Pad91)")
+			(net "/02 MCU Core (HPM5321)/AUX_CH3")
 			(uuid "9a003491-3259-4219-b9d9-d7cf825bf749")
 		)
 		(pad "92" smd roundrect
@@ -28220,7 +28220,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/AUX_DIR3")
+			(net "/02 MCU Core (HPM5321)/AUX_DIR0")
 			(uuid "8ada19ea-f671-4945-b4fd-f635ac56ef32")
 		)
 		(pad "93" smd roundrect
@@ -28228,7 +28228,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/AUX_DIR2")
+			(net "/02 MCU Core (HPM5321)/LED_VOUT_N")
 			(uuid "995c3843-2b11-41aa-94b3-573d571b81b2")
 		)
 		(pad "94" smd roundrect
@@ -28260,7 +28260,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/AUX_DIR1")
+			(net "/02 MCU Core (HPM5321)/DAP_SWDIO_DIR")
 			(uuid "b63992f9-b784-4368-9843-ff50aa6c331f")
 		)
 		(pad "98" smd roundrect
@@ -28268,7 +28268,7 @@
 			(size 0.3 1.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/02 MCU Core (HPM5321)/AUX_DIR0")
+			(net "/02 MCU Core (HPM5321)/DAP_NTRST_OPT")
 			(uuid "f2f2cae5-f6b0-45a9-9340-af56ae8e072b")
 		)
 		(pad "99" smd roundrect
@@ -28304,8 +28304,8 @@
 		(layer "F.Cu")
 		(uuid "b32ce4f5-a24a-5529-8adf-4fbba9910a69")
 		(transform
-			(translate 39 56.4)
-			(rotate 0)
+			(translate 39.95 56.9)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -28462,7 +28462,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28470,7 +28470,7 @@
 			(uuid "34c33749-9f80-48ac-9768-a0571cce60f0")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28684,8 +28684,8 @@
 		(layer "F.Cu")
 		(uuid "bfce126d-1936-5212-b494-910795b1b626")
 		(transform
-			(translate 39 44.8)
-			(rotate 0)
+			(translate 39.95 44.3)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -28842,7 +28842,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28850,7 +28850,7 @@
 			(uuid "975d3cec-3eb4-42c9-868b-c2cde334750e")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28874,7 +28874,7 @@
 		(layer "F.Cu")
 		(uuid "bfe4a391-df57-529f-a684-a6130236b172")
 		(transform
-			(translate 19.5 48)
+			(translate 19.6 47.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -29666,8 +29666,8 @@
 		(layer "F.Cu")
 		(uuid "c25a9a9b-351d-5396-b33c-1b1c53336a40")
 		(transform
-			(translate 34.4 44.8)
-			(rotate 0)
+			(translate 35.35 44.3)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -29824,7 +29824,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29832,7 +29832,7 @@
 			(uuid "8346c21d-8724-4330-82d0-783be59b8f3c")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -30252,7 +30252,7 @@
 		(layer "F.Cu")
 		(uuid "c3ab47b8-3602-5bde-aab7-b53e8ffb452c")
 		(transform
-			(translate 53.2 37.8)
+			(translate 51.5 50.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -30883,7 +30883,7 @@
 		(layer "F.Cu")
 		(uuid "cfe3bdbd-6867-54c5-8bf2-da838b164f18")
 		(transform
-			(translate 21.5 21.8)
+			(translate 21.5 20.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -31887,7 +31887,7 @@
 		(layer "F.Cu")
 		(uuid "d86e4487-33b3-5c04-a410-daee3027d44b")
 		(transform
-			(translate 38.2 26.4)
+			(translate 36 34.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -32077,8 +32077,8 @@
 		(layer "F.Cu")
 		(uuid "d9d7d168-65b5-5df0-a2bf-ed9b8932f0be")
 		(transform
-			(translate 28.5 15)
-			(rotate 0)
+			(translate 28.4 15.2)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
@@ -32235,7 +32235,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0)
+			(at -0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32243,7 +32243,7 @@
 			(uuid "e483e80a-b348-4dbf-9432-443166c4126c")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0)
+			(at 0.95 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -33059,8 +33059,8 @@
 		(layer "F.Cu")
 		(uuid "de75cb4a-3ed1-56bb-850d-23d2d08fec2a")
 		(transform
-			(translate 25.2 44.8)
-			(rotate 0)
+			(translate 26.15 44.3)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -33217,7 +33217,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -33225,7 +33225,7 @@
 			(uuid "4a7196b3-b0d7-4eec-a5e0-6a9a5c647548")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -34400,8 +34400,8 @@
 		(layer "F.Cu")
 		(uuid "e2ab42db-b76a-5fb9-aff6-acd0497b24e7")
 		(transform
-			(translate 4.4 19.4)
-			(rotate 0)
+			(translate 5.1 17.65)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -34558,7 +34558,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -34566,7 +34566,7 @@
 			(uuid "94691965-5cfc-44eb-9eea-ea457cd0a673")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -34590,8 +34590,8 @@
 		(layer "F.Cu")
 		(uuid "e477ed83-5a1b-5a66-8553-699e1d3903eb")
 		(transform
-			(translate 32.6 21.8)
-			(rotate 0)
+			(translate 25.1 22.8)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -34748,7 +34748,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -34756,7 +34756,7 @@
 			(uuid "d133b44b-3dab-439b-a27c-a682ef2006c2")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -35062,8 +35062,8 @@
 		(layer "F.Cu")
 		(uuid "e4baaf02-d78c-5df5-ad0a-4ba184c7f051")
 		(transform
-			(translate 30.2 21.8)
-			(rotate 0)
+			(translate 23.5 22.8)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -35220,7 +35220,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -35228,7 +35228,7 @@
 			(uuid "0fea1ab2-a7cf-4fb2-8550-d717551960c4")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -35648,7 +35648,7 @@
 		(layer "F.Cu")
 		(uuid "ecfcdf27-89b5-50c6-9cbd-35a2023637cd")
 		(transform
-			(translate 31.2 19.6)
+			(translate 31.2 20.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -36822,7 +36822,7 @@
 		(layer "F.Cu")
 		(uuid "f395fa1c-1309-5ef6-a691-6929515d8888")
 		(transform
-			(translate 9.2 37.6)
+			(translate 14.4 39.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -37012,8 +37012,8 @@
 		(layer "F.Cu")
 		(uuid "f46cee4b-7ca0-508b-8661-a3c84dbed0c7")
 		(transform
-			(translate 20.5 42.6)
-			(rotate 0)
+			(translate 23.5 42.3)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
@@ -37170,7 +37170,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37178,7 +37178,7 @@
 			(uuid "73056c5f-940b-492a-862b-0518e4237454")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37202,7 +37202,7 @@
 		(layer "F.Cu")
 		(uuid "f4b2e385-1b53-5964-8381-e974dda00dff")
 		(transform
-			(translate 27.8 10.6)
+			(translate 28 10.6)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -37825,7 +37825,7 @@
 		(layer "F.Cu")
 		(uuid "fdfc4b47-9e30-5a3f-b0c1-7e678af708de")
 		(transform
-			(translate 16.2 49.4)
+			(translate 16.4 49)
 			(rotate 0)
 			(scale 1 1)
 		)
