@@ -547,14 +547,14 @@
 		(layer "F.Cu")
 		(uuid "0579b772-3727-5738-8ffc-24dafc6dd6b9")
 		(transform
-			(translate 47.3 57.5)
+			(translate 47.3 54.8)
 			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
 		(property "Reference" "D6"
-			(at 0 3.1 0)
+			(at 0 2.9 0)
 			(layer "F.SilkS")
 			(uuid "0d633bbb-66a5-4529-bad7-cf5f9634e9dd")
 			(effects
@@ -948,7 +948,7 @@
 		(layer "F.Cu")
 		(uuid "06beda8b-ab23-5082-9888-27c414dc3e42")
 		(transform
-			(translate 45.25 66.1)
+			(translate 47 66.15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1506,7 +1506,7 @@
 		(layer "F.Cu")
 		(uuid "08670015-70d5-5cfe-a878-bfae21a5f392")
 		(transform
-			(translate 9.5 63.5)
+			(translate 7 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -1807,7 +1807,7 @@
 		(layer "F.Cu")
 		(uuid "094e9403-3914-5b52-a32b-0dbd8f9ac5c6")
 		(transform
-			(translate 28.5 44.8)
+			(translate 28.8 44.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -2717,7 +2717,7 @@
 		(descr "Through hole angled pin header, 2x03, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x03 2.54mm double row")
 		(property "Reference" "J4"
-			(at -2.4 0 0)
+			(at -2.35 0 0)
 			(layer "F.SilkS")
 			(uuid "34d1367b-a09d-4834-8f62-24e635229e19")
 			(effects
@@ -4382,7 +4382,7 @@
 		(layer "F.Cu")
 		(uuid "1ba2aa5a-ea21-5cc6-8cd0-6ef4f9bdf158")
 		(transform
-			(translate 26 44.8)
+			(translate 26 44.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -4572,7 +4572,7 @@
 		(layer "F.Cu")
 		(uuid "1d531f84-f2f6-5aa5-88d9-9b617bab7cb5")
 		(transform
-			(translate 26.15 57.3)
+			(translate 19.7 51.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -4762,7 +4762,7 @@
 		(layer "F.Cu")
 		(uuid "1e0cf58a-143f-59a2-83d5-d7b5fa0dc385")
 		(transform
-			(translate 25.2 49.3)
+			(translate 17.8 49)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -5968,7 +5968,7 @@
 		(layer "F.Cu")
 		(uuid "26e6bfa7-6e51-554e-8a45-dcafe51d9fdd")
 		(transform
-			(translate 18.25 63.5)
+			(translate 17 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6218,7 +6218,7 @@
 		(layer "F.Cu")
 		(uuid "284e1209-846a-5320-8fab-67a6235d1fbb")
 		(transform
-			(translate 19.4 52)
+			(translate 17.2 55.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6598,7 +6598,7 @@
 		(layer "F.Cu")
 		(uuid "28d52335-19d1-5a54-a8d0-49fc7e2ea5a5")
 		(transform
-			(translate 31.75 66.1)
+			(translate 32 66.15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -6978,7 +6978,7 @@
 		(layer "F.Cu")
 		(uuid "2abedf39-08d6-5e61-b553-de5503f7b51b")
 		(transform
-			(translate 22.75 66.1)
+			(translate 22 66.15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -7358,14 +7358,14 @@
 		(layer "F.Cu")
 		(uuid "2ddfc859-691d-5437-8967-c2aea960756a")
 		(transform
-			(translate 52.4 57.5)
+			(translate 52.4 54.8)
 			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D7"
-			(at 0 -3.2 0)
+			(at 0 -3 0)
 			(layer "F.SilkS")
 			(uuid "8959ca02-890c-49dd-89d7-835a0d2b3795")
 			(effects
@@ -7780,7 +7780,7 @@
 		(layer "F.Cu")
 		(uuid "2e156502-29d3-5a03-8093-79a9477fde3a")
 		(transform
-			(translate 22.75 63.5)
+			(translate 22 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -8615,7 +8615,7 @@
 		(layer "F.Cu")
 		(uuid "34e9b754-96ab-561d-84ca-57dc2e157f3f")
 		(transform
-			(translate 34.2 52)
+			(translate 40.6 46.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -8995,7 +8995,7 @@
 		(layer "F.Cu")
 		(uuid "36f2b565-c5bb-5066-a58e-a798cd97dd74")
 		(transform
-			(translate 4.8 54)
+			(translate 4.8 52.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -9416,7 +9416,7 @@
 		(layer "F.Cu")
 		(uuid "384d2bc8-da72-5dff-baa5-ac73b8472134")
 		(transform
-			(translate 35.15 57.3)
+			(translate 34.9 51.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -9808,7 +9808,7 @@
 		(layer "F.Cu")
 		(uuid "3ce9b10a-2192-56bf-b392-59313a21b33b")
 		(transform
-			(translate 45.25 63.5)
+			(translate 47 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10058,7 +10058,7 @@
 		(layer "F.Cu")
 		(uuid "3e4d0538-3d58-5f18-91b5-c932acc1e9b7")
 		(transform
-			(translate 18.25 66.1)
+			(translate 17 66.15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10439,7 +10439,7 @@
 		(layer "F.Cu")
 		(uuid "40b5c768-a694-558d-b868-3857f978f611")
 		(transform
-			(translate 49.5 63.5)
+			(translate 52 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10740,7 +10740,7 @@
 		(layer "F.Cu")
 		(uuid "413363e5-162d-5883-bb4d-fb3473e0bb7e")
 		(transform
-			(translate 16.4 49.2)
+			(translate 14.4 52.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -12117,7 +12117,7 @@
 		(layer "F.Cu")
 		(uuid "49438195-6073-5e0f-b9b9-422fa6df337e")
 		(transform
-			(translate 4.8 49.4)
+			(translate 4.8 48.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -13488,7 +13488,7 @@
 		(layer "F.Cu")
 		(uuid "58083f05-1617-5a0a-b398-406886fd1dd5")
 		(transform
-			(translate 4.8 57.2)
+			(translate 4.8 55.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -13678,14 +13678,14 @@
 		(layer "F.Cu")
 		(uuid "599d053f-bae8-5531-83df-34a5f9a158ce")
 		(transform
-			(translate 35.5 59.7)
+			(translate 38.7 54.8)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D10"
-			(at -3 0 0)
+			(at -2.9 0 0)
 			(layer "F.SilkS")
 			(uuid "408efe3e-80ce-42c0-8e7b-d96e9edab343")
 			(effects
@@ -14073,7 +14073,7 @@
 		(layer "F.Cu")
 		(uuid "59a3bdb7-53f0-5d82-8efb-66488b4799b6")
 		(transform
-			(translate 25.2 52)
+			(translate 33 46.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -14480,7 +14480,7 @@
 		(layer "F.Cu")
 		(uuid "5cda0f60-98fa-5ef9-a043-26d380c2e02f")
 		(transform
-			(translate 30.65 57.3)
+			(translate 27.3 51.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -14860,7 +14860,7 @@
 		(layer "F.Cu")
 		(uuid "5d6a92bd-ed80-5d54-afa5-b2ff0bb8f2d2")
 		(transform
-			(translate 36.25 66.1)
+			(translate 37 66.15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15050,14 +15050,14 @@
 		(layer "F.Cu")
 		(uuid "61ff3059-591d-5da1-95af-a0708bb23196")
 		(transform
-			(translate 26.5 59.7)
+			(translate 23.5 54.8)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D9"
-			(at -3 0 0)
+			(at -2.9 0 0)
 			(layer "F.SilkS")
 			(uuid "18478f73-4d96-4f26-8a78-e91503428cdc")
 			(effects
@@ -16395,7 +16395,7 @@
 		(layer "F.Cu")
 		(uuid "68c6dfd9-cbba-54fc-9e3c-d14516dcd22d")
 		(transform
-			(translate 16.4 52)
+			(translate 14.4 55.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -17536,7 +17536,7 @@
 		(layer "F.Cu")
 		(uuid "7229e3a0-e78b-5d18-ba4a-989512d83075")
 		(transform
-			(translate 40.75 63.5)
+			(translate 42 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -17786,7 +17786,7 @@
 		(layer "F.Cu")
 		(uuid "74d309f0-f68e-5200-848e-6c241a2640f9")
 		(transform
-			(translate 19.4 50.6)
+			(translate 17.2 54)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -17976,7 +17976,7 @@
 		(layer "F.Cu")
 		(uuid "754260cd-3571-591c-b2d1-8992b70ca2aa")
 		(transform
-			(translate 30.65 46.3)
+			(translate 22.2 46.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -18356,7 +18356,7 @@
 		(layer "F.Cu")
 		(uuid "79251b14-ee87-5007-94e2-50aa6ecdf948")
 		(transform
-			(translate 29.7 54.7)
+			(translate 36.8 49)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -20477,7 +20477,7 @@
 		(layer "F.Cu")
 		(uuid "7f02a413-613f-51ce-ba69-fa32f2aff900")
 		(transform
-			(translate 4.8 46.2)
+			(translate 4.8 45.2)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -21887,7 +21887,7 @@
 		(layer "F.Cu")
 		(uuid "82b8f7e3-808a-5beb-ba9d-4e27e51d585b")
 		(transform
-			(translate 32.6 44.8)
+			(translate 32.4 44.6)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -22077,7 +22077,7 @@
 		(layer "F.Cu")
 		(uuid "846ff789-9bc0-5fc3-a35a-037ec995479c")
 		(transform
-			(translate 40.75 66.1)
+			(translate 42 66.15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22458,7 +22458,7 @@
 		(layer "F.Cu")
 		(uuid "879e2452-5470-5924-80c5-484195ab5e1f")
 		(transform
-			(translate 27.25 63.5)
+			(translate 27 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23089,7 +23089,7 @@
 		(layer "F.Cu")
 		(uuid "8b010549-cde7-56e7-b3c2-a7e70f3c50fc")
 		(transform
-			(translate 31.75 63.5)
+			(translate 32 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -24029,7 +24029,7 @@
 		(layer "F.Cu")
 		(uuid "9207d116-1c1f-5d1e-adf4-b9a0b4764d12")
 		(transform
-			(translate 34.2 54.7)
+			(translate 40.6 49)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -26325,7 +26325,7 @@
 		(layer "F.Cu")
 		(uuid "abedd4d2-9714-5471-be08-aaa9a2fb1c15")
 		(transform
-			(translate 10.6 54.8)
+			(translate 10.4 54.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -27108,7 +27108,7 @@
 		(descr "Through hole angled pin header, 2x07, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x07 2.54mm double row")
 		(property "Reference" "J3"
-			(at -2.4 15.24 0)
+			(at -2.35 10.16 0)
 			(layer "F.SilkS")
 			(uuid "6db1b840-24d7-442f-9eba-641b1f0f0206")
 			(effects
@@ -29600,7 +29600,7 @@
 		(layer "F.Cu")
 		(uuid "b32ce4f5-a24a-5529-8adf-4fbba9910a69")
 		(transform
-			(translate 39.65 57.3)
+			(translate 42.5 51.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -29790,7 +29790,7 @@
 		(layer "F.Cu")
 		(uuid "bc055834-b7d0-596c-998a-b30a1516d3a4")
 		(transform
-			(translate 13.75 66.1)
+			(translate 12 66.15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -29980,7 +29980,7 @@
 		(layer "F.Cu")
 		(uuid "bfce126d-1936-5212-b494-910795b1b626")
 		(transform
-			(translate 39.65 46.3)
+			(translate 29.8 46.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -30170,7 +30170,7 @@
 		(layer "F.Cu")
 		(uuid "bfe4a391-df57-529f-a684-a6130236b172")
 		(transform
-			(translate 19.4 49.2)
+			(translate 17.2 52.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -30962,7 +30962,7 @@
 		(layer "F.Cu")
 		(uuid "c25a9a9b-351d-5396-b33c-1b1c53336a40")
 		(transform
-			(translate 35.15 46.3)
+			(translate 26 46.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -31152,7 +31152,7 @@
 		(layer "F.Cu")
 		(uuid "c3900de3-390e-54bd-9bf2-b77eb46d5853")
 		(transform
-			(translate 29.7 49.3)
+			(translate 21.6 49)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -31739,7 +31739,7 @@
 		(layer "F.Cu")
 		(uuid "c734c0f6-993c-50b6-ae20-002834b70830")
 		(transform
-			(translate 13.75 63.5)
+			(translate 12 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -31989,7 +31989,7 @@
 		(layer "F.Cu")
 		(uuid "cf8c9488-d29e-5123-9336-c39af6630b07")
 		(transform
-			(translate 38.7 52)
+			(translate 44.4 46.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -32994,7 +32994,7 @@
 		(layer "F.Cu")
 		(uuid "d4500a83-0f21-58f9-90af-4307f6d006c0")
 		(transform
-			(translate 36.25 63.5)
+			(translate 37 61.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -33814,7 +33814,7 @@
 		(layer "F.Cu")
 		(uuid "db6776f3-b5e7-5e9a-8a90-8c4e1b6fcba6")
 		(transform
-			(translate 38.7 49.3)
+			(translate 29.2 49)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -34210,7 +34210,7 @@
 		(layer "F.Cu")
 		(uuid "ddca243e-8184-5484-81ef-5990ab68bb7f")
 		(transform
-			(translate 25.2 54.7)
+			(translate 33 49)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -34606,7 +34606,7 @@
 		(layer "F.Cu")
 		(uuid "de75cb4a-3ed1-56bb-850d-23d2d08fec2a")
 		(transform
-			(translate 26.15 46.3)
+			(translate 18.4 46.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -34994,7 +34994,7 @@
 		(descr "Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x05 2.54mm double row")
 		(property "Reference" "J2"
-			(at -2.4 10.16 0)
+			(at -2.35 10.16 0)
 			(layer "F.SilkS")
 			(uuid "c90850e3-830a-434c-941a-52c204f7ae9b")
 			(effects
@@ -36799,7 +36799,7 @@
 		(layer "F.Cu")
 		(uuid "eceb0168-4426-58a2-9111-1d8fc5879c0c")
 		(transform
-			(translate 34.2 49.3)
+			(translate 25.4 49)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -37973,7 +37973,7 @@
 		(layer "F.Cu")
 		(uuid "f24478b1-b498-5899-aefc-0cb9756e5cd0")
 		(transform
-			(translate 38.7 54.7)
+			(translate 44.4 49)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -38559,7 +38559,7 @@
 		(layer "F.Cu")
 		(uuid "f46cee4b-7ca0-508b-8661-a3c84dbed0c7")
 		(transform
-			(translate 23 44.8)
+			(translate 23 44.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -39372,7 +39372,7 @@
 		(layer "F.Cu")
 		(uuid "fdfc4b47-9e30-5a3f-b0c1-7e678af708de")
 		(transform
-			(translate 16.4 50.6)
+			(translate 14.4 54)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -39763,7 +39763,7 @@
 		(layer "F.Cu")
 		(uuid "ff4d517a-bbe2-5274-9498-08ae4bab5774")
 		(transform
-			(translate 29.7 52)
+			(translate 36.8 46.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -39953,7 +39953,7 @@
 		(layer "F.Cu")
 		(uuid "ffd0d8a6-17c9-59df-94eb-b1f96d2c2ee0")
 		(transform
-			(translate 27.25 66.1)
+			(translate 27 66.15)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -40162,8 +40162,8 @@
 		(uuid "85bebd60-e34e-5906-865a-3b7821a97053")
 	)
 	(gr_rect
-		(start 7.5 61.5)
-		(end 51.5 65.5)
+		(start 4.5 58)
+		(end 54.5 65.5)
 		(stroke
 			(width 0.12)
 			(type dash)
