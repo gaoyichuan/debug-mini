@@ -3272,7 +3272,7 @@
 				)
 			)
 		)
-		(property "Value" "DSHP02TSGER"
+		(property "Value" "SMQP-02R-TP"
 			(at 228.6 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3282,7 +3282,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DebugMini:SW_DIP_SPSTx02_Slide_KingTek_DSHP02TS_W7.62mm_P1.27mm"
+		(property "Footprint" "DebugMini:SW_DIP_SPSTx02_Piano_10.8x6.64mm_W7.62mm_P2.54mm"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -3326,7 +3326,7 @@
 				)
 			)
 		)
-		(property "MPN" "DSHP02TSGER"
+		(property "MPN" "SMQP-02R-TP"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -3337,7 +3337,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3293142"
+		(property "LCSC" "C5299482"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -3348,7 +3348,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "kangshen"
+		(property "Manufacturer" "SM Switch"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)

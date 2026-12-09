@@ -5772,7 +5772,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "DebugMini:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 33.02 52.07 0)
 			(hide yes)
 			(show_name no)

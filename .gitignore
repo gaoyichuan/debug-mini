@@ -13,6 +13,7 @@ __pycache__/
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *-backups/
+.history/
 fp-info-cache
 _autosave-*
 
