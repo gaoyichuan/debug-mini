@@ -5399,7 +5399,7 @@
 	)
 	(rectangle
 		(start 97.79 116.84)
-		(end 171.45 158.75)
+		(end 171.45 160.02)
 		(stroke
 			(width 0.2032)
 			(type dash)
@@ -5409,7 +5409,19 @@
 			(type color)
 			(color 248 250 252 0.45)
 		)
-		(uuid "fd0cc7b1-8890-5e75-8b5b-75b07eeca5de")
+		(uuid "cf8b05c9-8a6b-573c-bcec-110081163390")
+	)
+	(text "8x Status LEDs (Active-Low)"
+		(exclude_from_sim no)
+		(at 99.06 118.11 0)
+		(effects
+			(font
+				(size 0.9525 0.9525)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "32cee608-89bf-5183-8fd2-8ed63ef607fd")
 	)
 	(text "MCU Self JTAG (2.0mm, DNP)"
 		(exclude_from_sim no)
@@ -5447,18 +5459,6 @@
 		)
 		(uuid "c6e1e4f3-14e2-5bbe-98e4-fb4141445378")
 	)
-	(text "5x Status LEDs (Active-Low)"
-		(exclude_from_sim no)
-		(at 99.06 118.11 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "e92fa6d2-0f89-5fbc-bf69-e8edd2ef393a")
-	)
 	(junction
 		(at 162.56 182.88)
 		(diameter 0)
@@ -5476,6 +5476,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0df87418-a48f-5453-bf79-6304a1f9b527")
+	)
+	(junction
+		(at 146.05 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1032bd0e-71e8-5755-882b-fe5c69a3616a")
 	)
 	(junction
 		(at 180.34 36.83)
@@ -5556,18 +5562,6 @@
 		(uuid "3c858379-8a20-5e6e-a99d-cbdcacb79a7b")
 	)
 	(junction
-		(at 148.59 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d06dc12-65b9-5af2-9907-23bcb6c925e4")
-	)
-	(junction
-		(at 118.11 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3fe739c2-0f36-5132-82c5-ab584ddf659b")
-	)
-	(junction
 		(at 251.46 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5628,6 +5622,18 @@
 		(uuid "6d9acfcf-0666-5124-8124-af2105cb529f")
 	)
 	(junction
+		(at 119.38 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e84322a-2ec2-5661-857b-591e2574576f")
+	)
+	(junction
+		(at 110.49 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6fc3856d-aafa-518f-ae31-769bb3799255")
+	)
+	(junction
 		(at 187.96 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5650,6 +5656,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f59b600-395b-5933-9ff3-ff1c8ebc9e9b")
+	)
+	(junction
+		(at 134.62 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9164209b-67a1-5751-9eae-d70079cad951")
 	)
 	(junction
 		(at 27.94 139.7)
@@ -5694,6 +5706,12 @@
 		(uuid "9c161f6b-a2ca-5688-8c73-4bae5acf8e84")
 	)
 	(junction
+		(at 154.94 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f1514e5-839d-59c4-b30b-dba18ac837b3")
+	)
+	(junction
 		(at 180.34 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5724,12 +5742,6 @@
 		(uuid "ae96bd92-c763-57a6-b36c-1233cd0602ed")
 	)
 	(junction
-		(at 133.35 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b11ba5a5-73a9-558e-83ad-c448e559cb6e")
-	)
-	(junction
 		(at 265.43 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5752,6 +5764,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bead5d33-e754-5579-b5dc-35fa7b2f0e36")
+	)
+	(junction
+		(at 137.16 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5f198a1-9f34-5247-8f8d-ee1d45dca6ae")
 	)
 	(junction
 		(at 187.96 63.5)
@@ -5784,6 +5802,12 @@
 		(uuid "e2112700-cdfc-5be2-bf0a-4b9fb8f31bc1")
 	)
 	(junction
+		(at 128.27 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e62c81e4-a7d8-56cd-b2a9-3fab62a2a819")
+	)
+	(junction
 		(at 109.22 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5810,10 +5834,6 @@
 		(uuid "2413af1d-7bce-5eac-b2dd-f4186d1d7922")
 	)
 	(no_connect
-		(at 130.81 101.6)
-		(uuid "335817ec-4a40-52b8-94d8-7cbbbc29688e")
-	)
-	(no_connect
 		(at 130.81 91.44)
 		(uuid "34de8a50-bb90-5b01-b47e-e635ff383130")
 	)
@@ -5834,16 +5854,8 @@
 		(uuid "a4135db9-f801-5deb-ab31-71776a5684b1")
 	)
 	(no_connect
-		(at 130.81 99.06)
-		(uuid "ab7515a7-5529-536e-8f60-0e49ab8cc6b7")
-	)
-	(no_connect
 		(at 130.81 64.77)
 		(uuid "ae7b4684-d1ae-583f-84b8-4a6c0efab5f1")
-	)
-	(no_connect
-		(at 130.81 104.14)
-		(uuid "b9c6b0bf-331e-5c0d-a9b2-cd8271e2f60c")
 	)
 	(no_connect
 		(at 130.81 96.52)
@@ -5861,13 +5873,13 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 133.35) (xy 133.35 139.7)
+			(xy 137.16 143.51) (xy 137.16 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00813fd7-3092-5dbc-8475-044eaed1c0e2")
+		(uuid "00fcf779-5b23-552e-8f5d-d710b3ac76c1")
 	)
 	(wire
 		(pts
@@ -5881,16 +5893,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 144.78) (xy 161.29 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0351778a-f8d4-557e-ae1a-49524feac1b6")
-	)
-	(wire
-		(pts
 			(xy 125.73 21.59) (xy 130.81 21.59)
 		)
 		(stroke
@@ -5898,6 +5900,16 @@
 			(type default)
 		)
 		(uuid "0542815e-5c80-5a62-9234-9cd4e640dbbd")
+	)
+	(wire
+		(pts
+			(xy 119.38 124.46) (xy 119.38 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05bbc572-9503-5e54-90a6-1be28c6abb02")
 	)
 	(wire
 		(pts
@@ -6001,16 +6013,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 124.46) (xy 133.35 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10453acb-4a02-5500-b6f4-679bd3af09d6")
-	)
-	(wire
-		(pts
 			(xy 254 134.62) (xy 278.13 134.62)
 		)
 		(stroke
@@ -6068,6 +6070,16 @@
 			(type default)
 		)
 		(uuid "15c01628-da09-5005-b190-96de3e2593b2")
+	)
+	(wire
+		(pts
+			(xy 146.05 143.51) (xy 146.05 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16e71c55-ba22-5ab6-8a63-d1939fa5bb41")
 	)
 	(wire
 		(pts
@@ -6141,6 +6153,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 143.51) (xy 163.83 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e85436f-c131-5b76-a3e3-be12096d73a7")
+	)
+	(wire
+		(pts
 			(xy 260.35 71.12) (xy 260.35 73.66)
 		)
 		(stroke
@@ -6211,6 +6233,26 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 124.46) (xy 128.27 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "256da6b1-9f86-56f1-b446-0c2d065f8800")
+	)
+	(wire
+		(pts
+			(xy 162.56 147.32) (xy 163.83 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "298f4597-49c3-515a-ac1c-c9bfd7f5f4ab")
+	)
+	(wire
+		(pts
 			(xy 175.26 146.05) (xy 179.07 146.05)
 		)
 		(stroke
@@ -6248,16 +6290,6 @@
 			(type default)
 		)
 		(uuid "3093849a-a260-5b4d-9cf4-6f231d403cb7")
-	)
-	(wire
-		(pts
-			(xy 161.29 133.35) (xy 161.29 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30e05e9c-ab00-5cd7-878a-27a89f2660c1")
 	)
 	(wire
 		(pts
@@ -6321,6 +6353,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 132.08) (xy 128.27 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e47ad74-a165-5fa1-ab48-b54446050d84")
+	)
+	(wire
+		(pts
 			(xy 38.1 21.59) (xy 41.91 21.59)
 		)
 		(stroke
@@ -6328,16 +6370,6 @@
 			(type default)
 		)
 		(uuid "3e7438ce-7bee-5c2f-9584-7b3b8f7f43a1")
-	)
-	(wire
-		(pts
-			(xy 118.11 124.46) (xy 118.11 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f044947-7c3e-5e67-a9fd-0e86a7e8f0b0")
 	)
 	(wire
 		(pts
@@ -6351,6 +6383,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 101.6) (xy 130.81 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "401c4002-90fb-5499-9ce0-d28c87ae91d0")
+	)
+	(wire
+		(pts
 			(xy 199.39 35.56) (xy 199.39 44.45)
 		)
 		(stroke
@@ -6361,13 +6403,13 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 144.78) (xy 133.35 154.94)
+			(xy 163.83 132.08) (xy 163.83 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43be6206-5263-5ddd-8128-73e57d42e474")
+		(uuid "42a76f18-c897-56af-9593-937f2c167cb8")
 	)
 	(wire
 		(pts
@@ -6408,6 +6450,16 @@
 			(type default)
 		)
 		(uuid "45e2b9ba-5cd1-59a0-80bc-1424addafae4")
+	)
+	(wire
+		(pts
+			(xy 146.05 132.08) (xy 146.05 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4673f21f-1ebe-531f-9f7c-97bf8291a8fe")
 	)
 	(wire
 		(pts
@@ -6468,6 +6520,26 @@
 			(type default)
 		)
 		(uuid "491b169b-d4e8-5809-9154-21ee3ee27572")
+	)
+	(wire
+		(pts
+			(xy 128.27 143.51) (xy 128.27 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c79e976-1679-5e0b-8217-a3468760a01d")
+	)
+	(wire
+		(pts
+			(xy 101.6 132.08) (xy 101.6 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cb7ac44-d415-5437-a432-e9769036ce5c")
 	)
 	(wire
 		(pts
@@ -6571,16 +6643,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 109.22) (xy 130.81 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "556bcd45-1564-51f4-a2fa-162d8a19f9c9")
-	)
-	(wire
-		(pts
 			(xy 256.54 58.42) (xy 256.54 63.5)
 		)
 		(stroke
@@ -6628,6 +6690,16 @@
 			(type default)
 		)
 		(uuid "5bc196e5-e61a-5381-a238-a9b6510f5372")
+	)
+	(wire
+		(pts
+			(xy 154.94 143.51) (xy 154.94 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c9115b2-5884-5164-929b-0b34645529f4")
 	)
 	(wire
 		(pts
@@ -6691,6 +6763,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 143.51) (xy 119.38 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6461a4a2-683b-5cb6-a63d-f9f979c9cbe0")
+	)
+	(wire
+		(pts
 			(xy 77.47 182.88) (xy 77.47 187.96)
 		)
 		(stroke
@@ -6711,16 +6793,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 124.46) (xy 102.87 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "670ac358-bd44-5240-a2c7-c3dd8d42a762")
-	)
-	(wire
-		(pts
 			(xy 256.54 96.52) (xy 256.54 99.06)
 		)
 		(stroke
@@ -6731,6 +6803,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 124.46) (xy 163.83 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a1f763c-074b-5b52-8138-5c51f207daea")
+	)
+	(wire
+		(pts
 			(xy 186.69 33.02) (xy 186.69 36.83)
 		)
 		(stroke
@@ -6738,16 +6820,6 @@
 			(type default)
 		)
 		(uuid "6a2bbbaa-d00a-5dc5-b0f7-d22ca74da691")
-	)
-	(wire
-		(pts
-			(xy 118.11 133.35) (xy 118.11 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ad6a274-4d33-5bfa-8a0b-65fd8a2ddc5a")
 	)
 	(wire
 		(pts
@@ -6771,13 +6843,13 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 133.35) (xy 148.59 139.7)
+			(xy 154.94 132.08) (xy 154.94 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "70ccd992-2c62-5eff-a269-b120cc874bc3")
+		(uuid "6de549e0-7aed-5de6-85c9-f040537223fa")
 	)
 	(wire
 		(pts
@@ -6891,6 +6963,26 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 109.22) (xy 130.81 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c879a0e-fe37-500a-b648-3081aec6bd0c")
+	)
+	(wire
+		(pts
+			(xy 163.83 124.46) (xy 163.83 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d2c1253-cd73-5d00-b280-fbe845845a1b")
+	)
+	(wire
+		(pts
 			(xy 38.1 24.13) (xy 41.91 24.13)
 		)
 		(stroke
@@ -6898,6 +6990,16 @@
 			(type default)
 		)
 		(uuid "7dff3d1d-5a56-5f0d-96a4-ce8897cfbdd6")
+	)
+	(wire
+		(pts
+			(xy 154.94 157.48) (xy 156.21 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e4a1cf8-d5bc-50e9-ba05-22a4da8a3774")
 	)
 	(wire
 		(pts
@@ -6941,16 +7043,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 106.68) (xy 130.81 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "816049d8-34d8-55c8-b312-c09427bdb4f5")
-	)
-	(wire
-		(pts
 			(xy 76.2 144.78) (xy 80.01 144.78)
 		)
 		(stroke
@@ -6958,6 +7050,26 @@
 			(type default)
 		)
 		(uuid "81605043-66a6-5a0d-b126-6bdb4f3074c1")
+	)
+	(wire
+		(pts
+			(xy 125.73 104.14) (xy 130.81 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "835ced7e-7344-51ed-b6bf-9ba5e9506cf1")
+	)
+	(wire
+		(pts
+			(xy 101.6 124.46) (xy 101.6 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8429e2e8-b036-51e3-bce6-803c6d92dd36")
 	)
 	(wire
 		(pts
@@ -6971,6 +7083,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 152.4) (xy 147.32 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "847c1c44-95b1-5c31-89eb-05959ec97b36")
+	)
+	(wire
+		(pts
 			(xy 125.73 24.13) (xy 130.81 24.13)
 		)
 		(stroke
@@ -6978,16 +7100,6 @@
 			(type default)
 		)
 		(uuid "86e0171b-bd74-5e1b-87b9-182586d154c3")
-	)
-	(wire
-		(pts
-			(xy 102.87 133.35) (xy 102.87 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "882f4bb5-e5e9-5e37-8668-bb657b9cd37f")
 	)
 	(wire
 		(pts
@@ -7001,16 +7113,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 144.78) (xy 148.59 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8acf71f1-8ae8-5106-8638-5bcdae990ab2")
-	)
-	(wire
-		(pts
 			(xy 66.04 173.99) (xy 66.04 177.8)
 		)
 		(stroke
@@ -7018,16 +7120,6 @@
 			(type default)
 		)
 		(uuid "8beb2f56-2e8f-55eb-9228-ad678000a6cc")
-	)
-	(wire
-		(pts
-			(xy 158.75 154.94) (xy 161.29 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bfe4e72-05be-5f59-8036-4dcf0b9d7d29")
 	)
 	(wire
 		(pts
@@ -7091,6 +7183,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 121.92) (xy 134.62 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92ed5553-0507-5064-8199-ad8062f2a60c")
+	)
+	(wire
+		(pts
 			(xy 31.75 173.99) (xy 31.75 177.8)
 		)
 		(stroke
@@ -7111,16 +7213,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 151.13) (xy 151.13 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93da7fb4-d890-5509-b5ac-729a1f4314c5")
-	)
-	(wire
-		(pts
 			(xy 195.58 60.96) (xy 195.58 63.5)
 		)
 		(stroke
@@ -7128,6 +7220,26 @@
 			(type default)
 		)
 		(uuid "947f08be-b6e4-5588-be4a-4e5aacae69d6")
+	)
+	(wire
+		(pts
+			(xy 119.38 152.4) (xy 120.65 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9658f825-b621-5877-8b43-2586e3d450fc")
+	)
+	(wire
+		(pts
+			(xy 128.27 157.48) (xy 129.54 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96b3e2b4-e8c0-51b5-b165-abfd65123c58")
 	)
 	(wire
 		(pts
@@ -7168,6 +7280,16 @@
 			(type default)
 		)
 		(uuid "9c8409e0-49ab-54f1-a160-b22e3fc81e69")
+	)
+	(wire
+		(pts
+			(xy 125.73 99.06) (xy 130.81 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d76ce2a-97fe-5e66-9520-dad6146754d4")
 	)
 	(wire
 		(pts
@@ -7311,6 +7433,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 124.46) (xy 146.05 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae07e14c-6b8b-5102-95b4-a2c71cf7d0df")
+	)
+	(wire
+		(pts
 			(xy 20.32 173.99) (xy 77.47 173.99)
 		)
 		(stroke
@@ -7328,6 +7460,16 @@
 			(type default)
 		)
 		(uuid "b1150f1d-b7cc-5f83-a80d-de3488f73dfd")
+	)
+	(wire
+		(pts
+			(xy 137.16 124.46) (xy 137.16 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b175085e-828d-5b19-919f-becb78831271")
 	)
 	(wire
 		(pts
@@ -7391,6 +7533,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 124.46) (xy 154.94 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb021b6f-5aa9-554b-b1b0-75768e49300f")
+	)
+	(wire
+		(pts
 			(xy 54.61 182.88) (xy 54.61 187.96)
 		)
 		(stroke
@@ -7398,16 +7550,6 @@
 			(type default)
 		)
 		(uuid "bc074c96-4637-5f31-aef9-b80075d98bd3")
-	)
-	(wire
-		(pts
-			(xy 102.87 124.46) (xy 161.29 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bccdd490-f68d-5747-bdc9-4b34ac985aca")
 	)
 	(wire
 		(pts
@@ -7431,16 +7573,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 151.13) (xy 120.65 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c07d4bef-6fa9-5998-9e86-8cfc83ee9b19")
-	)
-	(wire
-		(pts
 			(xy 39.37 105.41) (xy 41.91 105.41)
 		)
 		(stroke
@@ -7458,26 +7590,6 @@
 			(type default)
 		)
 		(uuid "c5b0e740-6ab0-532e-a28e-bda73b2e4508")
-	)
-	(wire
-		(pts
-			(xy 102.87 144.78) (xy 102.87 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6e2a996-7e6a-5dd4-9b16-1b4e80b2f07c")
-	)
-	(wire
-		(pts
-			(xy 161.29 124.46) (xy 161.29 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7372373-f5a9-52e4-aab4-ae9f1adad455")
 	)
 	(wire
 		(pts
@@ -7501,6 +7613,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 124.46) (xy 110.49 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caac7ef5-44b3-5eed-b7ac-2019cc47283c")
+	)
+	(wire
+		(pts
 			(xy 54.61 173.99) (xy 54.61 177.8)
 		)
 		(stroke
@@ -7521,13 +7643,23 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 124.46) (xy 148.59 128.27)
+			(xy 101.6 143.51) (xy 101.6 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cdcba7c1-1095-5d67-9afb-52f642ed51a5")
+		(uuid "cc1bd5c5-f306-5061-868c-6d8a7cfb22a8")
+	)
+	(wire
+		(pts
+			(xy 137.16 147.32) (xy 138.43 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd8648c7-11b3-5745-a013-fc289315cc49")
 	)
 	(wire
 		(pts
@@ -7558,6 +7690,26 @@
 			(type default)
 		)
 		(uuid "cfc59876-5d77-594a-b8f9-683152abf9c7")
+	)
+	(wire
+		(pts
+			(xy 110.49 143.51) (xy 110.49 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d036980b-096b-59e7-a8cd-710a78935d31")
+	)
+	(wire
+		(pts
+			(xy 110.49 147.32) (xy 111.76 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0a7a6c7-ff0e-527b-a84f-0669b0e9ab1e")
 	)
 	(wire
 		(pts
@@ -7691,6 +7843,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 132.08) (xy 119.38 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dec8445d-5804-58cd-9d53-a48157935f30")
+	)
+	(wire
+		(pts
 			(xy 109.22 180.34) (xy 113.03 180.34)
 		)
 		(stroke
@@ -7711,6 +7873,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 132.08) (xy 110.49 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0b8b1ff-9d3a-5729-8381-fd4c49454c35")
+	)
+	(wire
+		(pts
 			(xy 128.27 34.29) (xy 130.81 34.29)
 		)
 		(stroke
@@ -7721,13 +7893,13 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 121.92) (xy 133.35 124.46)
+			(xy 125.73 106.68) (xy 130.81 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e0cb3438-f7cc-5350-8f4c-4ad4e1ea764a")
+		(uuid "e23b7b29-e598-5033-bc4b-9bfb24de61bd")
 	)
 	(wire
 		(pts
@@ -7748,16 +7920,6 @@
 			(type default)
 		)
 		(uuid "e47a6298-bd80-5763-8084-b16c085ecab4")
-	)
-	(wire
-		(pts
-			(xy 118.11 144.78) (xy 118.11 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4c597cd-b32c-58c7-bd5c-b5b964de11ed")
 	)
 	(wire
 		(pts
@@ -7921,16 +8083,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 154.94) (xy 135.89 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f95e9bad-84da-5a6e-afc1-21cf6238feb1")
-	)
-	(wire
-		(pts
 			(xy 173.99 123.19) (xy 190.5 123.19)
 		)
 		(stroke
@@ -8019,6 +8171,46 @@
 		)
 		(uuid "ffac428d-13ad-5d35-bfac-e3b99240d871")
 	)
+	(wire
+		(pts
+			(xy 137.16 132.08) (xy 137.16 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffd0b658-2beb-5a53-8683-763655f2f7c5")
+	)
+	(label "LED_CAN_ERR_N"
+		(at 125.73 99.06 180)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify right bottom)
+		)
+		(uuid "02769b13-cafa-508e-bbc6-bfc6474089c4")
+	)
+	(label "LED_RS485_N"
+		(at 147.32 152.4 0)
+		(effects
+			(font
+				(size 0.6604 0.6604)
+			)
+			(justify left bottom)
+		)
+		(uuid "046a4b2f-3258-5b8a-81c5-ffa5d0cb1831")
+	)
+	(label "LED_UART_RX_N"
+		(at 138.43 147.32 0)
+		(effects
+			(font
+				(size 0.6604 0.6604)
+			)
+			(justify left bottom)
+		)
+		(uuid "0722f366-1e91-5751-84ad-d4bb961da8b3")
+	)
 	(label "BOOT_MODE0"
 		(at 36.83 41.91 180)
 		(effects
@@ -8029,16 +8221,6 @@
 		)
 		(uuid "152f7570-01eb-53d7-bf6b-ea660168b670")
 	)
-	(label "LED_DAP_N"
-		(at 135.89 154.94 0)
-		(effects
-			(font
-				(size 0.8128 0.8128)
-			)
-			(justify left)
-		)
-		(uuid "19b335e3-eb03-561a-b46b-308fdde3a3ef")
-	)
 	(label "MCU_JTAG_TMS"
 		(at 76.2 142.24 180)
 		(effects
@@ -8048,6 +8230,16 @@
 			(justify right)
 		)
 		(uuid "2e0f5a5c-92c6-5918-88f0-4d49012b2d88")
+	)
+	(label "LED_UART_TX_N"
+		(at 125.73 109.22 180)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify right bottom)
+		)
+		(uuid "4a4e88ee-d89d-504d-8e17-1504a7ab237b")
 	)
 	(label "MCU_JTAG_TCK"
 		(at 76.2 139.7 180)
@@ -8079,16 +8271,6 @@
 		)
 		(uuid "545cd86a-5757-5e98-8cc5-5e8e544e2b08")
 	)
-	(label "LED_BUS_N"
-		(at 125.73 106.68 180)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-			(justify right bottom)
-		)
-		(uuid "59b4ccba-dd63-5995-92f3-87d3639c17fb")
-	)
 	(label "MCU_JTAG_TMS"
 		(at 36.83 54.61 180)
 		(effects
@@ -8108,6 +8290,16 @@
 			(justify right bottom)
 		)
 		(uuid "67d6242c-589d-5434-bd2c-a4e32c92adbf")
+	)
+	(label "LED_DAP_N"
+		(at 120.65 152.4 0)
+		(effects
+			(font
+				(size 0.6604 0.6604)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ff20d38-cc33-53f8-b007-4f2fbb3c75af")
 	)
 	(label "BOOT_MODE0"
 		(at 25.4 139.7 180)
@@ -8129,25 +8321,25 @@
 		)
 		(uuid "913f34e7-eef8-5d63-be6e-6db20c0241df")
 	)
-	(label "LED_BUS_N"
-		(at 158.75 154.94 180)
+	(label "LED_CAN_ACT_N"
+		(at 156.21 157.48 0)
 		(effects
 			(font
-				(size 0.8128 0.8128)
+				(size 0.6604 0.6604)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "9b4812b9-22b0-59c3-ade7-5fefcaf68701")
+		(uuid "9b484fe6-c8c4-5989-8fc3-fe2011f610ff")
 	)
-	(label "LED_UART_N"
-		(at 125.73 109.22 180)
+	(label "LED_UART_RX_N"
+		(at 125.73 106.68 180)
 		(effects
 			(font
 				(size 0.889 0.889)
 			)
 			(justify right bottom)
 		)
-		(uuid "9b57bf94-0d4e-5d6a-90b3-7a3243fd29b0")
+		(uuid "a358e967-a2a4-5ed8-8b1e-cc5bce29c232")
 	)
 	(label "BOOT_MODE1"
 		(at 44.45 146.05 0)
@@ -8159,15 +8351,25 @@
 		)
 		(uuid "aadcf4a9-a53c-5b7d-ae5d-d0f4e11e58fa")
 	)
-	(label "LED_VOUT_N"
-		(at 120.65 151.13 0)
+	(label "LED_CAN_ACT_N"
+		(at 125.73 101.6 180)
 		(effects
 			(font
-				(size 0.8128 0.8128)
+				(size 0.889 0.889)
 			)
-			(justify left)
+			(justify right bottom)
 		)
-		(uuid "d2781b96-c0a6-5c6b-8350-8425c5401299")
+		(uuid "b1f55a81-acf3-5b85-8ad3-12ad902a1e03")
+	)
+	(label "LED_UART_TX_N"
+		(at 129.54 157.48 0)
+		(effects
+			(font
+				(size 0.6604 0.6604)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1999ad6-4e7a-5b35-bd57-ea2fbe58069e")
 	)
 	(label "LED_DAP_N"
 		(at 36.83 67.31 180)
@@ -8178,6 +8380,16 @@
 			(justify right bottom)
 		)
 		(uuid "db4b09c5-2a7b-5661-9c41-6bba67d67380")
+	)
+	(label "LED_RS485_N"
+		(at 125.73 104.14 180)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify right bottom)
+		)
+		(uuid "df145ac8-671f-579b-b0aa-84a1c9932c38")
 	)
 	(label "MCU_JTAG_TDO"
 		(at 36.83 46.99 180)
@@ -8199,6 +8411,16 @@
 		)
 		(uuid "efb5b77d-9c64-5332-b5fe-457a6ea4358d")
 	)
+	(label "LED_CAN_ERR_N"
+		(at 162.56 147.32 180)
+		(effects
+			(font
+				(size 0.6604 0.6604)
+			)
+			(justify right bottom)
+		)
+		(uuid "f0dfb247-5035-5eb1-b9f8-652e7eae31c1")
+	)
 	(label "BOOT_MODE1"
 		(at 36.83 44.45 180)
 		(effects
@@ -8209,15 +8431,15 @@
 		)
 		(uuid "f636c637-69bc-5a64-b711-f709e0c46b3e")
 	)
-	(label "LED_UART_N"
-		(at 151.13 151.13 0)
+	(label "LED_VOUT_N"
+		(at 111.76 147.32 0)
 		(effects
 			(font
-				(size 0.8128 0.8128)
+				(size 0.6604 0.6604)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "ff4f7979-fd57-51cd-b367-00cbde319d63")
+		(uuid "fa67f01f-5594-5c7a-90e8-ca9b3c605a32")
 	)
 	(hierarchical_label "DAP_NTRST_OPT"
 		(shape output)
@@ -8738,6 +8960,119 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 101.6 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "04aa60f7-2500-5eac-909d-052802a72fb9")
+		(property "Reference" "R4"
+			(at 103.124 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 103.124 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 101.6 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 101.6 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 101.6 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 101.6 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa2f5e32-d10e-5baf-b898-c8bf2c1fbe84")
+		)
+		(pin "2"
+			(uuid "a09f89bb-f9f1-5b47-9037-26030015b031")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 38.1 17.78 0)
 		(unit 1)
@@ -8921,129 +9256,6 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED_Small")
-		(at 161.29 142.24 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "08f35404-adde-553e-9d59-993d9bd860e0")
-		(property "Reference" "D5"
-			(at 166.37 140.335 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Value" "KT-0603B"
-			(at 166.37 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 161.29 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 161.29 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 161.29 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Comment" "BUS"
-			(at 166.37 144.145 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8128 0.8128)
-					(bold yes)
-					(color 20 95 140 1)
-				)
-			)
-		)
-		(property "MPN" "KT-0603B"
-			(at 161.29 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "LCSC" "C2288"
-			(at 161.29 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Manufacturer" "Hubei KENTO"
-			(at 161.29 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1504a543-1da4-5c5d-b20f-8c16b5ac4450")
-		)
-		(pin "2"
-			(uuid "d6d33931-af28-5651-885e-c59e27c35476")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -9386,6 +9598,132 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED_Small")
+		(at 146.05 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13fa4cf1-cf1d-5a64-8372-a8763b056f90")
+		(property "Reference" "D11"
+			(at 147.701 139.192 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "KT-0603B"
+			(at 147.701 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 146.05 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 146.05 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "RS485"
+			(at 147.701 142.748 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+					(bold yes)
+					(color 20 95 140 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "KT-0603B"
+			(at 146.05 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 146.05 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO"
+			(at 146.05 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b01c9fc-7155-5202-8e38-8c24a3d53d53")
+		)
+		(pin "2"
+			(uuid "dffbf825-f349-562c-acc9-90fa49ec2443")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -9735,6 +10073,132 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED_Small")
+		(at 154.94 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21be6150-7a5f-5c4f-8f89-29112f453a05")
+		(property "Reference" "D12"
+			(at 156.591 139.192 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "KT-0603G"
+			(at 156.591 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 154.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "CAN_ACT"
+			(at 156.591 142.748 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+					(bold yes)
+					(color 20 95 140 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "KT-0603G"
+			(at 154.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "LCSC" "C12624"
+			(at 154.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO"
+			(at 154.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54ecc6e7-b6b4-5690-9b9d-7cec4f9653c6")
+		)
+		(pin "2"
+			(uuid "95ce8a89-1bbc-5875-9632-a0a3b7c37d1c")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 43.18 180.34 0)
 		(unit 1)
@@ -9842,232 +10306,6 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "C22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 102.87 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "25a23d3f-7a1e-53ae-9090-ec3469831056")
-		(property "Reference" "R4"
-			(at 104.775 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 104.775 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 102.87 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 102.87 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 102.87 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 102.87 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 102.87 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1001TCE"
-			(at 102.87 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bb017b92-21af-57fe-9b42-1a5697978865")
-		)
-		(pin "2"
-			(uuid "ce5934c1-6495-565d-b252-ef5442f13ba5")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 161.29 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "27859057-6988-56e5-820c-7c5414e9a5a5")
-		(property "Reference" "R8"
-			(at 163.195 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 163.195 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 161.29 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 161.29 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 161.29 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 161.29 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 161.29 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1001TCE"
-			(at 161.29 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "edf6d943-400d-5d45-a471-3f7a1137fe42")
-		)
-		(pin "2"
-			(uuid "3f6ca367-8124-532d-8c9f-6efbff91a687")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -10715,6 +10953,132 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED_Small")
+		(at 101.6 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d47b7bc-9878-563d-944c-0bde96250600")
+		(property "Reference" "D1"
+			(at 103.251 139.192 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "KT-0603W"
+			(at 103.251 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "PWR"
+			(at 103.251 142.748 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+					(bold yes)
+					(color 20 95 140 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "KT-0603W"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "LCSC" "C2290"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0201d2f6-5d60-5b46-90ce-4512e39a82bb")
+		)
+		(pin "2"
+			(uuid "5e9cebc7-1d2b-5833-ba82-cd64e1bb708d")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 195.58 96.52 0)
 		(unit 1)
@@ -10862,129 +11226,6 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED_Small")
-		(at 102.87 142.24 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "45910c7d-3874-5fef-b24b-6a56c42e02e1")
-		(property "Reference" "D1"
-			(at 108.585 140.335 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Value" "KT-0603W"
-			(at 108.585 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 102.87 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 102.87 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 102.87 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Comment" "PWR"
-			(at 108.585 144.145 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8128 0.8128)
-					(bold yes)
-					(color 20 95 140 1)
-				)
-			)
-		)
-		(property "MPN" "KT-0603W"
-			(at 102.87 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "LCSC" "C2290"
-			(at 102.87 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Manufacturer" "Hubei KENTO"
-			(at 102.87 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7f9835f2-0335-5fac-8064-beedd8580a9a")
-		)
-		(pin "2"
-			(uuid "15492151-f89d-5815-9874-da3c92e23882")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -11181,8 +11422,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED_Small")
-		(at 133.35 142.24 90)
+		(lib_id "Device:R_Small")
+		(at 128.27 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11190,51 +11431,53 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5431531c-250a-5008-89e3-0153f4f59794")
-		(property "Reference" "D3"
-			(at 139.065 140.335 90)
+		(uuid "4a23d873-ea93-512d-8d51-e2e6b9d5e30f")
+		(property "Reference" "R7"
+			(at 129.794 128.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6858 0.6858)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "KT-0603G"
-			(at 139.065 142.24 90)
+		(property "Value" "1k"
+			(at 129.794 130.556 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6858 0.6858)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 133.35 142.24 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 128.27 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6858 0.6858)
 				)
 			)
 		)
 		(property "Datasheet" "~"
-			(at 133.35 142.24 0)
+			(at 128.27 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6858 0.6858)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 133.35 142.24 0)
+			(at 128.27 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11243,61 +11486,162 @@
 				)
 			)
 		)
-		(property "Comment" "DAP"
-			(at 139.065 144.145 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8128 0.8128)
-					(bold yes)
-					(color 20 95 140 1)
-				)
-			)
-		)
-		(property "MPN" "KT-0603G"
-			(at 133.35 142.24 0)
+		(property "MPN" "0402WGF1001TCE"
+			(at 128.27 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6858 0.6858)
 				)
 			)
 		)
-		(property "LCSC" "C12624"
-			(at 133.35 142.24 0)
+		(property "LCSC" "C11702"
+			(at 128.27 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6858 0.6858)
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO"
-			(at 133.35 142.24 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 128.27 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6858 0.6858)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "64323e57-3387-5d50-8675-40786d8737ab")
+			(uuid "aaf3977e-8d41-5f20-96bb-db4dfe2de4fd")
 		)
 		(pin "2"
-			(uuid "8f65f3e2-c608-55ee-b13b-12df945cfbb7")
+			(uuid "db364238-0e8f-51c3-9586-8477acd07927")
 		)
 		(instances
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "D3")
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 137.16 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53bd2e0d-7377-50da-aa66-78766dc56541")
+		(property "Reference" "R8"
+			(at 138.684 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 138.684 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 137.16 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 137.16 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 137.16 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 137.16 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 137.16 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8daa0e9b-3010-5158-9fa6-f65217563cd9")
+		)
+		(pin "2"
+			(uuid "9f7ffc14-8b14-5f01-9a46-5deb6998850e")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -11497,129 +11841,6 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "#PWR009")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED_Small")
-		(at 118.11 142.24 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "578cf4eb-387f-58f9-a2d4-00f30df79caa")
-		(property "Reference" "D2"
-			(at 123.825 140.335 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Value" "NCD0603Y2"
-			(at 123.825 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 118.11 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 118.11 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Comment" "VOUT"
-			(at 123.825 144.145 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8128 0.8128)
-					(bold yes)
-					(color 20 95 140 1)
-				)
-			)
-		)
-		(property "MPN" "NCD0603Y2"
-			(at 118.11 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "LCSC" "C89811"
-			(at 118.11 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Manufacturer" "NationStar"
-			(at 118.11 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "12550c14-5af0-56d9-b82c-1ad2a5d5648a")
-		)
-		(pin "2"
-			(uuid "e7cfecd5-87a7-5b86-95f0-de26eeeef177")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -12628,119 +12849,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 118.11 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6db60feb-0c0d-5496-9733-187f2e7f06e4")
-		(property "Reference" "R5"
-			(at 120.015 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 120.015 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 118.11 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 118.11 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 118.11 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 118.11 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1001TCE"
-			(at 118.11 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "60d54f3b-d93f-5a84-8e3a-056f58aa1a35")
-		)
-		(pin "2"
-			(uuid "066a540f-bc17-59a9-93ad-f8f132ab42de")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 77.47 134.62 0)
 		(unit 1)
@@ -12811,6 +12919,132 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "#PWR005")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED_Small")
+		(at 163.83 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70704f7d-71d9-55ec-97ce-d24cfb4f96b6")
+		(property "Reference" "D13"
+			(at 165.481 139.192 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "KT-0603R"
+			(at 165.481 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 163.83 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 163.83 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 163.83 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "CAN_ERR"
+			(at 165.481 142.748 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+					(bold yes)
+					(color 20 95 140 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "KT-0603R"
+			(at 163.83 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 163.83 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO"
+			(at 163.83 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89bf8562-ae9f-540c-ae24-1ca9cf214105")
+		)
+		(pin "2"
+			(uuid "f7fed101-9ba9-5dcc-9ff1-a84981f815c4")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -13290,7 +13524,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED_Small")
-		(at 148.59 142.24 90)
+		(at 110.49 140.97 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13298,51 +13532,53 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "747c0095-7903-5178-b5c6-7b50c080e8c8")
-		(property "Reference" "D4"
-			(at 154.305 140.335 90)
+		(uuid "79d4fd25-21af-52fe-88af-ee6df606d10e")
+		(property "Reference" "D2"
+			(at 112.141 139.192 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6604 0.6604)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "KT-0603G"
-			(at 154.305 142.24 90)
+		(property "Value" "NCD0603Y2"
+			(at 112.141 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6604 0.6604)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 148.59 142.24 0)
+			(at 110.49 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6604 0.6604)
 				)
 			)
 		)
 		(property "Datasheet" "~"
-			(at 148.59 142.24 0)
+			(at 110.49 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6604 0.6604)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 148.59 142.24 0)
+			(at 110.49 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13351,138 +13587,62 @@
 				)
 			)
 		)
-		(property "Comment" "UART"
-			(at 154.305 144.145 90)
+		(property "Comment" "VOUT"
+			(at 112.141 142.748 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.8128 0.8128)
+					(size 0.6604 0.6604)
 					(bold yes)
 					(color 20 95 140 1)
 				)
+				(justify left)
 			)
 		)
-		(property "MPN" "KT-0603G"
-			(at 148.59 142.24 0)
+		(property "MPN" "NCD0603Y2"
+			(at 110.49 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6604 0.6604)
 				)
 			)
 		)
-		(property "LCSC" "C12624"
-			(at 148.59 142.24 0)
+		(property "LCSC" "C89811"
+			(at 110.49 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6604 0.6604)
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO"
-			(at 148.59 142.24 0)
+		(property "Manufacturer" "NationStar"
+			(at 110.49 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 0.6604 0.6604)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "1de1a9b3-875f-5cf0-8d32-447f971b73c9")
+			(uuid "17473853-e3ca-5c62-9e9b-539d5f34a671")
 		)
 		(pin "2"
-			(uuid "02eff8f3-10fc-59ce-b9aa-93df0d7fc9f5")
+			(uuid "7f35b2b6-930c-5708-8b98-3978425d2af8")
 		)
 		(instances
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 102.87 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "74e8d51f-d8f8-5f6d-9717-10bfcaec1381")
-		(property "Reference" "#PWR011"
-			(at 102.87 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 102.87 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 102.87 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 102.87 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3880268f-49be-548e-9c5f-0a5c7a673cc1")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "#PWR011")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -14860,119 +15020,6 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 148.59 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "88853a94-6543-5cee-9195-dfa6f8a480b1")
-		(property "Reference" "R7"
-			(at 150.495 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 150.495 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 148.59 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 148.59 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 148.59 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 148.59 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 148.59 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1001TCE"
-			(at 148.59 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4d2caf0f-2778-565b-9655-3b012f17cdfd")
-		)
-		(pin "2"
-			(uuid "24b77e73-6ad4-5c65-9887-ef6584195b9c")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
 		(at 27.94 147.32 0)
 		(unit 1)
 		(body_style 1)
@@ -15079,6 +15126,132 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED_Small")
+		(at 119.38 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8bac8a5e-ace6-5e8b-bb8d-9f852d5042ab")
+		(property "Reference" "D3"
+			(at 121.031 139.192 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "KT-0603G"
+			(at 121.031 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 119.38 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 119.38 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "DAP"
+			(at 121.031 142.748 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+					(bold yes)
+					(color 20 95 140 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "KT-0603G"
+			(at 119.38 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "LCSC" "C12624"
+			(at 119.38 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO"
+			(at 119.38 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2feeb497-cbb3-5bd0-86a0-ae66b76b9740")
+		)
+		(pin "2"
+			(uuid "1238074e-20c6-52dd-9c01-11c52051a38e")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -15351,6 +15524,132 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED_Small")
+		(at 137.16 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92dd131a-3786-54aa-b0bb-00f35d131bf3")
+		(property "Reference" "D5"
+			(at 138.811 139.192 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "KT-0603B"
+			(at 138.811 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 137.16 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 137.16 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "UART_RX"
+			(at 138.811 142.748 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+					(bold yes)
+					(color 20 95 140 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "KT-0603B"
+			(at 137.16 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 137.16 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO"
+			(at 137.16 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3ca49eb-d40c-5e1c-8131-9205e8b8147c")
+		)
+		(pin "2"
+			(uuid "8804bb26-471c-514e-8bd1-aeaabb2d2d50")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 175.26 142.24 0)
 		(unit 1)
@@ -15421,6 +15720,232 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 119.38 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e39de41-2ee4-54f9-b115-816ff4cf6b74")
+		(property "Reference" "R6"
+			(at 120.904 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 120.904 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26f903b8-210c-518a-b4b1-8babfe0862e7")
+		)
+		(pin "2"
+			(uuid "babb042c-2f64-55c1-bfe9-e14b084b79d2")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 146.05 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a0689e5c-8e1b-57ae-af2e-49e1eca81872")
+		(property "Reference" "R49"
+			(at 147.574 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 147.574 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 146.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 146.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 146.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 146.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 146.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "656bee5d-a23d-5fd8-bd2d-827c27c40bf0")
+		)
+		(pin "2"
+			(uuid "d82ab9ea-a0d0-598e-aea8-936fe2bdefb8")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -15729,82 +16254,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 133.35 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a9386797-4240-5f69-83cd-3bc443e6d9bf")
-		(property "Reference" "#PWR010"
-			(at 133.35 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 133.35 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 133.35 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 133.35 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "03b92c40-9dec-50e4-90aa-e1a4ed93d5a2")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 77.47 154.94 0)
 		(unit 1)
@@ -16030,6 +16479,196 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "#PWR002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8384d70-9b40-5bd3-9db6-f2d95c6555b3")
+		(property "Reference" "#PWR902"
+			(at 101.6 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.8128)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.8128)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.8128)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.8128)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ebf651b-3591-5d5b-9e16-1aff72c89b9c")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "#PWR902")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 110.49 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ba4272bc-0ffa-5fdf-99b4-23378180738c")
+		(property "Reference" "R5"
+			(at 112.014 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 112.014 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 110.49 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 110.49 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 110.49 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 110.49 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 110.49 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed2c9897-d9b7-575d-857f-c478fdeb6666")
+		)
+		(pin "2"
+			(uuid "5886f067-62d0-51bc-af23-41c29fd4e2c7")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -16385,6 +17024,119 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "Y1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 163.83 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be0a6580-414d-5795-ad37-9cb85c3ed47c")
+		(property "Reference" "R51"
+			(at 165.354 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 165.354 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 163.83 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 163.83 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 163.83 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 163.83 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 163.83 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 163.83 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1f69d6d-fd3e-52ff-91f0-709cb1a160d3")
+		)
+		(pin "2"
+			(uuid "358ad7c4-ef34-5aaa-a62a-467745843085")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -16863,119 +17615,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 133.35 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bff9d1e1-7d25-53e9-9793-5f5acdd47b52")
-		(property "Reference" "R6"
-			(at 135.255 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 135.255 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 133.35 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 133.35 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 133.35 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 133.35 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 133.35 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1001TCE"
-			(at 133.35 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.889 0.889)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ddd8fe55-dc03-5b28-a70f-76b33be12f20")
-		)
-		(pin "2"
-			(uuid "14e551c3-1bc1-5f53-b7de-1e9e403fef02")
-		)
-		(instances
-			(project "debug_mini_core"
-				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 48.26 139.7 0)
 		(unit 1)
@@ -17287,6 +17926,132 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED_Small")
+		(at 128.27 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c18fbea6-1309-53c2-90d6-837d0b090a63")
+		(property "Reference" "D4"
+			(at 129.921 139.192 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "KT-0603G"
+			(at 129.921 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 128.27 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 128.27 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 128.27 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" "UART_TX"
+			(at 129.921 142.748 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+					(bold yes)
+					(color 20 95 140 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "KT-0603G"
+			(at 128.27 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "LCSC" "C12624"
+			(at 128.27 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO"
+			(at 128.27 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6604 0.6604)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82dfe51c-ceb4-5a9a-a0a1-399a26a38970")
+		)
+		(pin "2"
+			(uuid "5e0d61b9-e4ac-567c-b97e-6c984d67c691")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 195.58 60.96 0)
 		(unit 1)
@@ -17357,6 +18122,119 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 154.94 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6d4ed4b-35e4-5433-956c-c7ad656af984")
+		(property "Reference" "R50"
+			(at 156.464 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 156.464 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 154.94 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 154.94 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 154.94 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 154.94 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6858 0.6858)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d44f513b-e68d-5b83-80b5-7b9bf7d681b9")
+		)
+		(pin "2"
+			(uuid "17f61464-cc45-5d13-9ee2-9e72aacdbdec")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -17663,6 +18541,82 @@
 			(project "debug_mini_core"
 				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 134.62 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d998f25e-7230-54cf-a83c-e4979d99043d")
+		(property "Reference" "#PWR901"
+			(at 134.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.8128)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 134.62 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.8128)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.8128)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.8128)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "744d96db-cd8c-5ef2-a965-68420983a80f")
+		)
+		(instances
+			(project "debug_mini_core"
+				(path "/5521b5e4-ed9e-4f22-9f67-18ca76edc783/8424d35e-0f55-5222-833a-876eedf13477"
+					(reference "#PWR901")
 					(unit 1)
 				)
 			)
