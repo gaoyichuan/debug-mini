@@ -1,0 +1,4567 @@
+(kicad_symbol_lib
+	(version 20261130)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.99")
+	(symbol "HPM5321ICB1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 6.35 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HPM5321ICB1"
+			(at 17.78 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
+			(at 19.05 5.715 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.hpmicro.com/design-resources/chip-information"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "HPMicro HPM5321 32-bit RISC-V MCU, 480MHz, 1MB Flash, 288KB SRAM, USB 2.0 HS PHY, 4x CAN-FD, 9x UART, 4x SPI, 4x I2C, 2x 16-bit ADC, LQFP-100"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HPMICRO"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HPM5321ICB1"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49451865"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "HPMicro HPM5300 HPM5321 RISC-V MCU USB-HS CAN-FD LQFP-100"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LQFP*14x14mm*P0.5mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "HPM5321ICB1_1_1"
+			(rectangle
+				(start 0 0)
+				(end 35.56 -55.88)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -38.1) (xy 35.56 -38.1)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.16 -7.62) (xy 15.24 -7.62) (xy 15.24 -10.795) (xy 14.605 -10.16) (xy 15.24 -10.795) (xy 15.875 -10.16)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 11.43 -11.43)
+				(end 19.05 -13.97)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 15.24 -14.605) (xy 15.24 -17.78) (xy 10.16 -17.78) (xy 10.795 -17.145) (xy 10.16 -17.78) (xy 10.795 -18.415)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "DCDC_Domain"
+				(at 10.16 -2.54 0)
+				(effects
+					(font
+						(size 1.778 1.778)
+					)
+				)
+			)
+			(text "Analog_Domain"
+				(at 11.43 -40.64 0)
+				(effects
+					(font
+						(size 1.778 1.778)
+					)
+				)
+			)
+			(text "DCDC"
+				(at 15.24 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -7.62 180)
+				(length 5.08)
+				(name "VDD_SOC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -10.16 180)
+				(length 5.08)
+				(name "VDD_SOC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -12.7 180)
+				(length 5.08)
+				(name "VDD_SOC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 -22.86 0)
+				(length 5.08)
+				(name "DCDC_SNS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -33.02 0)
+				(length 5.08)
+				(name "DCDC_GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at -5.08 -17.78 0)
+				(length 5.08)
+				(name "DCDC_LP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -7.62 0)
+				(length 5.08)
+				(name "DCDC_IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -15.24 180)
+				(length 5.08)
+				(name "VDD_SOC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -17.78 180)
+				(length 5.08)
+				(name "VDD_SOC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "57"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -50.8 180)
+				(length 5.08)
+				(name "VREFL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "64"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -45.72 180)
+				(length 5.08)
+				(name "VREFH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "65"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -45.72 0)
+				(length 5.08)
+				(name "VANA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "67"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -20.32 180)
+				(length 5.08)
+				(name "VDD_SOC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "69"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -22.86 180)
+				(length 5.08)
+				(name "VDD_SOC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "83"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -25.4 180)
+				(length 5.08)
+				(name "VDD_SOC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "94"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HPM5321ICB1_2_1"
+			(rectangle
+				(start 0 0)
+				(end 35.56 -22.86)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -5.08 0)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -7.62 0)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -10.16 0)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -12.7 0)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -15.24 0)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -17.78 0)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -5.08 180)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "56"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -7.62 180)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "66"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -10.16 180)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "70"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -12.7 180)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "76"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -15.24 180)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "84"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 40.64 -17.78 180)
+				(length 5.08)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "95"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HPM5321ICB1_3_1"
+			(rectangle
+				(start 0 0)
+				(end 35.56 -45.72)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -25.4) (xy 35.56 -25.4)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin input line
+				(at 40.64 -5.08 180)
+				(length 5.08)
+				(name "RESETN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 40.64 -15.24 180)
+				(length 5.08)
+				(name "WAKEUP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 -40.64 0)
+				(length 5.08)
+				(name "USBVBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "68"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -33.02 0)
+				(length 5.08)
+				(name "VPLL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "71"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 40.64 -33.02 180)
+				(length 5.08)
+				(name "USB_DP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "72"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 40.64 -40.64 180)
+				(length 5.08)
+				(name "USB_DM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "73"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 -5.08 0)
+				(length 5.08)
+				(name "XTALI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "74"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -5.08 -15.24 0)
+				(length 5.08)
+				(name "XTALO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "75"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HPM5321ICB1_4_1"
+			(rectangle
+				(start 0 0)
+				(end 48.26 -101.6)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -15.24) (xy 48.26 -15.24)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "PA00-PA31"
+				(at 24.13 -12.7 0)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(italic yes)
+					)
+				)
+			)
+			(text "PA00"
+				(at 27.94 -17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA01"
+				(at 27.94 -20.32 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA02"
+				(at 27.94 -22.86 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA03"
+				(at 27.94 -25.4 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA04"
+				(at 27.94 -27.94 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA05"
+				(at 27.94 -30.48 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA06"
+				(at 27.94 -33.02 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA07"
+				(at 27.94 -35.56 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA08"
+				(at 27.94 -38.1 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA09"
+				(at 27.94 -40.64 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA10"
+				(at 27.94 -43.18 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA11"
+				(at 27.94 -45.72 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA12"
+				(at 27.94 -48.26 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA13"
+				(at 27.94 -50.8 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA14"
+				(at 27.94 -53.34 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA15"
+				(at 27.94 -55.88 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA16"
+				(at 27.94 -58.42 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA17"
+				(at 27.94 -60.96 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA18"
+				(at 27.94 -63.5 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA19"
+				(at 27.94 -66.04 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA20"
+				(at 27.94 -68.58 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA21"
+				(at 27.94 -71.12 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA22"
+				(at 27.94 -73.66 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA23"
+				(at 27.94 -76.2 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA24"
+				(at 27.94 -78.74 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA25"
+				(at 27.94 -81.28 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA26"
+				(at 27.94 -83.82 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA27"
+				(at 27.94 -86.36 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA28"
+				(at 27.94 -88.9 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA29"
+				(at 27.94 -91.44 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA30"
+				(at 27.94 -93.98 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PA31"
+				(at 27.94 -96.52 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "ISP_UART_TX"
+				(at 31.75 -17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+					(justify left)
+				)
+			)
+			(text "ISP_UART_RX"
+				(at 31.75 -20.32 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+					(justify left)
+				)
+			)
+			(text "BOOT0"
+				(at 31.75 -22.86 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+					(justify left)
+				)
+			)
+			(text "BOOT1"
+				(at 31.75 -25.4 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+					(justify left)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -30.48 0)
+				(length 5.08)
+				(name "PA05"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR1.COMP2" output line)
+				(alternate "JTAG.TDI" input line)
+				(alternate "MCAN1.TXD" output line)
+				(alternate "SPI0.SCLK" bidirectional line)
+				(alternate "TRGM0.P05" bidirectional line)
+				(alternate "UART1.DE" output line)
+				(alternate "UART1.RTS" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -27.94 0)
+				(length 5.08)
+				(name "PA04"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "JTAG.TDO" output line)
+				(alternate "MCAN1.RXD" input line)
+				(alternate "SPI0.CS0" bidirectional line)
+				(alternate "TRGM0.P04" bidirectional line)
+				(alternate "UART1.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -38.1 0)
+				(length 5.08)
+				(name "PA08"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR0.COMP1" output line)
+				(alternate "I2C2.SCL" bidirectional line)
+				(alternate "JTAG.TRST" input line)
+				(alternate "MCAN2.TXD" output line)
+				(alternate "SPI3.CS2" bidirectional line)
+				(alternate "UART2.TXD" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -40.64 0)
+				(length 5.08)
+				(name "PA09"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR0.CAPT1" input line)
+				(alternate "I2C2.SDA" bidirectional line)
+				(alternate "MCAN2.RXD" input line)
+				(alternate "SOC.REF0" bidirectional line)
+				(alternate "SPI3.CS1" bidirectional line)
+				(alternate "UART2.RXD" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -43.18 0)
+				(length 5.08)
+				(name "PA10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP0" output line)
+				(alternate "GPTMR0.COMP2" output line)
+				(alternate "MCAN2.STBY" output line)
+				(alternate "SPI3.CS0" bidirectional line)
+				(alternate "UART2.DE" output line)
+				(alternate "UART2.RTS" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -45.72 0)
+				(length 5.08)
+				(name "PA11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP1" output line)
+				(alternate "EWDG0.RST" output line)
+				(alternate "SPI3.SCLK" bidirectional line)
+				(alternate "UART2.CTS" input line)
+			)
+			(pin power_in line
+				(at -5.08 -2.54 0)
+				(length 5.08)
+				(name "VIO_B00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -48.26 0)
+				(length 5.08)
+				(name "PA12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "I2C3.SDA" bidirectional line)
+				(alternate "SPI3.MISO" bidirectional line)
+				(alternate "UART3.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -50.8 0)
+				(length 5.08)
+				(name "PA13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR1.COMP3" output line)
+				(alternate "I2C3.SCL" bidirectional line)
+				(alternate "MCAN3.STBY" output line)
+				(alternate "SPI3.MOSI" bidirectional line)
+				(alternate "UART3.DE" output line)
+				(alternate "UART3.RTS" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -53.34 0)
+				(length 5.08)
+				(name "PA14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP0" output line)
+				(alternate "EWDG1.RST" output line)
+				(alternate "MCAN3.RXD" input line)
+				(alternate "SPI3.DAT2" bidirectional line)
+				(alternate "UART3.RXD" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -55.88 0)
+				(length 5.08)
+				(name "PA15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP1" output line)
+				(alternate "GPTMR0.COMP3" output line)
+				(alternate "MCAN3.TXD" output line)
+				(alternate "SOC.REF0" bidirectional line)
+				(alternate "SPI3.DAT3" bidirectional line)
+				(alternate "UART3.TXD" output line)
+			)
+			(pin power_in line
+				(at -5.08 -5.08 0)
+				(length 5.08)
+				(name "VIO_B00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -25.4 0)
+				(length 5.08)
+				(name "PA03"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP1" output line)
+				(alternate "GPTMR1.CAPT1" input line)
+				(alternate "I2C0.SDA" bidirectional line)
+				(alternate "MCAN1.STBY" output line)
+				(alternate "SPI3.CS3" bidirectional line)
+				(alternate "SYSCTL.CLK_OBS3" output line)
+				(alternate "TRGM0.P03" bidirectional line)
+				(alternate "UART0.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -22.86 0)
+				(length 5.08)
+				(name "PA02"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP0" output line)
+				(alternate "ACMP.COMP1" output line)
+				(alternate "GPTMR1.COMP1" output line)
+				(alternate "I2C0.SCL" bidirectional line)
+				(alternate "MCAN0.STBY" output line)
+				(alternate "SYSCTL.CLK_OBS2" output line)
+				(alternate "TRGM0.P02" bidirectional line)
+				(alternate "UART0.DE" output line)
+				(alternate "UART0.RTS" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -20.32 0)
+				(length 5.08)
+				(name "PA01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP0" output line)
+				(alternate "GPTMR1.CAPT0" input line)
+				(alternate "MCAN0.RXD" input line)
+				(alternate "SYSCTL.CLK_OBS1" output line)
+				(alternate "TRGM0.P01" bidirectional line)
+				(alternate "UART0.RXD" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -17.78 0)
+				(length 5.08)
+				(name "PA00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR1.COMP0" output line)
+				(alternate "MCAN0.TXD" output line)
+				(alternate "SYSCTL.CLK_OBS0" output line)
+				(alternate "TRGM0.P00" bidirectional line)
+				(alternate "UART0.TXD" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -96.52 0)
+				(length 5.08)
+				(name "PA31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "77"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR2.COMP3" output line)
+				(alternate "MCAN3.TXD" output line)
+				(alternate "SPI1.DAT3" bidirectional line)
+				(alternate "TRGM0.P07" bidirectional line)
+				(alternate "UART7.TXD" output line)
+				(alternate "USB0.ID" bidirectional line)
+				(alternate "XPI0.CA_CS0" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -93.98 0)
+				(length 5.08)
+				(name "PA30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "78"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "MCAN3.RXD" input line)
+				(alternate "SOC.REF0" bidirectional line)
+				(alternate "SPI1.DAT2" bidirectional line)
+				(alternate "TRGM0.P06" bidirectional line)
+				(alternate "UART7.RXD" input line)
+				(alternate "USB0.PWR" output line)
+				(alternate "XPI0.CA_D1" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -5.08 -91.44 0)
+				(length 5.08)
+				(name "PA29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "79"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR3.COMP3" output line)
+				(alternate "I2C3.SCL" bidirectional line)
+				(alternate "MCAN3.STBY" output line)
+				(alternate "SPI1.MOSI" bidirectional line)
+				(alternate "SYSCTL.CLK_OBS3" output line)
+				(alternate "TRGM0.P05" bidirectional line)
+				(alternate "UART7.DE" output line)
+				(alternate "UART7.RTS" output line)
+				(alternate "USB0.OC" input line)
+				(alternate "XPI0.CA_D2" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -5.08 -88.9 0)
+				(length 5.08)
+				(name "PA28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "80"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "I2C3.SDA" bidirectional line)
+				(alternate "SPI1.MISO" bidirectional line)
+				(alternate "SYSCTL.CLK_OBS2" output line)
+				(alternate "TRGM0.P04" bidirectional line)
+				(alternate "UART7.CTS" input line)
+				(alternate "XPI0.CA_D0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -5.08 -86.36 0)
+				(length 5.08)
+				(name "PA27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "81"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "SPI1.SCLK" bidirectional line)
+				(alternate "SYSCTL.CLK_OBS1" output line)
+				(alternate "TRGM0.P03" bidirectional line)
+				(alternate "UART6.CTS" input line)
+				(alternate "XPI0.CA_SCLK" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -83.82 0)
+				(length 5.08)
+				(name "PA26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "82"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR2.COMP2" output line)
+				(alternate "MCAN2.STBY" output line)
+				(alternate "SPI1.CS0" bidirectional line)
+				(alternate "SYSCTL.CLK_OBS0" output line)
+				(alternate "TRGM0.P02" bidirectional line)
+				(alternate "UART6.DE" output line)
+				(alternate "UART6.RTS" output line)
+				(alternate "XPI0.CA_D3" bidirectional line)
+			)
+			(pin power_in line
+				(at -5.08 -7.62 0)
+				(length 5.08)
+				(name "VIO_B00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "85"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -81.28 0)
+				(length 5.08)
+				(name "PA25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "86"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR2.CAPT1" input line)
+				(alternate "I2C2.SDA" bidirectional line)
+				(alternate "MCAN2.RXD" input line)
+				(alternate "SPI1.CS1" bidirectional line)
+				(alternate "TRGM0.P01" bidirectional line)
+				(alternate "UART6.RXD" input line)
+				(alternate "XPI0.CA_DQS" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -5.08 -78.74 0)
+				(length 5.08)
+				(name "PA24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "87"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR2.COMP1" output line)
+				(alternate "I2C2.SCL" bidirectional line)
+				(alternate "MCAN2.TXD" output line)
+				(alternate "SPI1.CS2" bidirectional line)
+				(alternate "TRGM0.P00" bidirectional line)
+				(alternate "UART6.TXD" output line)
+				(alternate "XPI0.CA_CS1" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -76.2 0)
+				(length 5.08)
+				(name "PA23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "88"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR2.COMP0" output line)
+				(alternate "I2C1.SCL" bidirectional line)
+				(alternate "SPI2.MOSI" bidirectional line)
+				(alternate "TRGM0.P03" bidirectional line)
+				(alternate "UART5.TXD" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -73.66 0)
+				(length 5.08)
+				(name "PA22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "89"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR2.CAPT0" input line)
+				(alternate "I2C1.SDA" bidirectional line)
+				(alternate "SPI2.MISO" bidirectional line)
+				(alternate "TRGM0.P02" bidirectional line)
+				(alternate "UART5.RXD" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -71.12 0)
+				(length 5.08)
+				(name "PA21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "90"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR3.COMP2" output line)
+				(alternate "MCAN1.TXD" output line)
+				(alternate "SPI2.SCLK" bidirectional line)
+				(alternate "TRGM0.P01" bidirectional line)
+				(alternate "UART5.DE" output line)
+				(alternate "UART5.RTS" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -68.58 0)
+				(length 5.08)
+				(name "PA20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "91"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "MCAN1.RXD" input line)
+				(alternate "SPI2.CS0" bidirectional line)
+				(alternate "TRGM0.P00" bidirectional line)
+				(alternate "UART5.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -66.04 0)
+				(length 5.08)
+				(name "PA19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "92"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR3.CAPT1" input line)
+				(alternate "I2C0.SDA" bidirectional line)
+				(alternate "MCAN1.STBY" output line)
+				(alternate "SPI1.CS3" bidirectional line)
+				(alternate "TRGM0.P07" bidirectional line)
+				(alternate "UART4.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -63.5 0)
+				(length 5.08)
+				(name "PA18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "93"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR3.COMP1" output line)
+				(alternate "I2C0.SCL" bidirectional line)
+				(alternate "MCAN0.STBY" output line)
+				(alternate "TRGM0.P06" bidirectional line)
+				(alternate "UART4.DE" output line)
+				(alternate "UART4.RTS" output line)
+			)
+			(pin power_in line
+				(at -5.08 -10.16 0)
+				(length 5.08)
+				(name "VIO_B00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "96"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -60.96 0)
+				(length 5.08)
+				(name "PA17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "97"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR3.CAPT0" input line)
+				(alternate "MCAN0.RXD" input line)
+				(alternate "TRGM0.P05" bidirectional line)
+				(alternate "UART4.RXD" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -58.42 0)
+				(length 5.08)
+				(name "PA16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "98"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR3.COMP0" output line)
+				(alternate "MCAN0.TXD" output line)
+				(alternate "TRGM0.P04" bidirectional line)
+				(alternate "UART4.TXD" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -35.56 0)
+				(length 5.08)
+				(name "PA07"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "99"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR0.COMP0" output line)
+				(alternate "I2C1.SCL" bidirectional line)
+				(alternate "JTAG.TMS" input line)
+				(alternate "SPI0.MOSI" bidirectional line)
+				(alternate "TRGM0.P07" bidirectional line)
+				(alternate "UART1.TXD" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -33.02 0)
+				(length 5.08)
+				(name "PA06"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "100"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR0.CAPT0" input line)
+				(alternate "I2C1.SDA" bidirectional line)
+				(alternate "JTAG.TCK" input line)
+				(alternate "SPI0.MISO" bidirectional line)
+				(alternate "TRGM0.P06" bidirectional line)
+				(alternate "UART1.RXD" input line)
+			)
+		)
+		(symbol "HPM5321ICB1_5_1"
+			(rectangle
+				(start 0 0)
+				(end 29.21 -58.42)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -12.7) (xy 29.21 -12.7)
+				)
+				(stroke
+					(width 0.508)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "PB00-PB15"
+				(at 14.605 -10.16 0)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(italic yes)
+					)
+				)
+			)
+			(text "PB00"
+				(at 24.13 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB01"
+				(at 24.13 -17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB02"
+				(at 24.13 -20.32 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB03"
+				(at 24.13 -22.86 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB04"
+				(at 24.13 -25.4 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB05"
+				(at 24.13 -27.94 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB06"
+				(at 24.13 -30.48 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB07"
+				(at 24.13 -33.02 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB08"
+				(at 24.13 -35.56 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB09"
+				(at 24.13 -38.1 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB10"
+				(at 24.13 -40.64 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB11"
+				(at 24.13 -43.18 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB12"
+				(at 24.13 -45.72 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB13"
+				(at 24.13 -48.26 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB14"
+				(at 24.13 -50.8 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PB15"
+				(at 24.13 -53.34 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -2.54 0)
+				(length 5.08)
+				(name "VIO_B01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -53.34 0)
+				(length 5.08)
+				(name "PB15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_CMP0.INP1" input line)
+				(alternate "ACMP_CMP1.INP1" input line)
+				(alternate "ADC0.IN07" input line)
+				(alternate "ADC1.IN07" input line)
+				(alternate "GPTMR0.COMP3" output line)
+				(alternate "MCAN3.TXD" output line)
+				(alternate "SPI2.DAT3" bidirectional line)
+				(alternate "TRGM0.P03" bidirectional line)
+				(alternate "UART3.TXD" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -50.8 0)
+				(length 5.08)
+				(name "PB14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_CMP0.INN1" input line)
+				(alternate "ACMP_CMP1.INN1" input line)
+				(alternate "ADC0.IN06" input line)
+				(alternate "ADC1.IN06" input line)
+				(alternate "MCAN3.RXD" input line)
+				(alternate "SPI2.DAT2" bidirectional line)
+				(alternate "TRGM0.P02" bidirectional line)
+				(alternate "UART3.RXD" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -48.26 0)
+				(length 5.08)
+				(name "PB13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "47"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_CMP0.INP2" input line)
+				(alternate "ACMP_CMP1.INP2" input line)
+				(alternate "ADC0.IN05" input line)
+				(alternate "ADC1.IN05" input line)
+				(alternate "GPTMR1.COMP3" output line)
+				(alternate "I2C3.SCL" bidirectional line)
+				(alternate "MCAN3.STBY" output line)
+				(alternate "SPI2.MOSI" bidirectional line)
+				(alternate "TRGM0.P01" bidirectional line)
+				(alternate "UART3.DE" output line)
+				(alternate "UART3.RTS" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -45.72 0)
+				(length 5.08)
+				(name "PB12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_CMP0.INN2" input line)
+				(alternate "ACMP_CMP1.INN2" input line)
+				(alternate "ADC0.IN04" input line)
+				(alternate "ADC1.IN04" input line)
+				(alternate "I2C3.SDA" bidirectional line)
+				(alternate "SPI2.MISO" bidirectional line)
+				(alternate "TRGM0.P00" bidirectional line)
+				(alternate "UART3.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -43.18 0)
+				(length 5.08)
+				(name "PB11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "49"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP1" output line)
+				(alternate "ACMP_CMP0.INN4" input line)
+				(alternate "ACMP_CMP1.INN4" input line)
+				(alternate "ADC0.IN03" input line)
+				(alternate "ADC1.IN03" input line)
+				(alternate "SPI2.SCLK" bidirectional line)
+				(alternate "UART2.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -40.64 0)
+				(length 5.08)
+				(name "PB10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "50"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP0" output line)
+				(alternate "ACMP_CMP0.INP4" input line)
+				(alternate "ACMP_CMP1.INP4" input line)
+				(alternate "ADC0.IN02" input line)
+				(alternate "ADC1.IN02" input line)
+				(alternate "GPTMR0.COMP2" output line)
+				(alternate "MCAN2.STBY" output line)
+				(alternate "SPI2.CS0" bidirectional line)
+				(alternate "UART2.DE" output line)
+				(alternate "UART2.RTS" output line)
+				(alternate "USB0.PWR" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -38.1 0)
+				(length 5.08)
+				(name "PB09"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "51"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP1" output line)
+				(alternate "ACMP_CMP0.INP6" input line)
+				(alternate "ACMP_CMP1.INP6" input line)
+				(alternate "ADC0.IN01" input line)
+				(alternate "ADC1.IN01" input line)
+				(alternate "GPTMR0.CAPT1" input line)
+				(alternate "I2C2.SDA" bidirectional line)
+				(alternate "MCAN2.RXD" input line)
+				(alternate "SPI2.CS1" bidirectional line)
+				(alternate "UART2.RXD" input line)
+				(alternate "USB0.OC" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -35.56 0)
+				(length 5.08)
+				(name "PB08"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "52"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP0" output line)
+				(alternate "ACMP_CMP0.INN6" input line)
+				(alternate "ACMP_CMP1.INN6" input line)
+				(alternate "ADC0.IN11" input line)
+				(alternate "ADC1.IN11" input line)
+				(alternate "GPTMR0.COMP1" output line)
+				(alternate "I2C2.SCL" bidirectional line)
+				(alternate "MCAN2.TXD" output line)
+				(alternate "SPI2.CS2" bidirectional line)
+				(alternate "UART2.TXD" output line)
+				(alternate "USB0.ID" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -5.08 -33.02 0)
+				(length 5.08)
+				(name "PB07"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "53"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_CMP0.INP3" input line)
+				(alternate "ACMP_CMP1.INP3" input line)
+				(alternate "ADC0.IN10" input line)
+				(alternate "ADC1.IN10" input line)
+				(alternate "GPTMR0.COMP0" output line)
+				(alternate "I2C1.SCL" bidirectional line)
+				(alternate "SPI3.MOSI" bidirectional line)
+				(alternate "TRGM0.P03" bidirectional line)
+				(alternate "UART1.TXD" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -30.48 0)
+				(length 5.08)
+				(name "PB06"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "54"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_CMP0.INP5" input line)
+				(alternate "ACMP_CMP1.INP5" input line)
+				(alternate "ADC0.IN09" input line)
+				(alternate "ADC1.IN09" input line)
+				(alternate "GPTMR0.CAPT0" input line)
+				(alternate "I2C1.SDA" bidirectional line)
+				(alternate "SPI3.MISO" bidirectional line)
+				(alternate "TRGM0.P02" bidirectional line)
+				(alternate "UART1.RXD" input line)
+			)
+			(pin power_in line
+				(at -5.08 -5.08 0)
+				(length 5.08)
+				(name "VIO_B01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "55"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -27.94 0)
+				(length 5.08)
+				(name "PB05"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "58"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_CMP0.INN3" input line)
+				(alternate "ACMP_CMP1.INN3" input line)
+				(alternate "ADC0.IN13" input line)
+				(alternate "ADC1.IN13" input line)
+				(alternate "GPTMR1.COMP2" output line)
+				(alternate "MCAN1.TXD" output line)
+				(alternate "SPI3.SCLK" bidirectional line)
+				(alternate "TRGM0.P01" bidirectional line)
+				(alternate "UART1.DE" output line)
+				(alternate "UART1.RTS" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -25.4 0)
+				(length 5.08)
+				(name "PB04"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "59"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP_CMP0.INN5" input line)
+				(alternate "ACMP_CMP1.INN5" input line)
+				(alternate "ADC0.IN00" input line)
+				(alternate "ADC1.IN00" input line)
+				(alternate "MCAN1.RXD" input line)
+				(alternate "SPI3.CS0" bidirectional line)
+				(alternate "TRGM0.P00" bidirectional line)
+				(alternate "UART1.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -22.86 0)
+				(length 5.08)
+				(name "PB03"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "60"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP0" output line)
+				(alternate "ACMP_CMP1.INP7" input line)
+				(alternate "ADC0.IN08" input line)
+				(alternate "ADC1.IN08" input line)
+				(alternate "GPTMR1.CAPT1" input line)
+				(alternate "I2C0.SDA" bidirectional line)
+				(alternate "MCAN1.STBY" output line)
+				(alternate "SPI2.CS3" bidirectional line)
+				(alternate "TRGM0.P07" bidirectional line)
+				(alternate "UART0.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -20.32 0)
+				(length 5.08)
+				(name "PB02"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "61"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP1" output line)
+				(alternate "ACMP_CMP0.INP7" input line)
+				(alternate "ADC0.IN12" input line)
+				(alternate "ADC1.IN12" input line)
+				(alternate "GPTMR1.COMP1" output line)
+				(alternate "I2C0.SCL" bidirectional line)
+				(alternate "MCAN0.STBY" output line)
+				(alternate "TRGM0.P06" bidirectional line)
+				(alternate "UART0.DE" output line)
+				(alternate "UART0.RTS" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -17.78 0)
+				(length 5.08)
+				(name "PB01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "62"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP1" output line)
+				(alternate "ACMP_CMP1.INN7" input line)
+				(alternate "ADC0.IN14" input line)
+				(alternate "ADC1.IN14" input line)
+				(alternate "GPTMR1.CAPT0" input line)
+				(alternate "MCAN0.RXD" input line)
+				(alternate "TRGM0.P05" bidirectional line)
+				(alternate "UART0.RXD" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -15.24 0)
+				(length 5.08)
+				(name "PB00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "63"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP0" output line)
+				(alternate "ACMP_CMP0.INN7" input line)
+				(alternate "ADC0.IN15" input line)
+				(alternate "ADC1.IN15" input line)
+				(alternate "GPTMR1.COMP0" output line)
+				(alternate "MCAN0.TXD" output line)
+				(alternate "TRGM0.P04" bidirectional line)
+				(alternate "UART0.TXD" output line)
+			)
+		)
+		(symbol "HPM5321ICB1_6_1"
+			(rectangle
+				(start 0 0)
+				(end 27.94 -27.94)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -5.08) (xy 27.94 -5.08)
+				)
+				(stroke
+					(width 0.508)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "PY00-PY07"
+				(at 13.97 -2.54 0)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(italic yes)
+					)
+				)
+			)
+			(text "PY00"
+				(at 22.86 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PY01"
+				(at 22.86 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PY02"
+				(at 22.86 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PY03"
+				(at 22.86 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PY04"
+				(at 22.86 -17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PY05"
+				(at 22.86 -20.32 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PY06"
+				(at 22.86 -22.86 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(text "PY07"
+				(at 22.86 -25.4 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 0 0 255 1)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -5.08 -25.4 0)
+				(length 5.08)
+				(name "PY07"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR2.COMP0" output line)
+				(alternate "I2C3.SCL" bidirectional line)
+				(alternate "PTMR.CAPT1" input line)
+				(alternate "SPI2.MOSI" bidirectional line)
+				(alternate "TRGM0.P07" bidirectional line)
+				(alternate "UART1.TXD" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -22.86 0)
+				(length 5.08)
+				(name "PY06"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EWDG1.RST" output line)
+				(alternate "GPTMR2.CAPT0" input line)
+				(alternate "I2C3.SDA" bidirectional line)
+				(alternate "PTMR.COMP1" output line)
+				(alternate "SPI2.MISO" bidirectional line)
+				(alternate "TRGM0.P06" bidirectional line)
+				(alternate "UART1.RXD" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -20.32 0)
+				(length 5.08)
+				(name "PY05"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EWDG0.RST" output line)
+				(alternate "GPTMR3.COMP2" output line)
+				(alternate "MCAN3.TXD" output line)
+				(alternate "PEWDG.RST" output line)
+				(alternate "PTMR.CAPT0" input line)
+				(alternate "SPI2.SCLK" bidirectional line)
+				(alternate "TRGM0.P05" bidirectional line)
+				(alternate "UART1.DE" output line)
+				(alternate "UART1.RTS" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -17.78 0)
+				(length 5.08)
+				(name "PY04"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "MCAN3.RXD" input line)
+				(alternate "PTMR.COMP0" output line)
+				(alternate "SPI2.CS0" bidirectional line)
+				(alternate "TRGM0.P04" bidirectional line)
+				(alternate "UART1.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -15.24 0)
+				(length 5.08)
+				(name "PY03"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP1" output line)
+				(alternate "GPTMR3.CAPT1" input line)
+				(alternate "I2C2.SDA" bidirectional line)
+				(alternate "MCAN3.STBY" output line)
+				(alternate "PTMR.COMP3" output line)
+				(alternate "PUART.CTS" input line)
+				(alternate "UART0.CTS" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -12.7 0)
+				(length 5.08)
+				(name "PY02"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ACMP.COMP0" output line)
+				(alternate "EWDG1.RST" output line)
+				(alternate "GPTMR3.COMP1" output line)
+				(alternate "I2C2.SCL" bidirectional line)
+				(alternate "MCAN2.STBY" output line)
+				(alternate "PTMR.COMP2" output line)
+				(alternate "PUART.RTS" output line)
+				(alternate "UART0.DE" output line)
+				(alternate "UART0.RTS" output line)
+				(alternate "USB0.PWR" output line)
+			)
+			(pin bidirectional line
+				(at -5.08 -10.16 0)
+				(length 5.08)
+				(name "PY01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EWDG0.RST" output line)
+				(alternate "GPTMR3.CAPT0" input line)
+				(alternate "MCAN2.RXD" input line)
+				(alternate "PTMR.COMP1" output line)
+				(alternate "PUART.RXD" input line)
+				(alternate "UART0.RXD" input line)
+				(alternate "USB0.OC" input line)
+			)
+			(pin bidirectional line
+				(at -5.08 -7.62 0)
+				(length 5.08)
+				(name "PY00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPTMR3.COMP0" output line)
+				(alternate "MCAN2.TXD" output line)
+				(alternate "PTMR.COMP0" output line)
+				(alternate "PUART.TXD" output line)
+				(alternate "UART0.TXD" output line)
+				(alternate "USB0.ID" bidirectional line)
+			)
+		)
+		(symbol "HPM5321ICB1_7_1"
+			(rectangle
+				(start 0 0)
+				(end 35.56 -12.7)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin power_out line
+				(at 40.64 -7.62 180)
+				(length 5.08)
+				(name "VDD_OTPCAP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -5.08 0)
+				(length 5.08)
+				(name "VPMC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 40.64 -5.08 180)
+				(length 5.08)
+				(name "VDD_PMCCAP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "SN74AXC4T774BQBR"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -10.16 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74AXC4T774BQBR"
+			(at -10.16 -17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DebugMini:DHVQFN-16-1EP_2.5x3.5mm_P0.5mm_EP1x2mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74axc4t774.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TI 4-Bit Dual-Supply Bus Transceiver, 0.65-3.6V, Independent DIR, Global OE, Ioff, WQFN-16"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74AXC4T774BQBR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2862903"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*WQFN*16* *DHVQFN*16*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SN74AXC4T774BQBR_0_1"
+			(rectangle
+				(start -10.16 16.51)
+				(end 10.16 -16.51)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "SN74AXC4T774BQBR_1_1"
+			(pin input line
+				(at -12.7 -1.27 0)
+				(length 2.54)
+				(name "DIR1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -3.81 0)
+				(length 2.54)
+				(name "DIR2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 11.43 0)
+				(length 2.54)
+				(name "A1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 8.89 0)
+				(length 2.54)
+				(name "A2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 6.35 0)
+				(length 2.54)
+				(name "A3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 3.81 0)
+				(length 2.54)
+				(name "A4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -6.35 0)
+				(length 2.54)
+				(name "DIR3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -8.89 0)
+				(length 2.54)
+				(name "DIR4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -12.7 0)
+				(length 2.54)
+				(name "~{OE}"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -19.05 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 3.81 180)
+				(length 2.54)
+				(name "B4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 6.35 180)
+				(length 2.54)
+				(name "B3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 8.89 180)
+				(length 2.54)
+				(name "B2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 11.43 180)
+				(length 2.54)
+				(name "B1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 19.05 270)
+				(length 2.54)
+				(name "VCCB"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 19.05 270)
+				(length 2.54)
+				(name "VCCA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -19.05 90)
+				(length 2.54)
+				(name "EP"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "SY6280AAC"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -7.62 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SY6280AAC"
+			(at -7.62 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.silergy.com/"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Silergy 2.4-5.5V Programmable Current-Limit High-Side Power Switch, Reverse Blocking, SOT-23-5"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Silergy"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SY6280AAC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C55136"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SY6280AAC_0_1"
+			(rectangle
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "SY6280AAC_1_1"
+			(pin power_out line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "ISET"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -2.54 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "SY8089A1AAC"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -7.62 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SY8089A1AAC"
+			(at -7.62 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.silergy.com/"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Silergy 2A 1.5MHz Synchronous Step-Down Regulator, 2.5-5.5V, SOT-23-5"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Silergy"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SY8089A1AAC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C479074"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SY8089A1AAC_0_1"
+			(rectangle
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "SY8089A1AAC_1_1"
+			(pin input line
+				(at -10.16 -2.54 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "LX"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "FB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TCAN1044VDRQ1"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -7.62 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TCAN1044VDRQ1"
+			(at -7.62 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tcan1044v-q1.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TI Automotive CAN-FD Transceiver, 8 Mbps, VIO 1.8-5.5V, +-58V Fault Protected, SOIC-8"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCAN1044VDRQ1"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1852061"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TCAN1044VDRQ1_0_1"
+			(rectangle
+				(start -7.62 10.16)
+				(end 7.62 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TCAN1044VDRQ1_1_1"
+			(pin input line
+				(at -10.16 5.08 0)
+				(length 2.54)
+				(name "TXD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -12.7 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 12.7 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -10.16 0 0)
+				(length 2.54)
+				(name "RXD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 12.7 270)
+				(length 2.54)
+				(name "VIO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "CANL"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "CANH"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -5.08 0)
+				(length 2.54)
+				(name "STB"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TPS631000DRLR"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -10.16 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS631000DRLR"
+			(at -10.16 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-583-8"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps631000.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TI 1.6-5.5V In, 1.2-5.3V Out 1.5A/3A-Peak Buck-Boost Converter, True Load Disconnect, SOT-583-8"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS631000DRLR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5219190"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT*583*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TPS631000DRLR_0_1"
+			(rectangle
+				(start -10.16 10.16)
+				(end 10.16 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS631000DRLR_1_1"
+			(pin power_out line
+				(at 12.7 7.62 180)
+				(length 2.54)
+				(name "VOUT"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 12.7 270)
+				(length 2.54)
+				(name "LX2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 12.7 270)
+				(length 2.54)
+				(name "LX1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 7.62 0)
+				(length 2.54)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "MODE"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -12.7 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 -2.54 180)
+				(length 2.54)
+				(name "FB"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

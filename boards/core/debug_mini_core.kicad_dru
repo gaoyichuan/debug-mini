@@ -1,0 +1,24 @@
+(version 1)
+
+# Debug Mini Core — Custom DRC Rules Skeleton (4-layer JLCPCB standard 1.6 mm)
+# Refine netclass/diffpair dimensions after confirming exact JLC 4-layer stackup
+# (e.g. JLC04161H-7628 vs JLC04161H-3313) per pcb-layout/references/usb-impedance.md.
+
+# Keep USB 2.0 HS differential pair separated from unrelated copper by >= 0.25 mm.
+(rule "USB HS diff pair isolation"
+	(constraint clearance (min 0.25mm))
+	(condition "A.inDiffPair('USB_D') && !B.inDiffPair('USB_D')")
+)
+
+# Keep CAN-FD and RS485 differential bus traces well-cleared from low-voltage logic.
+(rule "Industrial bus clearance"
+	(constraint clearance (min 0.20mm))
+	(condition "(A.NetName == 'CAN_H' || A.NetName == 'CAN_L' || A.NetName == 'RS485_A' || A.NetName == 'RS485_B') && !(B.NetName == 'CAN_H' || B.NetName == 'CAN_L' || B.NetName == 'RS485_A' || B.NetName == 'RS485_B')")
+)
+
+# Standard copper-to-board-edge clearance (K30 aluminum slot guide rails on left/right edges
+# additionally require dedicated courtyard/component keepout zones >= 1.8 mm on the PCB).
+(rule "General board edge copper clearance"
+	(constraint edge_clearance (min 0.40mm))
+	(condition "A.NetName != 'CHASSIS_SHIELD'")
+)

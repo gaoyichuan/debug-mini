@@ -1,0 +1,22 @@
+# Local build, verification, staging and virtual environment
+.venv/
+doc.local/
+report.local/
+third_party/
+**/build/
+__pycache__/
+*.py[cod]
+
+# KiCad temporary, lock and backup files
+*.lck
+~*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+fp-info-cache
+_autosave-*
+
+# OS / Editor
+.DS_Store
+*.swp
+*.swo
