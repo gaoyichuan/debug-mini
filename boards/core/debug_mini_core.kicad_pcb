@@ -177,10 +177,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "be37848b-6a21-4022-9140-438b6152995f")
+			(uuid "b93ceead-3609-5765-9d01-a2324aa3956f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -367,10 +367,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "926a0a92-24ab-4699-8a36-5f0619c1c870")
+			(uuid "b1f78c82-a122-59cb-a60a-6419df6cc271")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -554,10 +554,9 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D6"
-			(at 0 -3 0)
+			(at 0 3.2 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8959ca02-890c-49dd-89d7-835a0d2b3795")
+			(uuid "7ae7bf26-41fa-5f2a-b41b-c1fc3e63b8d3")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -979,10 +978,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "6323fded-70c0-4d99-9ee9-669ca698c0b5")
+			(uuid "0e397fc1-1b71-540b-9d4a-f29057b534cc")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -1169,10 +1168,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "20c5613d-0057-4bf0-ae90-4a6cca40e1b7")
+			(uuid "8b06a53c-dad5-59de-b1ec-1e79a7e36145")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -1360,10 +1359,10 @@
 			(at 0 -1.998 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c28ddd99-5711-44a3-a273-99758422503e")
+			(uuid "a5f33269-fae0-50f7-b4e5-63d7cbfbf8cd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -1537,10 +1536,10 @@
 			(at 0 -3.05 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5b47d69b-23c8-4826-9975-9c5b644c3500")
+			(uuid "0bc5dc91-76be-5f91-9f82-92d0019a9ecf")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -1648,10 +1647,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "03555cc6-4961-47c2-9451-59cf8a28cb4d")
+			(uuid "aac75f4a-fd2c-5830-bded-62a78c1d7a1b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -1838,10 +1837,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "541c857d-2c3b-47b1-aefe-c2d7f1767f69")
+			(uuid "0da927b8-2109-517a-9047-acdb078a7f46")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -2028,10 +2027,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ad2ee65e-4875-4dea-84a5-513dd89c1123")
+			(uuid "41129b3d-25c8-5c18-a8c6-02acd2ae7977")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -2218,10 +2217,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "4abb2d5c-a896-4516-bf4e-bb38ff191d8b")
+			(uuid "19c3c0e9-273f-5af3-8f00-23da6ecd1e87")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -2405,13 +2404,12 @@
 		(descr "https://www.ti.com/lit/ds/symlink/tps62933.pdf")
 		(tags "SOT-583-8")
 		(property "Reference" "U4"
-			(at 7.2 -4.4 0)
-			(unlocked yes)
+			(at 2.2 -2.8 0)
 			(layer "F.SilkS")
-			(uuid "f0167ac4-5c70-43c2-b60c-1d0f74c31e43")
+			(uuid "84e6866d-1cb4-52f5-8c97-f5ace5d43bfe")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -2738,12 +2736,12 @@
 		(descr "Through hole angled pin header, 2x03, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x03 2.54mm double row")
 		(property "Reference" "J4"
-			(at -2.1 2.54 0)
+			(at -2.15 2.54 0)
 			(layer "F.SilkS")
-			(uuid "34d1367b-a09d-4834-8f62-24e635229e19")
+			(uuid "f3e48349-e9c2-5ca1-a62c-455ccdf73d69")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.95 0.95)
 					(thickness 0.15)
 				)
 			)
@@ -3383,12 +3381,12 @@
 		(descr "SHOU HAN TS24CA right-angle side-actuated SPST-NO micro tactile switch, 4.7x2.25x1.9mm, LCSC C393942 (https://www.lcsc.com/datasheet/lcsc_datasheet_2404241539_SHOU-HAN-TS24CA_C393942.pdf)")
 		(tags "switch tactile push SPST right-angle horizontal SMD TS24CA Shouhan")
 		(property "Reference" "SW1"
-			(at 0 2.3 0)
+			(at -4 0 0)
 			(layer "F.SilkS")
-			(uuid "a1b2c3d4-1001-4000-8000-000000000001")
+			(uuid "5d9ae1e5-34c8-539c-9bcf-e36985b2a19c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -3722,10 +3720,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "48686cb9-bab8-4889-9995-354517b22779")
+			(uuid "4750eff6-f295-59e2-827a-2ae0670e2d24")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -3912,10 +3910,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "541c857d-2c3b-47b1-aefe-c2d7f1767f69")
+			(uuid "f29f2618-8b27-5b43-8d5b-e3e5abfbec49")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4099,13 +4097,12 @@
 		(descr "Inductor, Changjiang, FNR4020S, 4.0x4.0x2.0mm, (https://datasheet.lcsc.com/lcsc/1806131217_cjiang-Changjiang-Microelectronics-Tech-FNR5040S3R3NT_C167960.pdf)")
 		(tags "wirewound power shielded")
 		(property "Reference" "L2"
-			(at 0 -2.5 0)
+			(at 3 0 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "36cfdf74-eebe-4be8-a198-baa6523ce4fa")
+			(uuid "758ba8b7-6e3a-5e57-b852-4f0feaaf9e4a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4413,10 +4410,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "bd2dde75-b068-43fb-ba86-b0a0c0b7c6e0")
+			(uuid "c8f18a22-0033-5ed0-80e5-abf2450c3483")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4603,10 +4600,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "541c857d-2c3b-47b1-aefe-c2d7f1767f69")
+			(uuid "0fbc497f-085a-56c0-a2b7-ec599140615f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4793,10 +4790,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "08e30f10-7236-4271-8184-55c523925f77")
+			(uuid "b9323ca9-e77f-5d17-87db-0b0af52dfbfd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4983,10 +4980,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "541c857d-2c3b-47b1-aefe-c2d7f1767f69")
+			(uuid "848b7758-a54f-5c82-8969-53d75b28b080")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -5173,10 +5170,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c42233ca-26ca-4ba9-8720-e77995dac8e6")
+			(uuid "8f56cccf-0037-5fdb-8cf3-7e166a72f931")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -5360,12 +5357,12 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U7"
-			(at -4.4 0.8 0)
+			(at 2.9 -0.25 0)
 			(layer "F.SilkS")
-			(uuid "a9af4c54-5f69-49e7-9c5f-96a5a451c15e")
+			(uuid "ccf9ce25-7e87-5e8f-a17e-642641d86c0c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -5758,10 +5755,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "0c4ef9a3-d7fc-40bb-84fe-1dfb33d8b254")
+			(uuid "5e5c1e77-6229-5f22-8194-f6aad661457a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -5958,12 +5955,12 @@
 		(descr "SHOU HAN MSK13C02 right-angle miniature SP3T SMD slide switch, 9.6x2.8x1.4mm, pin 3=COM, pins 1/2/4=throws, LCSC C2681567 (https://www.lcsc.com/datasheet/lcsc_datasheet_2407161403_SHOU-HAN-MSK13C02_C2681567.pdf)")
 		(tags "switch slide SP3T right-angle horizontal SMD MSK13C02 Shouhan")
 		(property "Reference" "SW2"
-			(at 6.2 -2.3 0)
+			(at 8 0 0)
 			(layer "F.SilkS")
-			(uuid "b2c3d4e5-2002-4000-8000-000000000001")
+			(uuid "95822469-e680-5dab-80ad-99b5f1e673d9")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -6377,10 +6374,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ab4c7611-94bb-4e4d-bfe8-e47eaf278fc1")
+			(uuid "d75b97aa-40e8-54fd-b292-aff8df05344b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -6565,12 +6562,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D2"
-			(at 0 -2.1 0)
+			(at 0 2.15 0)
 			(layer "F.SilkS")
-			(uuid "5db72e25-f2ba-48e3-8ef2-86281f65109f")
+			(uuid "79709de9-d185-5231-a02b-faf4c5650a8a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -6818,10 +6815,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "eef773e2-bb34-4280-8e30-e3e6237c119e")
+			(uuid "26a88a9c-55bf-593b-b545-4ee719d11942")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -7008,10 +7005,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "0384206b-c887-40c5-9be3-7a5fd4da6ef8")
+			(uuid "416c75db-efa2-57b7-8586-eb42e2c7b9a3")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -7198,10 +7195,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5ee5c84a-8a64-4912-b7f0-ae1a47f85460")
+			(uuid "2a166a88-c641-5a7b-a562-90c47de8b05d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -7388,10 +7385,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a758f6b9-bc1b-4b76-a35b-72e83be5e7bb")
+			(uuid "54ee373d-a830-5ad7-8f78-286867fa636e")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -7578,10 +7575,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d038c8c6-3e01-40e8-b932-db912e45e5b5")
+			(uuid "49114830-0fdc-5950-8600-0aae25e57d93")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -7768,10 +7765,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5050278b-066a-40cd-a0dd-fe7d6968a371")
+			(uuid "aa72424f-ddd4-533a-b7b1-0e49934645c5")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -7955,10 +7952,9 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D7"
-			(at 0 -3 0)
+			(at 0 -2.8 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8959ca02-890c-49dd-89d7-835a0d2b3795")
+			(uuid "7da0e1a0-cfde-51ce-a803-61c2bf7a7350")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -8378,12 +8374,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D3"
-			(at 0 -2.1 0)
+			(at 0 2.15 0)
 			(layer "F.SilkS")
-			(uuid "c056d1b3-b62b-40ea-8b06-4a71b2ce40d7")
+			(uuid "5a45962a-9143-5172-b245-941f14c519a0")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -8631,10 +8627,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "26c65ab4-b7c2-43c8-bd03-f7dcf2252f30")
+			(uuid "054c1b1a-fafe-53dd-a278-cc60aef055de")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -8818,12 +8814,12 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U2"
-			(at 2.4 2.5 0)
+			(at 3.1 0 0)
 			(layer "F.SilkS")
-			(uuid "00bf147f-2646-4eda-b51d-89a9e6fb186c")
+			(uuid "732a1f26-6c49-50d4-b4cc-daae4bd1f7c3")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -9216,10 +9212,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "fd253a08-13af-4cfa-9415-dbf9f531ccec")
+			(uuid "8feaf043-c3c3-554f-8d74-47343db8918a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -9406,10 +9402,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "798f7b49-a718-486d-8c24-20e468ee2a24")
+			(uuid "0b8d5e5c-8393-5254-adf0-cb92c7457835")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -9593,10 +9589,9 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q2"
-			(at 2.8 0 0)
+			(at 0 -2.3 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4ababb96-cd0a-424e-879a-4ec7b07864b3")
+			(uuid "89723ec6-9780-5a62-9626-ba1bc1b4c907")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -10018,10 +10013,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a6d5049a-3e1a-48b4-a767-af4760834332")
+			(uuid "41322ef5-246e-58de-8e01-2d99ce25141b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -10205,10 +10200,9 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R19"
-			(at 0 -1.8 0)
+			(at 4.2 0 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "efdac1c6-c9f1-4ae0-a8cc-a0883b58f611")
+			(uuid "0671afe1-7ab6-5c31-8437-78b342873af5")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -10408,12 +10402,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D13"
-			(at 0 -2.1 0)
+			(at 0 2.15 0)
 			(layer "F.SilkS")
-			(uuid "650f8081-3e16-4a15-990a-e84f731fb346")
+			(uuid "4c1668df-7441-5330-a278-e2994d8b6663")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -10661,10 +10655,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "51b49179-f233-49cb-9f65-d988620ee19f")
+			(uuid "7322ef76-890e-56ed-9434-137a555e82c1")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -10851,10 +10845,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "f746d994-0660-4dbe-ad64-a1d20415ac51")
+			(uuid "cf3cd257-74a5-565b-bf6a-d312e6765621")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -11042,10 +11036,10 @@
 			(at 0 -3.05 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "34d77b12-076e-4fc7-9944-a75a222090d5")
+			(uuid "350747c8-8b5d-5aeb-9bad-e8ce823033e5")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -11153,10 +11147,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "de23c7b7-fdc6-4fb2-9d7c-4268812a1d52")
+			(uuid "9bb90ec7-513f-5f85-8de3-217be465814c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -11343,10 +11337,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "93827e9c-b0ac-4ea3-9374-271e6007232b")
+			(uuid "5b1c7db5-c8fd-540b-81be-cb16dcac6e34")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -11533,10 +11527,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "0384206b-c887-40c5-9be3-7a5fd4da6ef8")
+			(uuid "e200f03f-5d58-5b2f-8ca5-31b838ceef5a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -11723,10 +11717,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5be33f35-f39a-4433-a27f-868f7b6b9169")
+			(uuid "a29a3dae-a08c-52da-811b-1188a6757f6b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -11913,10 +11907,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a2fe33f2-a489-4be3-a44b-190675e9175e")
+			(uuid "074fff62-2e65-5e3e-8ae4-235d6946e160")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -12102,10 +12096,10 @@
 		(property "Reference" "U5"
 			(at -4 0 0)
 			(layer "F.SilkS")
-			(uuid "1216cdeb-779a-4d5d-885c-d92b04ffe7e1")
+			(uuid "3485e1b1-9226-57b5-86c8-054ab254e199")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -12530,10 +12524,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "de515dea-b017-4a63-8f5e-893ba07097bc")
+			(uuid "880547a2-dc94-5dc0-a3a0-d0f212f356d8")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -12719,8 +12713,7 @@
 		(property "Reference" "Q1"
 			(at 2.8 0 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7ab2d644-8626-41a9-bf26-befdb52683a8")
+			(uuid "c422c275-e82e-5da6-9ec2-989e090c89a5")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -13142,10 +13135,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5ce464ef-7bbd-4aa1-a5fe-0d032423f231")
+			(uuid "8667dfe2-3de3-514f-9e13-5b16b3dbe06b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -13332,10 +13325,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "990b8e2f-440b-463a-a996-8b872fc1bbc1")
+			(uuid "d1d80b13-49a5-5769-bae1-28200556634c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -13522,10 +13515,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "4cd03036-bfbb-4794-9279-9c9a4a797474")
+			(uuid "9ca1327a-210d-540b-963b-2e19c727d138")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -13712,10 +13705,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "646ccabb-db70-4ee7-879a-a08671eda68a")
+			(uuid "7b5b38f2-fe53-5efa-b58a-ac4d915dcd26")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -13902,10 +13895,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "beb51409-9c97-4f56-a065-4b8178cb699b")
+			(uuid "931f7672-691b-568b-ae45-3fe05adea99b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -14092,10 +14085,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "0cfdfba4-fcc2-477f-8c7b-1f9de449c66f")
+			(uuid "692962f7-0a07-59f8-b8b1-f768c609a01c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -14279,10 +14272,9 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D10"
-			(at -2.9 0 0)
+			(at -3.3 0 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "408efe3e-80ce-42c0-8e7b-d96e9edab343")
+			(uuid "6fde59ac-929d-5f8f-b011-37ab26ab82f0")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -14678,10 +14670,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "0154b6d4-49b7-4e8b-8513-4bdcfc288334")
+			(uuid "1161051f-1043-5e5c-bbdb-12afbcc8ac16")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -14864,13 +14856,12 @@
 		)
 		(descr "SMD3225/4, Crystal, 3.2x2.5mm package, SMD, http://www.txccrystal.com/images/pdf/7m-accuracy.pdf")
 		(property "Reference" "Y1"
-			(at 0 2.8 0)
+			(at -3.3 0 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "52c86a24-3ae7-4f28-8d53-5717b8262aad")
+			(uuid "9c520d93-b7f6-59a4-a7e6-794c622124e9")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -15086,10 +15077,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "51f75b94-d888-447e-a820-d8a2d51cd179")
+			(uuid "4ad63864-0b8d-57dc-a277-7110087effba")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -15276,10 +15267,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "541c857d-2c3b-47b1-aefe-c2d7f1767f69")
+			(uuid "7713fcf3-c8ee-5ead-aef8-24e84d9becbc")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -15466,10 +15457,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "2020348f-2224-4288-95ca-121f82b9d1c4")
+			(uuid "de1a45a1-5f97-53b1-9cb1-9ec086df6555")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -15656,10 +15647,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5f13b630-31c6-4c88-84d0-ff748f9a6df3")
+			(uuid "b1dd83aa-b813-56d7-9f47-8cb9a1b8332f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -15843,10 +15834,9 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D9"
-			(at -2.9 0 0)
+			(at -3.3 0 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "18478f73-4d96-4f26-8a78-e91503428cdc")
+			(uuid "8aaeebeb-9edc-51d3-87cf-0f1994f82ceb")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -16242,10 +16232,10 @@
 			(at 0 -1.85 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "b7f3a2ec-8a46-4074-938d-852d02eb6fe5")
+			(uuid "398edf0d-a7e8-55ed-a92b-0193898f651d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -16432,10 +16422,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5d5959d8-10e2-4881-845e-05de998117d5")
+			(uuid "8133f2f4-8909-5888-ad6f-d3ee1d9b1a4d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -16622,10 +16612,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "193e1df7-d555-49af-aa28-e000e0d1b98c")
+			(uuid "531dd470-8268-5571-affa-25977728a1ca")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -16812,10 +16802,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5ad91366-c789-4c1f-a435-d8d9f5996566")
+			(uuid "c66a35c9-4fa6-5bf1-bfe0-f5eb6ce5573a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -17002,10 +16992,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "29bc2523-472b-4b81-ace2-4d33723f9f07")
+			(uuid "242cf29a-6f4f-5e66-b790-3dbe43a4a88e")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -17192,10 +17182,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c0d2ae09-8172-4c52-af49-070b35014128")
+			(uuid "0e68535b-9beb-5188-a5a0-3a5eb0122416")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -17382,10 +17372,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "8f5b618a-8d0a-4fe2-9d63-30fb9e84b16c")
+			(uuid "8f21294c-48f8-596a-a5a7-79a8783dd1d6")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -17572,10 +17562,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "1e0190ae-5421-413b-9612-3ff923a7db8a")
+			(uuid "13f2dd24-41cc-595d-b9a7-57ed4dbed519")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -17762,10 +17752,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "17c874ba-dba3-4370-bc8f-a4bbdb7c2db5")
+			(uuid "b5e5e2d3-450c-5ad7-ae82-199bb07bd94b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -17952,10 +17942,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "4e57d05c-4c61-4b02-b331-980858fb4d99")
+			(uuid "7bdb09a3-5dd6-5100-9248-db34e9a76a42")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -18142,10 +18132,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "212f045a-6c91-47cb-bdc7-9fc94a65a43c")
+			(uuid "b1a320c7-b4c2-5e98-8809-84a9299c108c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -18330,12 +18320,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D12"
-			(at 0 -2.1 0)
+			(at 0 2.15 0)
 			(layer "F.SilkS")
-			(uuid "90decbf7-4d41-4f89-afeb-925599f045c2")
+			(uuid "c75bd597-bdae-59a7-9113-68c9239974cb")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -18583,10 +18573,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ba976e10-7ca9-4433-bf36-2ec0af58c015")
+			(uuid "699a673c-c1e9-54ce-91f0-c0000907e374")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -18773,10 +18763,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "8da8b528-bd31-432a-93c9-13e32a983d40")
+			(uuid "a48667df-6875-586c-9100-c85580dd593f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -18963,10 +18953,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "8af5c6d0-0f34-45b4-bfc1-d2452603a1e6")
+			(uuid "9202a884-619d-5916-a54e-e1dccd7bd8e0")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -19150,12 +19140,12 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U12"
-			(at -4.4 0 0)
+			(at 3.15 -0.25 0)
 			(layer "F.SilkS")
-			(uuid "259fe90b-10cf-47c5-8575-24ae5a0ac5fa")
+			(uuid "10ee0539-468a-5eb9-8f9e-6fb903149890")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -19545,12 +19535,12 @@
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U3"
-			(at 3.2 -3.2 0)
+			(at 2.4 -2.2 0)
 			(layer "F.SilkS")
-			(uuid "903deb1e-6fa6-4091-8aaf-5d6557f5e919")
+			(uuid "b617d458-652f-53f2-9436-c6b43eba08ca")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -19973,10 +19963,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "627da4e7-7e0a-4055-80ae-ab3c5f4e82af")
+			(uuid "30933426-ecff-5ed7-9641-e725b5b6a280")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -20163,10 +20153,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "6d02b3c4-e187-4309-bda9-15c5255bc58d")
+			(uuid "4aa93890-bd94-59df-b494-a41e36193344")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -20353,10 +20343,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "4911e5df-28c7-4fc6-b4cc-6f016ebfe2bf")
+			(uuid "1dad6e69-afed-58a7-b578-65dcdcfdd838")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -20543,10 +20533,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "17d6772e-5b97-4c92-9f6b-48e023939ec1")
+			(uuid "944467f4-57f7-53ec-a715-4482091caa8d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -20733,10 +20723,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c0b58205-8921-4e2a-aef1-68fb8b9b4bef")
+			(uuid "39d50ad8-ae20-5fae-81bb-7e2cb0bf443c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -20920,10 +20910,9 @@
 		(descr "TDK  common-mode choke, 4 Pin (https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_signal_act45b_en.pdf)")
 		(tags "TDK common-mode choke NoLead")
 		(property "Reference" "L3"
-			(at 0 -2.6 0)
+			(at 4.2 0 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3c13a367-469f-4778-b969-e3cfead42837")
+			(uuid "07fbd845-e835-5bc2-b48a-821354de0ae7")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -21274,10 +21263,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "b4d64d05-9616-4d5b-b84c-0525ef2d8db3")
+			(uuid "f63456d6-4195-569a-bfd7-b01e1d1ff265")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -21464,10 +21453,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e06e0fee-0b44-4cb3-98bc-d62d6e402e32")
+			(uuid "5be2c228-c9c1-5593-8b21-12d81fcb8ecd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -21652,12 +21641,12 @@
 		(descr "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf")
 		(tags "usb usb-c 2.0 pd")
 		(property "Reference" "J1"
-			(at 6 -1.05 0)
+			(at 6.5 -1.35 0)
 			(layer "F.SilkS")
-			(uuid "a144ce76-cc23-44fb-8108-bf18e64a4c3d")
+			(uuid "6bd760e5-de1c-5a37-bd04-2c36c3e52781")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -22114,10 +22103,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "6326767d-9d5d-4351-adce-ff596a367b70")
+			(uuid "dd61f944-7f9a-50f1-bbc2-251ebf3ff2ca")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -22304,10 +22293,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "f82520ac-8d13-4eba-bedf-5dcc5693f722")
+			(uuid "92e3dbb3-2b2f-5b20-8cc1-94184aa2ab45")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -22494,10 +22483,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c3febde3-6dd9-443e-8d6d-04ae02aa2469")
+			(uuid "ff6d28c2-babe-552b-8bbf-bd7b129aceb0")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -22684,10 +22673,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "afd327b4-db09-4b39-9cc3-197dc18ca3f8")
+			(uuid "7120053b-1fb7-55b4-bd36-2d58d2334a6e")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -22874,10 +22863,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "9264b362-ff47-49ff-8c7e-bfa0426a68fa")
+			(uuid "14696790-0f89-5e28-9c6a-1ae3912b6b08")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -23064,10 +23053,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "0436f708-7380-4d3c-912b-0243a6f36ec8")
+			(uuid "b1609331-3f14-5166-833b-666eb3a6018d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -23252,12 +23241,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D4"
-			(at 0 -2.1 0)
+			(at 0 2.15 0)
 			(layer "F.SilkS")
-			(uuid "9cb35250-1617-4398-a5c3-e4c85a7cbaeb")
+			(uuid "185e3b12-819a-56e3-a21b-509f8c7037d4")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -23505,10 +23494,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ca7052fe-d965-4197-98c0-de8514398b09")
+			(uuid "2868fd15-4fb1-5f06-b06c-81a34071bf5a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -23695,10 +23684,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "2bc8f90d-45f0-4611-8c38-bd1350bbdfb5")
+			(uuid "adfcdde7-b791-5f5d-8abb-58d6302d6d7d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -23883,12 +23872,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D5"
-			(at 0 -2.1 0)
+			(at 0 2.15 0)
 			(layer "F.SilkS")
-			(uuid "1afef0b5-cfe6-488d-97cf-f22143d72b53")
+			(uuid "e06e1c57-5dcd-5ca1-a4f3-98ebdd3fc8d8")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -24133,10 +24122,9 @@
 		(descr "Inductor, Changjiang, FNR3015S, 3.0x3.0x1.5mm, (https://datasheet.lcsc.com/lcsc/1806131217_cjiang-Changjiang-Microelectronics-Tech-FNR5040S3R3NT_C167960.pdf)")
 		(tags "wirewound power shielded")
 		(property "Reference" "L1"
-			(at 3.6 -4 0)
+			(at 3 0 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4b636e87-d095-40a3-a7de-b01c54645c51")
+			(uuid "08305645-0978-5770-a57a-551b94c2b765")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -24447,10 +24435,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "47a5034c-6c49-40c0-b9e6-611bdd0a958f")
+			(uuid "35d09770-91fd-57cb-97cb-c5c2fbc2dfa5")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -24637,10 +24625,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "7e9515c2-f6ff-466b-9e45-55e94c3f48c7")
+			(uuid "75cfa5bd-d575-51ec-b9b3-aca6f7e0ecb3")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -24824,12 +24812,12 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U13"
-			(at -4.4 0 0)
+			(at 3.15 0.25 0)
 			(layer "F.SilkS")
-			(uuid "2608dc90-ebd8-4a5a-981a-ea2dbdf6a382")
+			(uuid "762a1598-7c0d-5995-8fbe-bfe38fff0cfa")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -25222,10 +25210,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "020dc34a-ca07-4377-83ed-73b84842ff40")
+			(uuid "f07a1f57-67cb-54df-9b99-27050d0a62f7")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -25412,10 +25400,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "17ac2ff8-852e-4d6b-aa2f-6edcd2fe0b0f")
+			(uuid "1881e76e-06bd-5b24-82f3-d645dea9f293")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -25602,10 +25590,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ed42e88f-cd8d-4bd5-b0a0-2221fece467b")
+			(uuid "5a742ac5-5f0d-5d2c-8eb0-83a7e9f02ee7")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -25792,10 +25780,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "541c857d-2c3b-47b1-aefe-c2d7f1767f69")
+			(uuid "cede9187-378f-5f31-9ff3-ab7fc6295937")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -25982,10 +25970,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "238bb2d5-69a2-41ac-9e64-f1aafb884833")
+			(uuid "84aacdd8-1986-542e-8640-f75f2c2e76c0")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -26172,10 +26160,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5bba1dae-92ea-437c-a1ba-54e1ed197115")
+			(uuid "2d9aa213-60b2-5592-852e-c6fbbf9f36bc")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -26362,10 +26350,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e54013db-5fa9-4cb4-964f-cdfdf566e60e")
+			(uuid "e5770e7c-57aa-5688-8dde-824db02e0a50")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -26552,10 +26540,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "b6f44ee9-ffbe-489e-a64b-f4c3627e0440")
+			(uuid "c90ded8c-5c52-5add-92ad-a8f08c263240")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -26742,10 +26730,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "6e3c64e6-7bb6-4505-aae8-edf9912b0c9e")
+			(uuid "9726bcca-a82c-54f0-b4aa-1b2af9b86219")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -26932,10 +26920,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "541c857d-2c3b-47b1-aefe-c2d7f1767f69")
+			(uuid "6cc1c105-6aea-5d03-b015-2e6a052c3bfb")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -27122,10 +27110,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "21514462-984a-4143-b628-9f84ab7836a0")
+			(uuid "83b28b40-a620-5c41-a8dd-0bb86a84ba1b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -27312,10 +27300,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "664864f4-2c1e-4c40-bf4a-0cc3dea350d8")
+			(uuid "93b7a9fb-dd81-50e9-8599-70aa65d91847")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -27499,10 +27487,9 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D8"
-			(at 0 -2.8 0)
+			(at 0 -2.5 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "1ce8fb76-d56d-4d9f-beb0-bcb7263f7dd9")
+			(uuid "d0c647d2-6e87-580b-befb-12c551ea06e3")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -27898,10 +27885,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ce26664e-8669-4641-9ec9-4d3249eba251")
+			(uuid "0a9acb7c-98c5-5051-a912-c2d207fb8dc8")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -28088,10 +28075,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5094bf54-5735-4e31-a13a-6bd566a6dea1")
+			(uuid "e6e7bdb9-eaaf-5650-bcb4-f17a06c2f34e")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -28276,12 +28263,12 @@
 		(descr "Through hole angled pin header, 2x07, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x07 2.54mm double row")
 		(property "Reference" "J3"
-			(at -2.1 7.62 0)
+			(at -2.15 7.62 0)
 			(layer "F.SilkS")
-			(uuid "6db1b840-24d7-442f-9eba-641b1f0f0206")
+			(uuid "ede1012b-186a-5055-9eee-cd9a9b07a25f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.95 0.95)
 					(thickness 0.15)
 				)
 			)
@@ -29552,12 +29539,12 @@
 		(descr "LQFP, 100 Pin (https://www.nxp.com/docs/en/package-information/SOT407-1.pdf)")
 		(tags "LQFP QFP")
 		(property "Reference" "U1"
-			(at 7 -8.8 0)
+			(at 9.8 -7.5 0)
 			(layer "F.SilkS")
-			(uuid "7eb54c5d-9075-49a9-9ae5-0698ae443892")
+			(uuid "d7710dd6-e4e5-583f-a9d2-1a21576b6fac")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.95 0.95)
 					(thickness 0.15)
 				)
 			)
@@ -30778,10 +30765,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "411ba204-46aa-4a1a-a9d2-c01ba7b67827")
+			(uuid "e831f0ad-d037-524a-ae7d-13f49b38f911")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -30968,10 +30955,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "281424ae-68af-45aa-9feb-2853350b2ca0")
+			(uuid "e51fbcac-da56-5aa4-b9c4-0d4cee8bb8ec")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -31158,10 +31145,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "3bee07f9-d24b-4a4e-ab7d-bc0fd914eea0")
+			(uuid "69c2eda4-5c0d-5ed7-b07f-849723e1b61c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -31348,10 +31335,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5eeefbab-415f-4eed-aa1b-ec5f1e8fb6a1")
+			(uuid "0f4e1028-471a-5a81-b8b7-cca7efa50bc5")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -31535,12 +31522,12 @@
 		(descr "DHVQFN, 16 Pin (JEDEC MO-241/VAB, https://assets.nexperia.com/documents/package-information/SOT763-1.pdf)")
 		(tags "DHVQFN NoLead Nexperia_SOT763-1 Texas_BQB0016A")
 		(property "Reference" "U6"
-			(at -3.3 0 0)
+			(at -3.1 0 0)
 			(layer "F.SilkS")
-			(uuid "aefe0e83-7967-4901-badb-28c59b1ae8a9")
+			(uuid "5071878c-398d-5519-8800-dbd33c76533d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -32140,10 +32127,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "195e1039-cb4b-408c-8ded-5f5f1ff0113d")
+			(uuid "7fedf583-5e50-59c3-9042-c5db1ecac93b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -32327,12 +32314,12 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U8"
-			(at 4.5 1.2 0)
+			(at 3.15 0 0)
 			(layer "F.SilkS")
-			(uuid "39d7dfbe-8b8c-4232-8f73-8a9ebd9de6b8")
+			(uuid "e29a41c1-8e99-5d8d-b454-ab3739b8aaee")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -32725,10 +32712,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e2d3aa0d-9503-48f1-be53-c55ee7f2b694")
+			(uuid "4a53382f-7ffb-5c85-94bd-c9642ed13b59")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -32913,12 +32900,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D1"
-			(at 0 -2.1 0)
+			(at 0 2.15 0)
 			(layer "F.SilkS")
-			(uuid "d3a7ef25-1db3-4938-8dab-468b876bf938")
+			(uuid "c49eb379-4438-5f94-aa4b-ab3edab3082b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -33166,10 +33153,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "20139909-bc18-4fa4-aa5e-f3c9b0048ac0")
+			(uuid "be9b1cf7-2496-572f-a043-5d1cba193c80")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -33356,10 +33343,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "6edc7c17-c020-4a16-bef5-c5afbd825113")
+			(uuid "4994c7cd-5b4f-5247-bbba-b2d74f063d8a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -33556,12 +33543,12 @@
 		(descr "2x-dip-switch SPST , Piano, row spacing 7.62 mm (300 mils), body size 10.8x6.64mm")
 		(tags "DIP Switch SPST Piano 7.62mm 300mil")
 		(property "Reference" "SW3"
-			(at 3.5 -4.4 0)
+			(at 3.8 -3.65 0)
 			(layer "F.SilkS")
-			(uuid "36c7b7b7-f06d-400b-8881-0db85d9b72aa")
+			(uuid "2c487d81-8994-53e8-841d-d92866eb33f7")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -33980,10 +33967,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "66b407b9-7154-44f5-be1d-bf4d315f85c1")
+			(uuid "bd61d3e0-f29a-5e3b-9862-8efa6551a7c2")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -34168,12 +34155,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D11"
-			(at 0 -2.1 0)
+			(at 0 2.15 0)
 			(layer "F.SilkS")
-			(uuid "21dc27a1-4f62-4723-8e07-601c18502f7e")
+			(uuid "d2eb5005-b7ff-5fcb-bdd9-28d9d5dbf27f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -34421,10 +34408,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e5c0255d-d0e8-46f0-a939-afc45604f627")
+			(uuid "ab514016-e9eb-563a-8d8e-3a2407f24171")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -34611,10 +34598,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "0384206b-c887-40c5-9be3-7a5fd4da6ef8")
+			(uuid "082c6173-2405-5607-95cf-0cfcfe04206c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -34801,10 +34788,10 @@
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "901f0b85-93f6-4cdc-bd44-533533c669d2")
+			(uuid "c5baed76-9dc3-56ca-8d33-546b9a500919")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -34988,12 +34975,12 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U10"
-			(at 4.5 -2 0)
+			(at 3.15 -0.25 0)
 			(layer "F.SilkS")
-			(uuid "9ef332dc-5cca-455e-98b7-dd1ae9948de4")
+			(uuid "f0199436-4b3f-5a51-a823-9690ec781101")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -35383,12 +35370,12 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U11"
-			(at 4.5 -1.6 0)
+			(at 3.15 0.25 0)
 			(layer "F.SilkS")
-			(uuid "525cc0e9-8a27-4425-a06f-823cce2762ed")
+			(uuid "48e9e729-432f-5fe3-9023-6f906569ce43")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -35781,10 +35768,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "194f2e09-d909-4e95-ba23-a00893d20e4f")
+			(uuid "20641c84-8b8e-560b-80ff-61b6d481c97d")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -35971,10 +35958,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d5eaf77c-e6b1-498c-bf69-6d09889309c4")
+			(uuid "8075a6e8-e5b1-5785-a4cb-039781ec47d8")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -36159,12 +36146,12 @@
 		(descr "Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows (Pin 1 at bottom/left when oriented +Y)")
 		(tags "Through hole angled pin header THT 2x05 2.54mm double row")
 		(property "Reference" "J2"
-			(at -2.1 5.08 0)
+			(at -2.15 5.08 0)
 			(layer "F.SilkS")
-			(uuid "c90850e3-830a-434c-941a-52c204f7ae9b")
+			(uuid "015d3d12-10ab-5a74-b20d-3a3600638431")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.95 0.95)
 					(thickness 0.15)
 				)
 			)
@@ -37122,10 +37109,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "207af4c1-bb7f-4f60-bb44-6ee54ca139f8")
+			(uuid "b7115226-90aa-5e79-8a2c-3d8e0618bb36")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -37312,10 +37299,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "541c857d-2c3b-47b1-aefe-c2d7f1767f69")
+			(uuid "7a662ded-63b2-5170-8f21-ce4bbfad3749")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -37502,10 +37489,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "1ddf0620-1019-43fc-9f78-020d7347c254")
+			(uuid "4161cf8d-f643-5bf0-b7cf-32aebb5b3618")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -37689,12 +37676,12 @@
 		(descr "Through hole straight pin header, 1x06, 2.00mm pitch, single row")
 		(tags "Through hole pin header THT 1x06 2.00mm single row")
 		(property "Reference" "J101"
-			(at 0 -2.2 0)
+			(at 0 -1.9 0)
 			(layer "F.SilkS")
-			(uuid "994a27cd-4454-46cb-86c2-7919a5040252")
+			(uuid "aa560843-50c1-58b4-b822-e22e2af0f0d3")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -37974,10 +37961,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "77cc029b-6c5a-47d0-9a38-2e63f38d428f")
+			(uuid "bc9ca4de-20a9-50a0-85dc-f0355faccb9c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -38161,12 +38148,12 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U9"
-			(at 4.5 -2.2 0)
+			(at 3.15 0 0)
 			(layer "F.SilkS")
-			(uuid "708c1d34-dcaa-40ba-8d7a-42dcca229f21")
+			(uuid "886aa680-43a6-5614-8f2e-7337bb8a4a19")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -38559,10 +38546,10 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "273667dc-9fcd-46fb-bad7-9f15fe4e444d")
+			(uuid "9d7d3ec3-098a-5800-826a-153e0444357b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -38746,12 +38733,12 @@
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U15"
-			(at -3.6 5 0)
+			(at -1.2 4.4 0)
 			(layer "F.SilkS")
-			(uuid "0c52518a-d90f-49a6-9a22-9ac874d79af5")
+			(uuid "e5605768-602b-5bf4-8e14-498b046fa8cd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -39161,10 +39148,10 @@
 			(at 0 -1.998 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "7981c334-b874-49dd-b7d3-6842416abb56")
+			(uuid "f7e7cae6-bf73-526c-9a76-804f90d7cf3e")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -39334,12 +39321,12 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U14"
-			(at -4.4 0 0)
+			(at 3.15 -0.25 0)
 			(layer "F.SilkS")
-			(uuid "14e09c4d-ad9e-4de0-a9d0-17c78e43a078")
+			(uuid "93824503-d846-59d5-b4c7-8080ca3f8219")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -39732,10 +39719,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "65a58790-3af2-4b7d-9516-20c3dedde620")
+			(uuid "d79b45d5-cddc-5277-b704-8e2a1f87e42c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -39922,10 +39909,10 @@
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c1f49a73-2d4d-4335-92c4-945c7fbc666e")
+			(uuid "065d98ec-9a4a-5f0e-9963-6b0cbf2eb66e")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -40109,10 +40096,9 @@
 		(descr "Inductor, Changjiang, FWP252012P, 2.5x2.0x1.2mm, (https://www.lcsc.com/datasheet/C5179444.pdf)")
 		(tags "cjiang fwp molded power shielded")
 		(property "Reference" "L4"
-			(at -2 0 0)
+			(at -2.5 0 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "17128459-dcbe-46f0-bdd9-b057e8fb76b4")
+			(uuid "d869a9dd-9a03-5cb9-a355-1b50c709d0ec")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -40322,12 +40308,12 @@
 		(descr "MSOP, 8 Pin (https://www.jedec.org/system/files/docs/mo-187F.pdf variant AA)")
 		(tags "MSOP SO")
 		(property "Reference" "U16"
-			(at -3.6 2.2 0)
+			(at -4.2 0 0)
 			(layer "F.SilkS")
-			(uuid "3cb29aea-f29b-4f01-8492-3da1e6b2849f")
+			(uuid "2a968382-2600-5fdd-9d1b-d3676d1f3f83")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.9 0.9)
 					(thickness 0.15)
 				)
 			)
@@ -40736,10 +40722,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ca1322ea-1125-4fce-b947-705bba079cb5")
+			(uuid "aa92614e-c09b-5190-b194-b4860bf4e26a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -40923,13 +40909,12 @@
 		(descr "Fuse SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "fuse")
 		(property "Reference" "F1"
-			(at 0 -2 0)
+			(at 0.75 -2.1 0)
 			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c1690fa4-9a07-4516-b835-8f81ac38924b")
+			(uuid "c54b41d3-99b6-5c73-a219-aaff25d72b55")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -41128,10 +41113,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "b7e1a6a2-6834-498b-95df-d0d44ab9d2ce")
+			(uuid "c07fc874-8d1a-5be0-9b4d-bdc238d478f9")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -41318,10 +41303,10 @@
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "81ef721a-1f23-4c31-9e2f-fab2eb6febea")
+			(uuid "5851d467-044a-5636-891a-1b0ca8d21727")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -41494,6 +41479,26 @@
 			)
 		)
 	)
+	(gr_line
+		(start 11 18)
+		(end 48 18)
+		(stroke
+			(width 0.18)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "efe3aa14-62f8-56da-9981-680c06efc7bb")
+	)
+	(gr_line
+		(start 11 25)
+		(end 48 25)
+		(stroke
+			(width 0.18)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "2ed68f28-cd70-5bec-a856-46a7d5e85594")
+	)
 	(gr_rect
 		(start -2 -1)
 		(end 61 74)
@@ -41549,34 +41554,110 @@
 		(layer "Edge.Cuts")
 		(uuid "8b98494a-9f62-5ae9-ba5c-71b2ef6c9175")
 	)
-	(gr_text "HPM5321 | USB-HS | CAN-FD | RS485"
-		(at 16 19.8 0)
-		(layer "B.SilkS")
-		(uuid "c426cf55-4f4a-5221-b693-a16bb1740243")
+	(gr_text "PWR"
+		(at 12 64.4 0)
+		(layer "F.SilkS")
+		(uuid "b3339a0e-6096-5b4b-84de-0d435a96607d")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
-			(justify mirror)
 		)
 	)
-	(gr_text "J4: CAN | RS485"
-		(at 49.8 65.5 0)
-		(layer "B.SilkS")
-		(uuid "9865c767-36ee-5dc9-bdb7-f7a4fc933895")
+	(gr_text "VOUT"
+		(at 17 64.4 0)
+		(layer "F.SilkS")
+		(uuid "67ad3f4b-3211-5bb1-9d8b-29bf9e4da5fb")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "DAP"
+		(at 22 64.4 0)
+		(layer "F.SilkS")
+		(uuid "ae499189-a2e8-5156-876d-89b4f0f84c12")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "TX"
+		(at 27 64.4 0)
+		(layer "F.SilkS")
+		(uuid "061d4dc7-6087-5c5a-ad84-4f878c101b4e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "RX"
+		(at 32 64.4 0)
+		(layer "F.SilkS")
+		(uuid "43478e02-1634-5c0b-bdb5-650e316bd08a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "485"
+		(at 37 64.4 0)
+		(layer "F.SilkS")
+		(uuid "652b43da-b77b-5bfd-afa2-ca3ba7832922")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "CAN"
+		(at 42 64.4 0)
+		(layer "F.SilkS")
+		(uuid "abe9de1a-c5f3-534d-bfed-e39ccb893781")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "ERR"
+		(at 47 64.4 0)
+		(layer "F.SilkS")
+		(uuid "705c92cd-1a59-50c8-a621-c0b9181d80b7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "J101: MCU JTAG"
+		(at 14.8 42.2 0)
+		(layer "B.SilkS")
+		(uuid "2d19f998-cee1-5438-82cd-48b7352cd329")
+		(effects
+			(font
+				(size 0.85 0.85)
 				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "120R: 485|CAN"
-		(at 50 5.2 0)
+		(at 49.75 5.8 0)
 		(layer "B.SilkS")
-		(uuid "9e231268-ce02-5919-bca3-8d47891d65be")
+		(uuid "8c3f2c69-b57f-5ce3-a642-c51c9c29fc33")
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -41586,9 +41667,21 @@
 		)
 	)
 	(gr_text "J2: ARM 10P DAP"
-		(at 11.7 65.5 0)
+		(at 11.72 65.5 0)
 		(layer "B.SilkS")
-		(uuid "50dacee9-2bfe-5311-b7a4-0cbf252d20b3")
+		(uuid "6e2c192b-986b-5007-a000-6578d5f48edf")
+		(effects
+			(font
+				(size 0.95 0.95)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "HPM5321 | USB-HS | CAN-FD | RS485"
+		(at 29.5 23.2 0)
+		(layer "B.SilkS")
+		(uuid "63ff4183-f0f5-595f-8cfd-69ce9fc6d6bb")
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -41598,9 +41691,9 @@
 		)
 	)
 	(gr_text "J3: VOUT / UART1 / AUX"
-		(at 32 65.5 0)
+		(at 32.04 65.5 0)
 		(layer "B.SilkS")
-		(uuid "eff361cb-f4db-5002-b7ea-4ccbeb5b38d4")
+		(uuid "ec596187-3f44-5616-a2ed-2d2db8fab9a5")
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -41609,10 +41702,22 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "ADJ  3V3  5V"
+	(gr_text "5V  3V3  ADJ"
 		(at 36 4 0)
 		(layer "B.SilkS")
-		(uuid "927dce4f-40cb-546f-8fd2-8f781d368c0c")
+		(uuid "7cb64b16-08c0-5a1f-ba03-a8c0c4eda6c8")
+		(effects
+			(font
+				(size 0.95 0.95)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "J4: CAN | RS485"
+		(at 49.82 65.5 0)
+		(layer "B.SilkS")
+		(uuid "95b873a6-9189-5607-9af4-7b36e4080775")
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -41624,7 +41729,7 @@
 	(gr_text "USB-C"
 		(at 11.5 4 0)
 		(layer "B.SilkS")
-		(uuid "65c949a9-b3e9-5c58-861b-f19d95b0e9fa")
+		(uuid "6f85ff4c-e40e-5a63-94dc-974fe11fc465")
 		(effects
 			(font
 				(size 1 1)
@@ -41636,7 +41741,7 @@
 	(gr_text "BOOT"
 		(at 22.5 4 0)
 		(layer "B.SilkS")
-		(uuid "94b92c0d-f504-51a6-9467-919426635050")
+		(uuid "e94076f5-716c-5a54-9988-569c22b2e8ef")
 		(effects
 			(font
 				(size 1 1)
@@ -41645,14 +41750,14 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "DEBUG MINI Rev 1.1"
-		(at 16 17.5 0)
+	(gr_text "DEBUG MINI  Rev 1.1"
+		(at 29.5 20.5 0)
 		(layer "B.SilkS")
-		(uuid "b98fe4b0-9c0c-5c5b-93c5-91de1131e0a9")
+		(uuid "25a278f0-4b2e-5762-bfc5-7ae3b3c82e48")
 		(effects
 			(font
-				(size 1.3 1.3)
-				(thickness 0.18)
+				(size 1.5 1.5)
+				(thickness 0.22)
 			)
 			(justify mirror)
 		)
