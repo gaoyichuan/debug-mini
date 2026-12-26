@@ -21,7 +21,7 @@ set(KICAD_CLI_ENV
     "KICAD10_3DMODEL_DIR=${KICAD10_3DMODEL_DIR}")
 
 function(add_kicad_board)
-    cmake_parse_arguments(BOARD "" "NAME;LAYERS" "" ${ARGN})
+    cmake_parse_arguments(BOARD "STEP_NO_DNP;REVIEW_MONO" "NAME;LAYERS;REVIEW_SCALE" "" ${ARGN})
 
     if(NOT BOARD_NAME)
         message(FATAL_ERROR "add_kicad_board: NAME is required")
@@ -83,6 +83,15 @@ function(add_kicad_board)
         VERBATIM)
 
     # 3. Review PDFs
+    set(PCB_REVIEW_ARGS -l "${COPPER_LAYERS},F.SilkS,B.SilkS,Edge.Cuts,Dwgs.User")
+    if(BOARD_REVIEW_SCALE)
+        # Centre small boards on the worksheet and keep both copper and legend views separate.
+        set(PCB_REVIEW_ARGS --scale "${BOARD_REVIEW_SCALE}" --mode-multipage
+            -l "${COPPER_LAYERS},F.SilkS,B.SilkS,F.Fab,Dwgs.User" --common-layers Edge.Cuts)
+    endif()
+    if(BOARD_REVIEW_MONO)
+        list(APPEND PCB_REVIEW_ARGS --black-and-white --exclude-value --crossout-DNP-footprints-on-fab-layers)
+    endif()
     add_custom_target(pdf DEPENDS
         "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_sch.pdf"
         "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_pcb.pdf")
@@ -94,16 +103,20 @@ function(add_kicad_board)
         VERBATIM)
     add_custom_command(OUTPUT "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_pcb.pdf"
         COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export pdf --ibt
-            -l "${COPPER_LAYERS},F.SilkS,B.SilkS,Edge.Cuts,Dwgs.User"
+            ${PCB_REVIEW_ARGS}
             -o "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_pcb.pdf"
             "${PROJECT_BASE}.kicad_pcb"
         DEPENDS "${PROJECT_BASE}.kicad_pcb" "${PROJECT_BASE}.kicad_pro"
         VERBATIM)
 
     # 4. 3D STEP
+    set(STEP_ARGS)
+    if(BOARD_STEP_NO_DNP)
+        list(APPEND STEP_ARGS --no-dnp)
+    endif()
     add_custom_target(step DEPENDS "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}.step")
     add_custom_command(OUTPUT "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}.step"
-        COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export step --subst-models
+        COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export step --subst-models ${STEP_ARGS}
             -o "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}.step"
             "${PROJECT_BASE}.kicad_pcb"
         DEPENDS "${PROJECT_BASE}.kicad_pcb" "${PROJECT_BASE}.kicad_pro"
