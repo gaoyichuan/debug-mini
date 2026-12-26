@@ -70,7 +70,7 @@ npm run preview -- --host 127.0.0.1
 
 The [main board](boards/core/) is a 54.5 × 60 × 1.6 mm four-layer PCB with all components on the top side. See the [MCU schematic](boards/core/mcu_core.kicad_sch) for pin assignments and the [power schematic](boards/core/power_vout.kicad_sch) for the supply circuits.
 
-The [project library](library/) contains symbols, footprints and STEP models.
+The [project library](library/) contains symbols, footprints and STEP models. KiCad reads the [symbol table](boards/core/sym-lib-table) and [footprint table](boards/core/fp-lib-table) directly from the board directory.
 
 The board uses the KiCad Nightly 10.99 file format. Install a compatible KiCad CLI and the official symbol, footprint and 3D model libraries. Set `KICAD10_SYMBOL_DIR`, `KICAD10_FOOTPRINT_DIR` and `KICAD10_3DMODEL_DIR` to override the library directories.
 
@@ -79,7 +79,7 @@ cmake -S boards/core -B boards/core/build -G Ninja
 cmake --build boards/core/build --target erc drc pdf step production
 ```
 
-`drc` also compares the PCB connections against the schematic. The PDF drawings, STEP assembly and production ZIP are written to `boards/core/build/`.
+`erc` checks the schematic for electrical issues. `drc` checks the PCB layout and compares the connections against the schematic. The PDF drawings, STEP assembly and production ZIP are written to `boards/core/build/`.
 
 ## Licensing
 
