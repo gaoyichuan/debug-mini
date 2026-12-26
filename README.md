@@ -6,7 +6,7 @@ Debug Mini is a high-speed USB debug probe built around the HPM5321ICB1. The Rev
 
 ## Dependencies
 
-From the repository root, initialize the HPM SDK and CMSIS-DAP submodules. The SDK includes CherryUSB.
+From the repository root, initialize the pinned [HPM SDK v1.13.0](third_party/hpm_sdk-v1.13.0) and [CMSIS-DAP](third_party/CMSIS-DAP) submodules. The SDK includes CherryUSB.
 
 ```sh
 git submodule update --init
