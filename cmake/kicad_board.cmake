@@ -124,6 +124,13 @@ function(add_kicad_board)
         VERBATIM)
 
     # 5. Production export scaffold
+    set(NETLIST_SOURCE "${CMAKE_CURRENT_BINARY_DIR}/netlist_source.cmake")
+    file(GENERATE OUTPUT "${NETLIST_SOURCE}" CONTENT [=[
+# Keep the schematic filename in the production archive.
+file(READ "${NETLIST}" xml)
+string(REGEX REPLACE "<source>[^<]*[/\\\\]([^/\\\\<]+)</source>" "<source>\\1</source>" xml "${xml}")
+file(WRITE "${NETLIST}" "${xml}")
+]=])
     set(PRODUCTION_DIR "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_gerber")
     add_custom_target(production DEPENDS "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_gerber.zip")
     add_custom_command(OUTPUT "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_gerber.zip"
@@ -144,8 +151,10 @@ function(add_kicad_board)
             -o "${PRODUCTION_DIR}/${BOARD_NAME}_bom.csv" "${PROJECT_BASE}.kicad_sch"
         COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} sch export netlist --format kicadxml
             -o "${PRODUCTION_DIR}/${BOARD_NAME}_netlist.xml" "${PROJECT_BASE}.kicad_sch"
+        COMMAND ${CMAKE_COMMAND} "-DNETLIST=${PRODUCTION_DIR}/${BOARD_NAME}_netlist.xml"
+            -P "${NETLIST_SOURCE}"
         COMMAND ${CMAKE_COMMAND} -E tar cf "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_gerber.zip"
             --format=zip "${BOARD_NAME}_gerber"
-        DEPENDS ${PCB_INPUTS}
+        DEPENDS ${PCB_INPUTS} "${NETLIST_SOURCE}"
         VERBATIM)
 endfunction()
