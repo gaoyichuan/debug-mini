@@ -1,0 +1,11 @@
+# HPM5321 uses the HPM5361 peripheral definitions in HPM SDK v1.13.0.
+board:
+    soc: HPM5361
+    device: HPM5321xCBx
+    openocd-soc: hpm5300
+    openocd-probe: cmsis_dap
+    on-board-flash:
+      type: qspi-nor-flash
+      size: 1M
+    feature:
+      - board_usb_otg
