@@ -68,7 +68,7 @@ npm run preview -- --host 127.0.0.1
 
 ## Hardware
 
-The [main board](boards/core/) is a 54.5 × 60 × 1.6 mm four-layer PCB with all components on the top side.
+The [main board](boards/core/) is a 54.5 × 60 × 1.6 mm four-layer PCB with all components on the top side. See the [MCU schematic](boards/core/mcu_core.kicad_sch) for pin assignments and the [power schematic](boards/core/power_vout.kicad_sch) for the supply circuits.
 
 The [project library](library/) contains symbols, footprints and STEP models.
 
@@ -79,7 +79,7 @@ cmake -S boards/core -B boards/core/build -G Ninja
 cmake --build boards/core/build --target erc drc pdf step production
 ```
 
-The PDF drawings, STEP assembly and production ZIP are written to `boards/core/build/`.
+`drc` also compares the PCB connections against the schematic. The PDF drawings, STEP assembly and production ZIP are written to `boards/core/build/`.
 
 ## Licensing
 
