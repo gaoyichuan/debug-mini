@@ -4,10 +4,44 @@ doc.local/
 report.local/
 third_party/
 **/build/
+target/
+dist/
+node_modules/
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+*.egg-info/
+
+# Local notes, validation records and captures
+/firmware/*.md
+/firmware/*.html
+/web/README.md
+/result.json
+*.log
+*.rpt
+*.pcap
+*.pcapng
+*.csv.gz
+test-results/
+playwright-report/
+/firmware/**/*.csv
+/firmware/**/*.jsonl
+/firmware/**/*.bin
+/firmware/**/*.elf
+/firmware/**/*.uf2
+/firmware/**/*.map
+
+# Manufacturing exports, renderings and staged firmware
+/boards/*
+!/boards/core/
+/boards/core/production/
+/web/public/firmware/
 
 # KiCad temporary, lock and backup files
+*.kicad_prl
 *.lck
 ~*.lck
 *.kicad_pcb-bak
@@ -21,3 +55,8 @@ _autosave-*
 .DS_Store
 *.swp
 *.swo
+
+# Local editor and environment settings
+.env
+.env.local
+.env.*.local
