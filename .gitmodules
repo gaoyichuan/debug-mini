@@ -1,0 +1,8 @@
+[submodule "third_party/CMSIS-DAP"]
+	path = third_party/CMSIS-DAP
+	url = https://github.com/ARM-software/CMSIS-DAP.git
+[submodule "third_party/hpm_sdk-v1.13.0"]
+	path = third_party/hpm_sdk-v1.13.0
+	url = https://github.com/hpmicro/hpm_sdk.git
+	ignore = untracked
+	shallow = true

@@ -1,6 +1,6 @@
 # Route DAP alternate settings to the EP3 session handler.
 set(core "$ENV{HPM_SDK_BASE}/middleware/cherryusb/core/usbd_core.c")
-get_filename_component(core "${core}" REALPATH)
+get_filename_component(core "${core}" ABSOLUTE)
 set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${core}")
 file(READ "${core}" source)
 set(hook [=[

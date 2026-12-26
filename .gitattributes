@@ -1,5 +1,2 @@
 # Store CAD models byte-for-byte and keep code reviews focused on source files.
 *.step binary
-
-# Unified diffs use a single space for blank context lines.
-*.patch -text whitespace=-blank-at-eol

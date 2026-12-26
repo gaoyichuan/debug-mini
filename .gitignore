@@ -2,7 +2,9 @@
 .venv/
 doc.local/
 report.local/
-third_party/
+/third_party/*
+!/third_party/CMSIS-DAP/
+!/third_party/hpm_sdk-v1.13.0/
 **/build/
 target/
 dist/
@@ -16,8 +18,7 @@ __pycache__/
 *.egg-info/
 
 # Local notes, validation records and captures
-/firmware/*.md
-/firmware/*.html
+*.local.md
 /web/README.md
 /result.json
 *.log
@@ -33,6 +34,22 @@ playwright-report/
 /firmware/**/*.elf
 /firmware/**/*.uf2
 /firmware/**/*.map
+
+# Production firmware and its programming tools
+/firmware/*
+!/firmware/CMakeLists.txt
+!/firmware/build.sh
+!/firmware/pyproject.toml
+!/firmware/boards/
+!/firmware/src/
+!/firmware/tools/
+/firmware/tools/*
+!/firmware/tools/minictl.py
+!/firmware/tools/mini_program.py
+!/firmware/tools/mini_ftdi.cfg
+!/firmware/tools/70-debug-mini.rules
+!/firmware/tools/70-debug-mini-isp.rules
+!/firmware/tools/71-debug-mini-serial.rules
 
 # Manufacturing exports, renderings and staged firmware
 /boards/*
