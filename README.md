@@ -127,12 +127,12 @@ git push origin pcb-rev2651
 ### Deploy the web console
 
 1. In **Settings → Pages**, set **Source** to **GitHub Actions**.
-2. If the `github-pages` environment restricts deployments, allow `main` and firmware tags matching `v*`.
+2. If the `github-pages` environment restricts deployments, allow `main`.
 3. Push to `main` or run **Web console** manually. The deployment job reports the HTTPS site URL.
 
-A successful firmware release calls the Pages workflow directly. It builds the console from `main` and selects the highest numeric `vX.Y.Z` among published, non-prerelease firmware releases. It downloads the BIN and `SHA256SUMS` from that release, verifies the checksum, image headers and embedded version, and then writes `firmware/latest.json` alongside the BIN on the site.
+A successful firmware release dispatches the Pages workflow on `main`. It builds the console and selects the highest numeric `vX.Y.Z` among published, non-prerelease firmware releases. It downloads the BIN and `SHA256SUMS` from that release, verifies the checksum, image headers and embedded version, and then writes `firmware/latest.json` alongside the BIN on the site.
 
-Before the first stable release, the console supports local image selection. A missing asset or failed check stops deployment and leaves the previous site in place. Local `npm run stage` output and CI build artifacts stay separate from online updates.
+Before the first stable release, the console supports local image selection. A missing asset or failed check stops deployment and leaves the previous site in place. After deployment, the workflow downloads the public manifest and BIN and verifies both SHA-256 digests. Local `npm run stage` output and CI build artifacts stay separate from online updates.
 
 ## Licensing
 
