@@ -60,7 +60,7 @@ If the target has its own supply, remove the jumper between VOUT and VREF_IO.
 
 ## WebHID console
 
-Build the firmware first. Use Node.js 22.12 or later and run the following commands from the repository root.
+For a local preview with a development image, build the firmware first. Use Node.js 22.12 or later and run these commands from the repository root.
 
 ```sh
 cd web
@@ -87,7 +87,52 @@ cmake -S boards/core -B boards/core/build -G Ninja
 cmake --build boards/core/build --target erc drc pdf step production
 ```
 
-`erc` checks the schematic for electrical issues. `drc` checks the PCB layout and compares the connections against the schematic. The PDF drawings, STEP assembly and production ZIP are written to `boards/core/build/`.
+`erc` checks the schematic for electrical issues. `drc` checks the layout and compares the PCB connections with the schematic.
+
+### Production package
+
+The `production` target runs both checks and writes `boards/core/build/debug_mini_core_production.zip`. The archive contains two directories.
+
+| Directory | Contents |
+| --- | --- |
+| `fabrication/` | Gerbers for four copper layers, solder mask, paste, silkscreen and board outline, plus separate plated and non-plated Excellon drills |
+| `assembly/` | `bom.csv` with references, values, footprints, quantities, manufacturers and MPNs, plus `positions.csv` for all populated parts |
+
+The assembly files include surface-mount and through-hole parts. Both exports omit DNP parts and items excluded from the BOM. Fabrication and placement use the board's drill/place origin, at the board center on Rev2651. Coordinates are in millimeters. Placement uses KiCad footprint anchors and native rotations. Check the placement preview against the assembly provider's rotation conventions, especially for the right-angle headers.
+
+## GitHub Actions and releases
+
+The workflows run on GitHub-hosted Linux runners. Pull requests run checks, and pushes to `main` build the affected components. Use **Run workflow** for a manual build. Firmware and hardware builds retain downloadable artifacts for 14 days. Only a matching tag push publishes a [GitHub Release](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases).
+
+| Workflow | Release tag | Published files |
+| --- | --- | --- |
+| [Firmware](.github/workflows/firmware.yml) | `vX.Y.Z` | Flash XIP BIN, ELF, map and `SHA256SUMS` |
+| [Hardware](.github/workflows/hardware.yml) | `pcb-revNNNN` | Production ZIP, schematic and PCB PDFs, assembly STEP and `SHA256SUMS` |
+| [Web console](.github/workflows/pages.yml) | Deploys from `main` | Static console, CLI, udev rules and the latest stable firmware |
+
+### Publish a version
+
+Tag the commit that passed review and any required board tests. The firmware tag must match the embedded firmware version, so `0.3.15-isp` uses `v0.3.15`. Hardware tags use the revision in the PCB title block, so `Rev2651` uses `pcb-rev2651`. Push each tag independently.
+
+```sh
+git tag -a v0.3.15 -m "Debug Mini firmware 0.3.15"
+git push origin v0.3.15
+```
+
+```sh
+git tag -a pcb-rev2651 -m "Debug Mini hardware Rev2651"
+git push origin pcb-rev2651
+```
+
+### Deploy the web console
+
+1. In **Settings → Pages**, set **Source** to **GitHub Actions**.
+2. If the `github-pages` environment restricts deployments, allow `main` and firmware tags matching `v*`.
+3. Push to `main` or run **Web console** manually. The deployment job reports the HTTPS site URL.
+
+A successful firmware release calls the Pages workflow directly. It builds the console from `main` and selects the highest numeric `vX.Y.Z` among published, non-prerelease firmware releases. It downloads the BIN and `SHA256SUMS` from that release, verifies the checksum, image headers and embedded version, and then writes `firmware/latest.json` alongside the BIN on the site.
+
+Before the first stable release, the console supports local image selection. A missing asset or failed check stops deployment and leaves the previous site in place. Local `npm run stage` output and CI build artifacts stay separate from online updates.
 
 ## Licensing
 

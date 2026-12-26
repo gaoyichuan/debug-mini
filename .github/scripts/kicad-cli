@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# CMake passes absolute paths into the KiCad container.
+exec docker run --rm --network none --user "$(id -u):$(id -g)" \
+    --volume "$GITHUB_WORKSPACE/boards:$GITHUB_WORKSPACE/boards" \
+    --volume "$GITHUB_WORKSPACE/library:$GITHUB_WORKSPACE/library:ro" \
+    --workdir "$PWD" -e HOME=/tmp \
+    -e KICAD10_SYMBOL_DIR=/usr/share/kicad/symbols \
+    -e KICAD10_FOOTPRINT_DIR=/usr/share/kicad/footprints \
+    -e KICAD10_3DMODEL_DIR=/usr/share/kicad/3dmodels \
+    --entrypoint /usr/bin/kicad-cli "$KICAD_IMAGE" "$@"

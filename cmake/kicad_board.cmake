@@ -123,38 +123,35 @@ function(add_kicad_board)
         DEPENDS "${PROJECT_BASE}.kicad_pcb" "${PROJECT_BASE}.kicad_pro" ${BOARD_MODELS}
         VERBATIM)
 
-    # 5. Production export scaffold
-    set(NETLIST_SOURCE "${CMAKE_CURRENT_BINARY_DIR}/netlist_source.cmake")
-    file(GENERATE OUTPUT "${NETLIST_SOURCE}" CONTENT [=[
-# Keep the schematic filename in the production archive.
-file(READ "${NETLIST}" xml)
-string(REGEX REPLACE "<source>[^<]*[/\\\\]([^/\\\\<]+)</source>" "<source>\\1</source>" xml "${xml}")
-file(WRITE "${NETLIST}" "${xml}")
-]=])
-    set(PRODUCTION_DIR "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_gerber")
-    add_custom_target(production DEPENDS "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_gerber.zip")
-    add_custom_command(OUTPUT "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_gerber.zip"
+    # 5. Fabrication and assembly files share the board's drill/place origin.
+    set(PRODUCTION_DIR "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_production")
+    set(FAB_DIR "${PRODUCTION_DIR}/fabrication")
+    set(ASM_DIR "${PRODUCTION_DIR}/assembly")
+    set(ARCHIVE "${PRODUCTION_DIR}.zip")
+    add_custom_target(production DEPENDS "${ARCHIVE}")
+    add_custom_command(OUTPUT "${ARCHIVE}"
         COMMAND ${CMAKE_COMMAND} -E rm -rf "${PRODUCTION_DIR}"
-        COMMAND ${CMAKE_COMMAND} -E make_directory "${PRODUCTION_DIR}"
-        COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export gerbers --disable-aperture-macros --no-x2
-            -o "${PRODUCTION_DIR}/"
+        COMMAND ${CMAKE_COMMAND} -E make_directory "${FAB_DIR}" "${ASM_DIR}"
+        COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export gerbers
+            --disable-aperture-macros --no-x2 --use-drill-file-origin
+            -o "${FAB_DIR}/"
             -l "${COPPER_LAYERS},F.Mask,B.Mask,F.Paste,B.Paste,F.SilkS,B.SilkS,Edge.Cuts"
             "${PROJECT_BASE}.kicad_pcb"
-        COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export drill --excellon-separate-th
-            --excellon-units mm -o "${PRODUCTION_DIR}/" "${PROJECT_BASE}.kicad_pcb"
-        COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export pos --format csv --units mm --side both --smd-only
-            -o "${PRODUCTION_DIR}/${BOARD_NAME}_pos.csv" "${PROJECT_BASE}.kicad_pcb"
+        COMMAND ${CMAKE_COMMAND} -E rm -f "${FAB_DIR}/${BOARD_NAME}-job.gbrjob"
+        COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export drill
+            --excellon-separate-th --excellon-units mm --drill-origin plot
+            -o "${FAB_DIR}/" "${PROJECT_BASE}.kicad_pcb"
+        COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export pos
+            --format csv --units mm --side both --use-drill-file-origin
+            --exclude-dnp --exclude-bom
+            -o "${ASM_DIR}/positions.csv" "${PROJECT_BASE}.kicad_pcb"
         COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} sch export bom
-            --fields "Reference,Value,Footprint,\${QUANTITY},\${DNP},MPN,LCSC,AssemblyNote"
-            --labels "Reference,Value,Footprint,Qty,DNP,MPN,LCSC,AssemblyNote"
-            --group-by "Value,Footprint,\${DNP},MPN,LCSC,AssemblyNote"
-            -o "${PRODUCTION_DIR}/${BOARD_NAME}_bom.csv" "${PROJECT_BASE}.kicad_sch"
-        COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} sch export netlist --format kicadxml
-            -o "${PRODUCTION_DIR}/${BOARD_NAME}_netlist.xml" "${PROJECT_BASE}.kicad_sch"
-        COMMAND ${CMAKE_COMMAND} "-DNETLIST=${PRODUCTION_DIR}/${BOARD_NAME}_netlist.xml"
-            -P "${NETLIST_SOURCE}"
-        COMMAND ${CMAKE_COMMAND} -E tar cf "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}_gerber.zip"
-            --format=zip "${BOARD_NAME}_gerber"
-        DEPENDS ${PCB_INPUTS} "${NETLIST_SOURCE}"
+            --fields "Reference,Value,Footprint,\${QUANTITY},Manufacturer,MPN"
+            --labels "Reference,Value,Footprint,Quantity,Manufacturer,MPN"
+            --group-by "Value,Footprint,Manufacturer,MPN" --ref-range-delimiter "" --exclude-dnp
+            -o "${ASM_DIR}/bom.csv" "${PROJECT_BASE}.kicad_sch"
+        COMMAND ${CMAKE_COMMAND} -E chdir "${PRODUCTION_DIR}"
+            ${CMAKE_COMMAND} -E tar cf "${ARCHIVE}" --format=zip fabrication assembly
+        DEPENDS erc drc ${PCB_INPUTS} "${CMAKE_CURRENT_FUNCTION_LIST_FILE}"
         VERBATIM)
 endfunction()

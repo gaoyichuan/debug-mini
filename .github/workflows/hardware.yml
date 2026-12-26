@@ -1,0 +1,80 @@
+name: Hardware
+
+on:
+  push:
+    branches: [main]
+    tags: ['pcb-rev[0-9]+']
+    paths:
+      - 'boards/core/**'
+      - 'library/**'
+      - 'cmake/**'
+      - '.github/scripts/hardware.py'
+      - '.github/scripts/kicad-cli'
+      - '.github/workflows/hardware.yml'
+  pull_request:
+    paths:
+      - 'boards/core/**'
+      - 'library/**'
+      - 'cmake/**'
+      - '.github/scripts/hardware.py'
+      - '.github/scripts/kicad-cli'
+      - '.github/workflows/hardware.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      KICAD_IMAGE: kicad/kicad:11.0.0-rc1-full@sha256:9fcb4e3e08527e54a734c686d944916529d03f3e1ce17ae38c83553d51660a8d
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Prepare KiCad and CMake
+        run: |
+          docker pull "$KICAD_IMAGE"
+          cmake -S boards/core -B boards/core/build -G Ninja \
+            -DKICADCLI_PROGRAM="$GITHUB_WORKSPACE/.github/scripts/kicad-cli"
+      - name: Check schematic, layout and connectivity
+        run: cmake --build boards/core/build --target erc drc -j 2
+      - name: Export fabrication, assembly, drawings and 3D model
+        run: |
+          cmake --build boards/core/build --target production pdf step -j 2
+          python3 .github/scripts/hardware.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: hardware
+          path: boards/core/build/release/
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: failure()
+        with:
+          name: kicad-reports
+          path: |
+            boards/core/build/*_erc.rpt
+            boards/core/build/*_drc.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+  release:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: hardware
+          path: release
+      - name: Publish the board revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" release/* --repo "$GITHUB_REPOSITORY" \
+            --verify-tag --latest=false --title "Debug Mini hardware $GITHUB_REF_NAME" --generate-notes
