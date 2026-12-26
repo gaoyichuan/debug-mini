@@ -19,6 +19,7 @@
     9, 0x21, 0x11, 0x01, 0, 1, 0x22, WBVAL(MINI_HID_DESC_BYTES), \
     USB_ENDPOINT_DESCRIPTOR_INIT(MINI_HID_EP, USB_ENDPOINT_TYPE_INTERRUPT, 64, 8)
 
+/* Shared test PID. Assign a dedicated VID/PID before distributing devices. */
 static const uint8_t device[] = {USB_DEVICE_DESCRIPTOR_INIT(USB_2_1, 0xef, 2, 1, 0x1209, 0x0001, MINI_USB_VERSION, 1)};
 static const uint8_t qualifier[] = {USB_DEVICE_QUALIFIER_DESCRIPTOR_INIT(USB_2_1, 0xef, 2, 1, 1)};
 static uint8_t hs[] = {USB_CONFIG_DESCRIPTOR_INIT(COMBO_BYTES, COMBO_IFACES, 1, USB_CONFIG_BUS_POWERED, COMBO_POWER),

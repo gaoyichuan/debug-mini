@@ -26,7 +26,13 @@ find_package(hpm-sdk REQUIRED HINTS $ENV{HPM_SDK_BASE})
 sdk_inc($ENV{HPM_SDK_BASE}/samples/cherryusb/config)
 sdk_app_inc(src src/mini src/probe)
 sdk_compile_definitions(-DCONFIG_NDEBUG_CONSOLE=1 -DCONFIG_USB_DBG_LEVEL=0)
-sdk_compile_options(-Os)
+get_filename_component(repo_root "${CMAKE_CURRENT_SOURCE_DIR}/.." ABSOLUTE)
+get_filename_component(sdk_root "$ENV{HPM_SDK_BASE}" ABSOLUTE)
+sdk_compile_options(-Os
+    "-ffile-prefix-map=${repo_root}/="
+    "-ffile-prefix-map=${sdk_root}/=hpm_sdk/"
+    "-ffile-prefix-map=${CMAKE_CURRENT_BINARY_DIR}/=build/"
+)
 sdk_app_src(
     src/main.c src/bridge.c src/usb.c
     src/mini/io.c src/mini/power.c src/mini/serial.c src/mini/control.c src/mini/isp.c
