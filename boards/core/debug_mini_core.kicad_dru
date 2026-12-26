@@ -28,20 +28,38 @@
 	(condition "A.NetClass == 'Power' && B.NetName != A.NetName && !(A.Type == 'Pad' && B.Type == 'Pad')")
 )
 
-# 5. CHASSIS_SHIELD (K30 aluminum enclosure bleed net) clearance from internal signal/power copper (>= 0.30 mm on routes/zones).
+# 5. CHASSIS_SHIELD (K448 aluminum enclosure bleed net) clearance from internal signal/power copper (>= 0.30 mm on routes/zones).
 (rule "Chassis shield clearance"
 	(constraint clearance (min 0.30mm))
 	(condition "A.NetName == '/01 Power & USB-C/CHASSIS_SHIELD' && B.NetName != '/01 Power & USB-C/CHASSIS_SHIELD' && !(A.Type == 'Pad' && B.Type == 'Pad')")
 )
 
 # 6. Board edge copper clearance (JLCPCB routed min 0.20 mm -> 0.35 mm engineering margin;
-#    K30 side slide rails additionally have 1.8 mm Keepout Rule Areas; TP1/TP2 CHASSIS_SHIELD sit 0.05 mm inside edge).
+#    K448 side slide rails additionally have 1.8 mm Keepout Rule Areas; CHASSIS_SHIELD strips start 0.35 mm inside edge).
 (rule "General board edge copper clearance"
 	(constraint edge_clearance (min 0.35mm))
 	(condition "A.NetName != '/01 Power & USB-C/CHASSIS_SHIELD'")
 )
 
-(rule "Allow K30 CHASSIS_SHIELD rail contact pads"
-	(constraint edge_clearance (min 0.04mm))
+(rule "Allow K448 CHASSIS_SHIELD rail contact pads"
+	(constraint edge_clearance (min 0.35mm))
 	(condition "A.NetName == '/01 Power & USB-C/CHASSIS_SHIELD'")
+)
+
+# 7. K448 is assembled from the top only. B.Cu remains a routing layer.
+(rule "K448 top side assembly only"
+	(condition "A.Layer == 'B.Cu'")
+	(constraint disallow footprint)
+)
+
+# 8. Include same-net copper. Only explicitly marked heatsink pads accept thermal vias.
+(rule "K448 keep via lands off non-thermal pads"
+	(condition "A.Type == 'Via' && B.Type == 'Pad' && (B.existsOnLayer('F.Cu') || B.existsOnLayer('B.Cu')) && B.Fabrication_Property != 'Heatsink pad'")
+	(constraint physical_clearance (min 0.10mm))
+)
+
+# 9. Protect high-speed, clock and regulator loops. J1's reversible stub is upstream of U2.
+(rule "K448 sensitive traces stay on front"
+	(condition "(A.Layer != 'F.Cu' || A.Type == 'Via') && (A.NetName == '*/USB_DP' || A.NetName == '*/USB_DM' || A.NetName == 'Net-(U1C-XTAL*)' || A.NetName == '*/VOUT_FB' || A.NetName == 'Net-(U3-FB)' || A.NetName == 'Net-(U3-LX)' || A.NetName == 'Net-(U4-LX*)' || A.NetName == '*/DAP_SWCLK_TCK' || A.NetName == '*/DAP_SWDIO_TMS')")
+	(constraint disallow track via)
 )
