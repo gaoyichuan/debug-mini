@@ -31,6 +31,17 @@ export default defineConfig({
             '\n' +
             readFileSync(new URL('./node_modules/' + lib + '/LICENSE', import.meta.url), 'utf8'),
         )
+        const license = (name) =>
+          readFileSync(new URL('../LICENSES/' + name + '.txt', import.meta.url), 'utf8')
+        notices.unshift(
+          'Debug Mini firmware, CLI and web console\n' + license('MIT'),
+          'HPM SDK and board initialization (c) 2023-2026 HPMicro\n' + license('BSD-3-Clause-HPMicro'),
+          [
+            'CMSIS-DAP (c) 2013-2026 ARM Limited. Adapted for Debug Mini timing and session control.',
+            'CherryUSB core (c) 2022 sakumisu. Adapted for the Debug Mini USB interfaces.',
+            license('Apache-2.0'),
+          ].join('\n'),
+        )
         this.emitFile({
           type: 'asset',
           fileName: 'THIRD-PARTY-NOTICES.txt',
