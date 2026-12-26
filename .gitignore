@@ -1,11 +1,33 @@
-# Local build, verification, staging and virtual environment
-.venv/
-doc.local/
-report.local/
+# Developer tools and local settings
+.agents/
+.codex/
+.claude/
+AGENTS.md
+CLAUDE.md
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+.npmrc
+.netrc
+.DS_Store
+*.swp
+*.swo
+
+# Dependencies and build outputs
 /third_party/*
 !/third_party/CMSIS-DAP/
 !/third_party/hpm_sdk-v1.13.0/
-**/build/
+.venv/
+build/
 target/
 dist/
 node_modules/
@@ -17,25 +39,28 @@ __pycache__/
 .coverage
 *.egg-info/
 
-# Local notes, validation records and captures
-*.local.md
+# Local notes, verification and captures
 /web/README.md
 /result.json
+results/
+reports/
+captures/
+test-results/
+playwright-report/
 *.log
 *.rpt
 *.pcap
 *.pcapng
+*.csv
 *.csv.gz
-test-results/
-playwright-report/
-/firmware/**/*.csv
-/firmware/**/*.jsonl
-/firmware/**/*.bin
-/firmware/**/*.elf
-/firmware/**/*.uf2
-/firmware/**/*.map
+*.jsonl
+*.ndjson
+*.bin
+*.elf
+*.uf2
+*.map
 
-# Production firmware and its programming tools
+# Firmware and programming tools
 /firmware/*
 !/firmware/CMakeLists.txt
 !/firmware/build.sh
@@ -51,29 +76,59 @@ playwright-report/
 !/firmware/tools/70-debug-mini-isp.rules
 !/firmware/tools/71-debug-mini-serial.rules
 
-# Manufacturing exports, renderings and staged firmware
+# Manufacturing exports and staged firmware
 /boards/*
 !/boards/core/
-/boards/core/production/
+/boards/core/*
+!/boards/core/CMakeLists.txt
+!/boards/core/*.kicad_pro
+!/boards/core/*.kicad_sch
+!/boards/core/*.kicad_pcb
+!/boards/core/*.kicad_dru
+!/boards/core/fp-lib-table
+!/boards/core/sym-lib-table
+production/
+gerbers/
+*_gerber/
+*.zip
+*.7z
+*.tgz
+*.tar.gz
+*.gbr
+*.g[bt][losmp]
+*.g[0-9]*
+*.gm[0-9]*
+*.gko
+*.xln
+*.pos
+*.bom
+*.xlsx
+*.ipc
+*.ipc356
+*.d356
+*.net
+*.netlist
+*.xml
+*.kicad_net
+*netlist.*
+*Netlist.*
+*NETLIST.*
+*.step
+!/library/DebugMini.3dshapes/*.step
+*.stp
+*.dxf
 /web/public/firmware/
+*.gbrjob
+*.drl
+*.3mf
+*.stl
 
-# KiCad temporary, lock and backup files
+# KiCad sessions and backups
 *.kicad_prl
 *.lck
-~*.lck
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *-backups/
 .history/
 fp-info-cache
 _autosave-*
-
-# OS / Editor
-.DS_Store
-*.swp
-*.swo
-
-# Local editor and environment settings
-.env
-.env.local
-.env.*.local
