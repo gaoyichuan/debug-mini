@@ -46,6 +46,7 @@ function(add_kicad_board)
 
     file(GLOB BOARD_SCH_FILES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/*.kicad_sch")
     file(GLOB SHARED_SYM_LIBS CONFIGURE_DEPENDS "${SHARED_LIB_DIR}/*.kicad_sym")
+    file(GLOB BOARD_MODELS CONFIGURE_DEPENDS "${SHARED_LIB_DIR}/*.3dshapes/*.step")
     file(GLOB SHARED_FP_LIBS CONFIGURE_DEPENDS "${SHARED_LIB_DIR}/*.pretty/*.kicad_mod")
 
     set(SCH_INPUTS
@@ -119,7 +120,7 @@ function(add_kicad_board)
         COMMAND ${KICAD_CLI_ENV} ${KICADCLI_PROGRAM} pcb export step --subst-models ${STEP_ARGS}
             -o "${CMAKE_CURRENT_BINARY_DIR}/${BOARD_NAME}.step"
             "${PROJECT_BASE}.kicad_pcb"
-        DEPENDS "${PROJECT_BASE}.kicad_pcb" "${PROJECT_BASE}.kicad_pro"
+        DEPENDS "${PROJECT_BASE}.kicad_pcb" "${PROJECT_BASE}.kicad_pro" ${BOARD_MODELS}
         VERBATIM)
 
     # 5. Production export scaffold
