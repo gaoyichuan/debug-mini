@@ -1,0 +1,7 @@
+# Optional Debug Mini aliases, in addition to the normal 60-serial.rules links.
+# Use the USB interface string supplied by firmware and keep the board UUID.
+SUBSYSTEM=="tty", KERNEL=="ttyACM[0-9]*", ENV{ID_USB_DRIVER}=="cdc_acm", \
+  ENV{ID_USB_VENDOR_ID}=="1209", ENV{ID_USB_MODEL_ID}=="0001", \
+  ENV{ID_VENDOR}=="Debug_Mini", ENV{ID_MODEL}=="Debug_Mini", \
+  ENV{ID_SERIAL_SHORT}=="?*", ATTRS{interface}=="Debug Mini ?*", \
+  SYMLINK+="serial/by-id/$attr{interface}-$env{ID_SERIAL_SHORT}"
