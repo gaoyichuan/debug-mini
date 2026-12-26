@@ -1,0 +1,37 @@
+Debug Mini
+
+Copyright (c) 2026 gaoyichuan and Debug Mini contributors.
+
+The following terms apply to original contributions to this project.
+
+Software and firmware
+    SPDX-License-Identifier: MIT
+    See LICENSES/MIT.txt for the full license.
+    This covers firmware, host software, the web application, scripts,
+    build files and code examples.
+
+Hardware
+    SPDX-License-Identifier: CERN-OHL-P-2.0
+    The hardware design is licensed under the CERN Open Hardware
+    Licence Version 2 - Permissive. See LICENSES/CERN-OHL-P-2.0.txt.
+    Covered Source includes schematics, PCB layouts, original symbols
+    and footprints.
+
+Documentation
+    SPDX-License-Identifier: CC-BY-4.0
+    The README and original project documentation are licensed under
+    Creative Commons Attribution 4.0 International.
+    See LICENSES/CC-BY-4.0.txt and https://creativecommons.org/licenses/by/4.0/.
+    Suggested attribution: Debug Mini, gaoyichuan and Debug Mini contributors.
+
+Third-party materials
+    Third-party material retains its own license and copyright notices.
+    File-specific notices take precedence. HPMicro board code uses
+    BSD-3-Clause. Arm CMSIS-DAP and CherryUSB core use Apache-2.0.
+    See LICENSES/BSD-3-Clause-HPMicro.txt and LICENSES/Apache-2.0.txt.
+
+    KiCad library material and derived footprints retain the KiCad
+    library contributors' CC BY-SA 4.0 license and design exception.
+    See LICENSES/CC-BY-SA-4.0.txt and https://www.kicad.org/libraries/license/.
+    SW_SPDT_PCM12_Edge adapts KiCad's SW_SPDT_PCM12 silkscreen.
+    Component models retain their respective owners' rights.

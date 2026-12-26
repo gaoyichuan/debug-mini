@@ -4,6 +4,10 @@ Debug Mini is a high-speed USB debug probe built around the HPM5321ICB1. The Rev
 
 [KiCad project](boards/core/debug_mini_core.kicad_pro) · [Firmware](firmware/) · [Command-line tool](firmware/tools/minictl.py) · [WebHID console](web/)
 
+**USB device ID**
+
+The application uses [`1209:0001`](https://pid.codes/1209/0001/), a shared ID for private testing. Other devices may use the same ID. Obtain a dedicated VID/PID before manufacturing, selling or distributing devices. Update the [device descriptor](firmware/src/probe/descriptors.h), [CLI](firmware/tools/minictl.py), [WebHID filter](web/src/hid.ts), [application rules](firmware/tools/70-debug-mini.rules) and [serial rules](firmware/tools/71-debug-mini-serial.rules) together.
+
 ## Dependencies
 
 From the repository root, initialize the pinned [HPM SDK v1.13.0](third_party/hpm_sdk-v1.13.0) and [CMSIS-DAP](third_party/CMSIS-DAP) submodules. The SDK includes CherryUSB.
@@ -14,7 +18,7 @@ git submodule update --init
 
 ## Firmware
 
-Install CMake, Ninja, Python 3 and the HPM GNU RISC-V toolchain. Add `riscv32-unknown-elf-gcc` to `PATH` or set `GNURISCV_TOOLCHAIN_PATH` to the toolchain installation directory.
+Install CMake, Ninja, Python 3.10 or later and the HPM GNU RISC-V toolchain. The [SDK build scripts](https://github.com/hpmicro/hpm_sdk/blob/v1.13.0/scripts/requirements.txt) also require PyYAML and Jinja2. Add `riscv32-unknown-elf-gcc` to `PATH` or set `GNURISCV_TOOLCHAIN_PATH` to the toolchain installation directory.
 
 ```sh
 ./firmware/build.sh
@@ -26,7 +30,7 @@ For first-time programming through J101, use HPM OpenOCD with [mini_program.py](
 
 ## Command-line interface
 
-Run the CLI with uv.
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) to run the CLI directly.
 
 ```sh
 uv run firmware/tools/minictl.py list
@@ -68,13 +72,21 @@ The [main board](boards/core/) is a 54.5 × 60 × 1.6 mm four-layer PCB with all
 
 The [project library](library/) contains symbols, footprints and STEP models.
 
-Install KiCad Nightly with the official symbol, footprint and 3D model libraries.
+The board uses the KiCad Nightly 10.99 file format. Install a compatible KiCad CLI and the official symbol, footprint and 3D model libraries. Set `KICAD10_SYMBOL_DIR`, `KICAD10_FOOTPRINT_DIR` and `KICAD10_3DMODEL_DIR` to override the library directories.
 
 ```sh
 cmake -S boards/core -B boards/core/build -G Ninja
 cmake --build boards/core/build --target erc drc pdf step production
 ```
 
-Build outputs, manufacturing files and verification records stay local.
+The PDF drawings, STEP assembly and production ZIP are written to `boards/core/build/`.
 
-The `SW_SPDT_PCM12_Edge` footprint adapts [KiCad's SW_SPDT_PCM12](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/master/Button_Switch_SMD.pretty/SW_SPDT_PCM12.kicad_mod). The renamed footprint omits five slider silkscreen segments that extend past the board edge. It retains the original pads, locating holes, model and [KiCad library license and exception](https://www.kicad.org/libraries/license/).
+## Licensing
+
+| Original work | License |
+| --- | --- |
+| Firmware, CLI, web console and build scripts | [MIT](LICENSES/MIT.txt) |
+| Schematics, PCB layout and original hardware libraries | [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt) |
+| README and project documentation | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+
+See [LICENSE](LICENSE) for the scope of each license and third-party terms.
