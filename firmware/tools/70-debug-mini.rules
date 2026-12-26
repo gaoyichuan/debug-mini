@@ -1,4 +1,4 @@
-# Lab firmware only. Restrict the shared test VID/PID to the Rev2651 product.
+# Match Debug Mini by product and manufacturer on the shared USB ID.
 SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="1209", ATTR{idProduct}=="0001", ATTR{manufacturer}=="Debug Mini", ATTR{product}=="Debug Mini", TAG+="uaccess"
 SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="0001", ATTRS{manufacturer}=="Debug Mini", ATTRS{product}=="Debug Mini", TAG+="uaccess"
 SUBSYSTEM=="tty", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="0001", ATTRS{manufacturer}=="Debug Mini", ATTRS{product}=="Debug Mini", ENV{ID_MM_DEVICE_IGNORE}="1", TAG+="uaccess"
