@@ -4,19 +4,15 @@ Debug Mini is a high-speed USB debug probe built around the HPM5321ICB1. The Rev
 
 [KiCad project](boards/core/debug_mini_core.kicad_pro) · [Firmware](firmware/) · [Command-line tool](firmware/tools/minictl.py) · [WebHID console](web/)
 
-**USB device ID**
+The application uses [`1209:0001`](https://pid.codes/1209/0001/), a shared ID for private testing. Other devices may use the same ID. **Obtain a dedicated VID/PID before manufacturing, selling or distributing devices.** Update the [device descriptor](firmware/src/probe/descriptors.h), [CLI](firmware/tools/minictl.py), [WebHID filter](web/src/hid.ts), [application rules](firmware/tools/70-debug-mini.rules) and [serial rules](firmware/tools/71-debug-mini-serial.rules) together.
 
-The application uses [`1209:0001`](https://pid.codes/1209/0001/), a shared ID for private testing. Other devices may use the same ID. Obtain a dedicated VID/PID before manufacturing, selling or distributing devices. Update the [device descriptor](firmware/src/probe/descriptors.h), [CLI](firmware/tools/minictl.py), [WebHID filter](web/src/hid.ts), [application rules](firmware/tools/70-debug-mini.rules) and [serial rules](firmware/tools/71-debug-mini-serial.rules) together.
+## Build the firmware
 
-## Dependencies
-
-From the repository root, initialize the pinned [HPM SDK v1.13.0](third_party/hpm_sdk-v1.13.0) and [CMSIS-DAP](third_party/CMSIS-DAP) submodules. The SDK includes CherryUSB.
+Run the commands below from the repository root. First, initialize the pinned [HPM SDK v1.13.0](third_party/hpm_sdk-v1.13.0) and [CMSIS-DAP](third_party/CMSIS-DAP) submodules. The SDK includes CherryUSB.
 
 ```sh
 git submodule update --init
 ```
-
-## Firmware
 
 Install CMake, Ninja, Python 3.10 or later and the HPM GNU RISC-V toolchain. The [SDK build scripts](https://github.com/hpmicro/hpm_sdk/blob/v1.13.0/scripts/requirements.txt) also require PyYAML and Jinja2. Add `riscv32-unknown-elf-gcc` to `PATH` or set `GNURISCV_TOOLCHAIN_PATH` to the toolchain installation directory.
 
@@ -26,11 +22,13 @@ Install CMake, Ninja, Python 3.10 or later and the HPM GNU RISC-V toolchain. The
 
 The [build script](firmware/build.sh) writes the Flash XIP image `demo.bin` and the debug file `demo.elf` to `firmware/build/flash_xip/output/`.
 
+## Program a board
+
 For first-time programming through J101, use HPM OpenOCD with [mini_program.py](firmware/tools/mini_program.py) and the [FTDI configuration](firmware/tools/mini_ftdi.cfg). Set `OPENOCD` to select the executable. Once the application is installed, the CLI and the web console can start the ROM ISP updater.
 
-## Command-line interface
+### USB updates
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/) to run the CLI directly.
+Use [uv](https://docs.astral.sh/uv/getting-started/installation/) to list connected probes and inspect the selected device.
 
 ```sh
 uv run firmware/tools/minictl.py list
@@ -40,7 +38,7 @@ uv run firmware/tools/minictl.py status
 
 On Linux desktops, install the udev rules for the [application](firmware/tools/70-debug-mini.rules) and [ROM ISP](firmware/tools/70-debug-mini-isp.rules).
 
-Stop CAN traffic, debugging and serial transfers before updating. Connect one probe or use `--serial` to select the application serial number when multiple probes are connected.
+Stop CAN traffic, debugging and serial transfers before updating. Connect one probe or pass `--serial` with the serial number shown by `list` to select a device.
 
 ```sh
 uv run firmware/tools/minictl.py update firmware/build/flash_xip/output/demo.bin
@@ -48,9 +46,17 @@ uv run firmware/tools/minictl.py update firmware/build/flash_xip/output/demo.bin
 
 ## Target power
 
-SW2 selects the power-up behavior. The 3V3 and 5V positions enable VOUT automatically. ADJ starts with VOUT off and lets the host set 1.8–5 V.
+SW2 sets the output at power-up.
 
-While the controller remains powered, VOUT stays enabled when switching between 3V3 and 5V, changing the voltage in ADJ or resetting the USB bus. Moving SW2 to ADJ or sending `power off` disables VOUT. Remove the jumper between VOUT and VREF_IO when the target has its own supply.
+| SW2 position | VOUT at power-up | Control |
+| --- | --- | --- |
+| 3V3 | 3.3 V | Fixed voltage |
+| 5V | 5 V | Fixed voltage |
+| ADJ | Off | Set 1.8–5 V from the CLI or web console |
+
+While the controller stays powered, VOUT remains on during a switch between the fixed voltages, an ADJ voltage change or a USB bus reset. Moving SW2 to ADJ or sending `power off` turns VOUT off.
+
+If the target has its own supply, remove the jumper between VOUT and VREF_IO.
 
 ## WebHID console
 
@@ -64,7 +70,9 @@ npm run build
 npm run preview -- --host 127.0.0.1
 ```
 
-`npm run stage` reads the version from the firmware image and writes the update manifest. Serve the static files in `web/dist/` over HTTPS or on localhost. The [lockfile](web/package-lock.json) pins the frontend dependencies.
+The [staging script](web/scripts/stage.mjs) reads `firmware/build/flash_xip/output/demo.bin` and writes the versioned image and `latest.json` to `web/public/firmware/`. The CLI can use this manifest when you run `update` without a filename.
+
+Serve `web/dist/` over HTTPS or on localhost. The [lockfile](web/package-lock.json) pins the frontend dependencies.
 
 ## Hardware
 

@@ -1,5 +1,5 @@
 # Arm CMSIS-DAP 69cc13a4a4191bb2d74bf23a4ad07f75a29b3441 (Apache-2.0).
-set(arm "${CMAKE_CURRENT_SOURCE_DIR}/../third_party/CMSIS-DAP/Firmware")
+set(arm "${repo_root}/third_party/CMSIS-DAP/Firmware")
 set(gen "${CMAKE_CURRENT_BINARY_DIR}/arm-dap")
 set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS
     "${arm}/Include/DAP.h" "${arm}/Source/DAP.c" "${arm}/Source/JTAG_DP.c")
