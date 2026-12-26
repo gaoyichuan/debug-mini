@@ -77,18 +77,8 @@
 			(uuid "a1b2c3d4-1001-4000-8000-000000000010")
 		)
 		(fp_line
-			(start -1.12 -2.59)
-			(end 1.12 -2.59)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a1b2c3d4-1001-4000-8000-000000000014")
-		)
-		(fp_line
 			(start -1.12 -1.45)
-			(end -1.12 -2.59)
+			(end -1.12 -2.28)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -107,7 +97,7 @@
 			(uuid "a1b2c3d4-1001-4000-8000-000000000012")
 		)
 		(fp_line
-			(start 1.12 -2.59)
+			(start 1.12 -2.28)
 			(end 1.12 -1.45)
 			(stroke
 				(width 0.12)
