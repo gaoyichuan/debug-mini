@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { t, language } from './i18n'
 import { computed, ref } from 'vue'
-import { Download, Copy, Check, SquareTerminal } from 'lucide-vue-next'
+import { Bot, Download, Copy, Check, FileArchive, SquareTerminal } from 'lucide-vue-next'
 import { type Info } from './hid'
 import { manifestUrl } from './isp'
 const props = defineProps<{ info: Info | null }>()
@@ -39,6 +39,16 @@ async function copy(s: string, i: number) {
       </div>
       <a class="primary" href="./minictl.py" download><Download />{{ t('downloadCli') }}</a>
     </div>
+    <section class="panel agent-skill">
+      <div>
+        <h2><Bot />{{ t('agentSkill') }}</h2>
+        <p>{{ t('skillSummary') }}</p>
+        <p>{{ t('skillInstall') }} <code>~/.agents/skills/</code></p>
+      </div>
+      <a class="outline text-link" href="./debug-mini-skill.zip" download>
+        <FileArchive />{{ t('downloadSkill') }}
+      </a>
+    </section>
     <section class="panel cli">
       <div class="panel-head">
         <h2><SquareTerminal />{{ t('quickStart') }}</h2>

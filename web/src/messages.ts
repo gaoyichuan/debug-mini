@@ -269,6 +269,13 @@ export const messages = {
     'macOS、Windows 和 Linux 使用相同的 HID 命令。',
   ],
   downloadCli: ['Download CLI', '下载 CLI'],
+  agentSkill: ['AI agent skill', 'AI 智能体 Skill'],
+  skillSummary: [
+    'Give your agent the CLI and scripts to inspect probes, measure VOUT and control target power.',
+    '包含 CLI 和诊断脚本，供智能体识别设备、采集电压电流和控制目标供电。',
+  ],
+  skillInstall: ['For Codex, extract the ZIP into', '使用 Codex 时，将 ZIP 解压到'],
+  downloadSkill: ['Download Skill ZIP', '下载 Skill 压缩包'],
   quickStart: ['Quick start', '快速使用'],
   cliSetup: [
     'Download minictl.py and run these commands in the same folder.',

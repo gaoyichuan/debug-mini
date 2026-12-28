@@ -1,0 +1,4 @@
+interface:
+  display_name: "Debug Mini"
+  short_description: "Inspect a Debug Mini probe and control target power"
+  default_prompt: "Use $debug-mini to identify my probe and check its power and interface status."

@@ -913,6 +913,34 @@ footer b {
 .versions > div:last-child strong {
   color: #ff965c;
 }
+.agent-skill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+  padding: 24px 34px;
+}
+.agent-skill h2 .lucide {
+  color: var(--orange);
+}
+.agent-skill p {
+  margin-top: 6px;
+}
+.agent-skill p:last-child {
+  font-size: 13px;
+}
+.agent-skill a:hover {
+  background: var(--pale);
+  text-decoration: none;
+}
+@media (max-width: 700px) {
+  .agent-skill {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 18px;
+  }
+}
 .update-content,
 .cli {
   padding: 28px 34px;

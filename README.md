@@ -58,11 +58,21 @@ While the controller stays powered, VOUT remains on during a switch between the 
 
 If the target has its own supply, remove the jumper between VOUT and VREF_IO.
 
+## AI agent skill
+
+[Download the Debug Mini skill ZIP](https://gaoyichuan.github.io/debug-mini/debug-mini-skill.zip) or open **CLI** in the [web console](https://gaoyichuan.github.io/debug-mini/#cli). The ZIP includes [SKILL.md](skills/debug-mini/SKILL.md), the same CLI served by the console, a diagnostic script and Linux udev rules.
+
+For Codex, extract the archive into [`~/.agents/skills/`](https://developers.openai.com/codex/skills/) so the entry point is `~/.agents/skills/debug-mini/SKILL.md`. Other agents can use their own skills directory. Try this prompt in a new session.
+
+> Use $debug-mini to identify the probe, report its firmware and SW2 position, and summarize 30 voltage and current samples. Leave target power unchanged.
+
+The scripts use Python 3.10+ and HIDAPI. From the extracted `debug-mini/` directory, run `uv run scripts/inspect_probe.py --samples 30` for a JSON summary. With multiple probes, choose a serial from `uv run scripts/minictl.py list` and pass `--serial` to the diagnostic script.
+
 ## WebHID console
 
 The console opens in English by default. Select **EN** or **中文** in the header to switch languages without reloading. The browser remembers the selection for this site.
 
-For a local preview with a development image, build the firmware first. Use Node.js 22.12 or later and run these commands from the repository root.
+For a local preview with a development image, build the firmware first. The console uses Node.js 22.12 or later and Python 3 to [package the skill](web/scripts/pack_skill.py). Set `PYTHON` to select a Python executable. Run these commands from the repository root.
 
 ```sh
 cd web
@@ -110,7 +120,7 @@ The workflows run on GitHub-hosted Linux runners. Pull requests run checks, and 
 | --- | --- | --- |
 | [Firmware](.github/workflows/firmware.yml) | `vX.Y.Z` | Flash XIP BIN, ELF, map and `SHA256SUMS` |
 | [Hardware](.github/workflows/hardware.yml) | `pcb-revNNNN` | Production ZIP, schematic and PCB PDFs, assembly STEP and `SHA256SUMS` |
-| [Web console](.github/workflows/pages.yml) | Deploys from `main` | Static console, CLI, udev rules and the latest stable firmware |
+| [Web console](.github/workflows/pages.yml) | Deploys from `main` | Static console, CLI, AI agent skill, udev rules and the latest stable firmware |
 
 ### Publish a version
 

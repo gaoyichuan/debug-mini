@@ -1,19 +1,33 @@
 import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
+import { execFileSync } from 'node:child_process'
 import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 
-const files = ['minictl.py', '70-debug-mini.rules', '70-debug-mini-isp.rules']
-const read = (name) => readFileSync(new URL('../firmware/tools/' + name, import.meta.url))
+const skill = 'debug-mini-skill.zip'
+const files = ['minictl.py', '70-debug-mini.rules', '70-debug-mini-isp.rules', skill]
+
+function read(name) {
+  if (name === skill) {
+    const python = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3')
+    const script = fileURLToPath(new URL('./scripts/pack_skill.py', import.meta.url))
+    return execFileSync(python, [script])
+  }
+  return readFileSync(new URL('../firmware/tools/' + name, import.meta.url))
+}
+
 export default defineConfig({
   base: './',
   plugins: [
     vue(),
     {
-      name: 'include-cli',
+      name: 'probe-downloads',
       configureServer(server) {
         for (const name of files)
-          server.middlewares.use('/' + name, (_, res) => {
-            res.setHeader('Content-Type', 'application/octet-stream')
+          server.middlewares.use('/' + name, (req, res, next) => {
+            if (req.url !== '/' || !['GET', 'HEAD'].includes(req.method)) return next()
+            res.setHeader('Content-Type', name === skill ? 'application/zip' : 'application/octet-stream')
+            res.setHeader('Content-Disposition', 'attachment; filename="' + name + '"')
             res.end(read(name))
           })
       },
