@@ -1,18 +1,35 @@
+import { UiError, type Message, type MessageKey } from './i18n'
+
 // Debug Mini uses unnumbered 64-byte Feature and Input reports on interface 8.
 export const filter = { vendorId: 0x1209, productId: 1, usagePage: 0xff31, usage: 1 }
 export const romFilter = { vendorId: 0x34b7, productId: 5, usagePage: 0xff00, usage: 1 }
 export const product = 'Debug Mini'
-export const modes = ['ADJ', '5V', '3V3', '无效']
+export const modes = ['ADJ', '5V', '3V3']
 export const fixed = [0, 5000, 3300, 0]
-export const faultNames = ['正常', '过流告警', '过压', '监测异常', '定时器异常', '过流', '欠压']
-export const canStates = ['运行中', '警告', '错误被动', '总线关闭', '已停止', '重新入网']
+export const faultNames: MessageKey[] = [
+  'normal',
+  'alert',
+  'overvoltage',
+  'monitorFault',
+  'timerFault',
+  'overcurrent',
+  'undervoltage',
+]
+export const canStates: MessageKey[] = [
+  'canActive',
+  'canWarning',
+  'canPassive',
+  'canOff',
+  'canStopped',
+  'canRejoining',
+]
 export const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms))
 export const serialRE = /^[0-9a-f]{32}$/
 const encoder = new TextEncoder()
 const decoder = new TextDecoder()
 
-export function check(ok: unknown, message: string): asserts ok {
-  if (!ok) throw new Error(message)
+export function check(ok: unknown, message: Message): asserts ok {
+  if (!ok) throw new UiError(message)
 }
 
 function text(view: DataView, start: number, size: number) {
@@ -23,14 +40,14 @@ export function payload(view: DataView) {
   if (view.byteLength === 65 && view.getUint8(0) === 0) {
     return new DataView(view.buffer, view.byteOffset + 1, 64)
   }
-  check(view.byteLength === 64, '设备返回的 HID 报文长度不正确')
+  check(view.byteLength === 64, 'hidLength')
   return view
 }
 
 export function status(report: DataView) {
   const d = payload(report)
   const u32 = (offset: number) => d.getUint32(offset, true)
-  check(text(d, 0, 4) === 'DM01', '未收到 Debug Mini 状态帧')
+  check(text(d, 0, 4) === 'DM01', 'noStatus')
   const flags = u32(8)
   const fault = (flags >>> 16) & 15
   const bit = (n: number) => !!(flags & (1 << n))
@@ -84,7 +101,7 @@ export function matches(d: HIDDevice, f = filter) {
 export async function choose(f = filter) {
   const picked = await navigator.hid.requestDevice({ filters: [f] })
   if (!picked.length) return
-  check(picked.length === 1 && matches(picked[0], f), '请只选择一台设备')
+  check(picked.length === 1 && matches(picked[0], f), 'singleDevice')
   return picked[0]
 }
 
@@ -107,7 +124,7 @@ export async function readInfo(d: HIDDevice): Promise<Info | null> {
   const serial = text(view, 32, 32)
   check(
     text(view, 0, 4) === 'INFO' && text(view, 4, 12) === product && serialRE.test(serial),
-    'INFO 响应无效，请重新连接',
+    'invalidInfo',
   )
   return { version: text(view, 16, 16), serial }
 }
@@ -129,16 +146,16 @@ async function sendPower(d: HIDDevice, command: 'VOUT' | 'VON1', mv: number, arg
 export async function off(d: HIDDevice) {
   await sendPower(d, 'VOUT', 0, 0)
   const st = await snapshot(d)
-  check(!st.en && !st.armed && !st.pending, '尚未确认输出关断，请检查设备')
+  check(!st.en && !st.armed && !st.pending, 'offUnconfirmed')
   return st
 }
 
 export async function enable(d: HIDDevice, mode: number, mv: number) {
   const st = await snapshot(d)
-  check(st.mode === mode && mode < 3 && (!mode || fixed[mode] === mv), '请核对 SW2 实体档位')
-  check(Number.isInteger(mv) && mv >= 1800 && mv <= 5000, '电压范围为 1.800–5.000 V')
-  check(st.ina && st.timer && !st.resetRequired && !st.alert, '请检查电源监测和故障状态')
-  check(st.armed || st.mv <= 150, '请等待 VOUT 降至 150 mV 以内')
+  check(st.mode === mode && mode < 3 && (!mode || fixed[mode] === mv), 'checkMode')
+  check(Number.isInteger(mv) && mv >= 1800 && mv <= 5000, 'invalidVoltage')
+  check(st.ina && st.timer && !st.resetRequired && !st.alert, 'checkSupply')
+  check(st.armed || st.mv <= 150, 'discharge')
   try {
     await sendPower(d, 'VON1', mv, mode)
     const start = performance.now()
@@ -151,37 +168,37 @@ export async function enable(d: HIDDevice, mode: number, mv: number) {
           next.mode === mode &&
           next.target === mv &&
           (next.pending || (next.armed && next.continuous)),
-        '请核对电源状态和 SW2 档位',
+        'checkPowerMode',
       )
       if (next.pending && next.mv > 150) return next
       if (next.en && !next.ramp && Math.abs(next.mv - mv) <= 120) return next
       await sleep(25)
     }
-    throw new Error('输出稳定超时')
+    throw new UiError('timeout')
   } catch (e) {
     try {
       await off(d)
     } catch {
-      throw new Error('命令失败，未确认输出关断，请检查设备')
+      throw new UiError('failedOff')
     }
     throw e
   }
 }
 
 export async function enterRom(d: HIDDevice, serial: string) {
-  check(serialRE.test(serial), '请先获取设备序列号')
+  check(serialRE.test(serial), 'needSerial')
   let st = await snapshot(d)
   if (st.uptime < 500) {
     await sleep(500 - st.uptime)
     st = await snapshot(d)
   }
-  check(st.can === 4 && !st.dap, '请停止 CAN 和调试后重试')
+  check(st.can === 4 && !st.dap, 'stopCan')
   const packet = feature('DMUPISP1')
   packet.set(encoder.encode(serial), 8)
   new DataView(packet.buffer).setUint32(40, st.uptime, true)
   try {
     await d.sendFeatureReport(0, packet)
   } catch {
-    throw new Error('设备未进入升级模式，请关闭串口、CAN 和调试客户端后重试')
+    throw new UiError('noRom')
   }
 }

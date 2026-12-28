@@ -60,6 +60,8 @@ If the target has its own supply, remove the jumper between VOUT and VREF_IO.
 
 ## WebHID console
 
+The console opens in English by default. Select **EN** or **中文** in the header to switch languages without reloading. The browser remembers the selection for this site.
+
 For a local preview with a development image, build the firmware first. Use Node.js 22.12 or later and run these commands from the repository root.
 
 ```sh
@@ -70,7 +72,7 @@ npm run build
 npm run preview -- --host 127.0.0.1
 ```
 
-The [staging script](web/scripts/stage.mjs) reads `firmware/build/flash_xip/output/demo.bin` and writes the versioned image and `latest.json` to `web/public/firmware/`. The CLI can use this manifest when you run `update` without a filename.
+The [staging script](web/scripts/stage.mjs) reads `firmware/build/flash_xip/output/demo.bin` and writes the versioned image and `latest.json` to `web/public/firmware/`. The CLI can use this manifest when you run `update` without a filename. To supply release notes in both languages, run `npm run stage -- "中文更新说明" "English release notes"`. With one argument, both languages use the same text.
 
 Serve `web/dist/` over HTTPS or on localhost. The [lockfile](web/package-lock.json) pins the frontend dependencies.
 

@@ -1,13 +1,14 @@
 <script setup lang="ts">
+import { t } from './i18n'
 import type { Reading } from './hid'
 import { groups } from './pinout'
 defineProps<{ status?: Reading }>()
 const leds = ['PWR', 'OUT', 'DAP', 'TX', 'RX', '485', 'CAN', 'ERR']
-const pins = groups.map(g => g.pins.map(p => p.mark))
+const pins = groups.map((g) => g.pins.map((p) => p.mark))
 const colors = ['#a5ffab', '#ffae56', '#76d9ff', '', '', '', '#8adeff', '#ff5649']
 </script>
 <template>
-  <svg viewBox="0 0 610 324" aria-label="Debug Mini 设备示意图" class="art" role="img">
+  <svg viewBox="0 0 610 324" :aria-label="t('illustration')" class="art" role="img">
     <defs>
       <linearGradient id="surface" x1="0" y1="0" x2=".84" y2="1">
         <stop stop-color="#55575b" />

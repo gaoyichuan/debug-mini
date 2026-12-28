@@ -305,6 +305,13 @@ h1 {
   margin-top: 20px;
   align-items: start;
 }
+.panel-head {
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+.connection-line span:last-child {
+  text-align: right;
+}
 .position,
 .readings > div > span {
   font-size: 12px;
@@ -409,7 +416,7 @@ h1 {
   display: grid;
   align-items: center;
   width: 100%;
-  grid-template-columns: 18% 22% 9% minmax(0, 1fr) 38px;
+  grid-template-columns: 18% 22% 9% minmax(0, 1fr) 52px;
   text-align: left;
   gap: 3px;
   padding: 10px 13px;
@@ -657,12 +664,18 @@ button.wire-row.lit {
     padding: 14px;
   }
   .wire-row {
-    grid-template-columns: 19% 20% 8% 1fr 28px;
+    grid-template-columns: 17% 20% 6% 1fr 44px;
     font-size: 12px;
     padding: 9px 6px;
   }
   .wire-row code {
     font-size: 12px;
+  }
+  .wire-row small {
+    font-size: 10px;
+  }
+  .safety {
+    flex-wrap: wrap;
   }
   .position,
   .captions {
@@ -690,6 +703,14 @@ button.wire-row.lit {
 @media (max-width: 369px) {
   .compact-target,
   .compact-target strong {
+    font-size: 11px;
+  }
+  .identity {
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .wire-row,
+  .wire-row code {
     font-size: 11px;
   }
   .label {

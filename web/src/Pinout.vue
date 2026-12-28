@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { t, type MessageKey } from './i18n'
 import { computed, onDeactivated, ref, shallowRef } from 'vue'
 import {
   Cable,
@@ -17,7 +18,7 @@ import { type Reading } from './hid'
 import { groups, guides, defaultGuide, describe, includesPin, type Guide, type Pin } from './pinout'
 
 const props = defineProps<{ status?: Reading; busy: boolean; supported: boolean }>()
-const emit = defineEmits<{ connect: []; toast: [message: string] }>()
+const emit = defineEmits<{ connect: []; toast: [message: MessageKey] }>()
 const markings = ref(false)
 const filter = shallowRef<Guide>()
 const selected = shallowRef(groups[0].pins[1])
@@ -63,11 +64,20 @@ function chooseWire(p: Pin) {
 function name(p: Pin) {
   return markings.value ? p.mark : describe(p, filter.value?.label ?? '').name
 }
+function target(p: Pin) {
+  return typeof p.target === 'string' ? p.target : t(p.target.key)
+}
+function isJumper(p: Pin) {
+  return typeof p.target !== 'string' && (p.target.key === 'jumper1' || p.target.key === 'jumper3')
+}
+function guideName(g: Guide) {
+  return g.label === 'supply' ? t('supply') : g.label
+}
 function arrow(p: Pin) {
-  if (p.direction === '输入') return '←'
-  if (p.direction === '输出' || p.direction === '开漏') return '→'
-  if (p.direction === '共地') return '—'
-  if (p.direction === '预留') return ''
+  if (p.direction === 'input') return '←'
+  if (p.direction === 'output' || p.direction === 'openDrain') return '→'
+  if (p.direction === 'commonGround') return '—'
+  if (p.direction === 'reserved') return ''
   return '↔'
 }
 const wires = computed(() => {
@@ -81,19 +91,19 @@ const wires = computed(() => {
 const copied = ref(false)
 async function copyList() {
   const text = [
-    'Debug Mini · ' + guide.value.label + ' 接线（左侧为探针）',
+    t('clipboardTitle', { name: guideName(guide.value) }),
     ...wires.value.map((w) =>
-      [w.id, w.name, arrow(w), w.target, w.optional ? '（可选）' : ''].join(' ').trim(),
+      [w.id, w.name, arrow(w), target(w), w.optional ? '(' + t('optional') + ')' : ''].join(' ').trim(),
     ),
-    guide.value.tip,
+    t(guide.value.tip),
   ].join('\n')
   try {
     await navigator.clipboard.writeText(text)
     copied.value = true
     window.setTimeout(() => (copied.value = false), 1400)
-    emit('toast', '已复制接线清单')
+    emit('toast', 'copied')
   } catch {
-    window.prompt('复制接线清单', text)
+    window.prompt(t('copyWiring'), text)
   }
 }
 </script>
@@ -101,29 +111,29 @@ async function copyList() {
 <template>
   <div class="pinout">
     <div class="heading">
-      <h1>引脚接线图</h1>
-      <p>顶盖朝上，USB-C 在上方，排针朝向自己。点击引脚查看接法，断电后再接线。</p>
+      <h1>{{ t('pinTitle') }}</h1>
+      <p>{{ t('pinIntro') }}</p>
     </div>
     <div class="toolbar">
-      <div class="filters" role="group" aria-label="高亮接线方案">
-        <button :aria-pressed="!filter" @click="chooseGuide()">全部</button>
+      <div class="filters" role="group" :aria-label="t('highlight')">
+        <button :aria-pressed="!filter" @click="chooseGuide()">{{ t('all') }}</button>
         <button v-for="g in guides" :key="g.label" :aria-pressed="filter === g" @click="chooseGuide(g)">
-          {{ g.label }}
+          {{ guideName(g) }}
         </button>
       </div>
-      <label class="silk"><input type="checkbox" v-model="markings" /><span />外壳丝印</label>
+      <label class="silk"><input type="checkbox" v-model="markings" /><span />{{ t('markings') }}</label>
       <div class="compact-target">
-        <strong>{{ detail.id }}</strong> {{ detail.name }} {{ arrow(detail) }} {{ detail.target }}
+        <strong>{{ detail.id }}</strong> {{ detail.name }} {{ arrow(detail) }} {{ target(detail) }}
       </div>
     </div>
     <div v-if="powered" class="safety powered" role="status">
-      <TriangleAlert />VOUT 已开启或正在启动，接线前请先关闭输出。<a href="#control">输出控制</a>
+      <TriangleAlert />{{ t('liveWarning') }}<a href="#control">{{ t('outputControl') }}</a>
     </div>
-    <section class="diagram" aria-label="30 针排针位置图">
+    <section class="diagram" :aria-label="t('diagram')">
       <div class="board-edge">
-        <span class="side">30 针<b>·</b> 2.54 mm</span>
+        <span class="side">{{ t('count30') }}<b>·</b> 2.54 mm</span>
         <span class="usb"><ArrowUp /> USB-C</span>
-        <span class="first"><i /> 1 脚在各组左上角</span>
+        <span class="first"><i /> {{ t('firstPin') }}</span>
       </div>
       <div class="headers" @pointerleave="hovered = undefined">
         <div
@@ -134,7 +144,7 @@ async function copyList() {
         >
           <div class="bank-title">
             <span
-              ><small>{{ ['左', '中', '右'][bank] }}</small
+              ><small>{{ [t('left'), t('center'), t('right')][bank] }}</small
               >{{ g.id }}</span
             >{{ g.title }}<span>2 × {{ g.pins.length / 2 }}</span>
           </div>
@@ -153,7 +163,9 @@ async function copyList() {
                   optional: filter?.optional.includes(p),
                 }"
                 :aria-pressed="selected === p"
-                :aria-label="p.id + ' ' + describe(p, filter?.label ?? '').name + '，丝印 ' + p.mark"
+                :aria-label="
+                  p.id + ' ' + describe(p, filter?.label ?? '').name + ' · ' + t('label') + ' ' + p.mark
+                "
                 @pointerenter="
                   (e) => {
                     if (e.pointerType === 'mouse') hovered = p
@@ -172,34 +184,35 @@ async function copyList() {
         </div>
       </div>
       <div class="diagram-key">
-        <span><i data-kind="power" />供电</span><span><i data-kind="ref" />参考</span>
-        <span><i data-kind="gnd" />地</span><span><i data-kind="dap" />调试</span>
-        <span><i data-kind="uart" />UART</span><span><i data-kind="aux" />AUX</span>
-        <span><i data-kind="can" />CAN</span><span><i data-kind="rs485" />RS485</span>
-        <span class="row-hint">{{
-          filter?.optional.length ? '虚线为可选接线' : '上排奇数 · 下排偶数'
-        }}</span>
+        <span><i data-kind="power" />{{ t('supply') }}</span
+        ><span><i data-kind="ref" />{{ t('reference') }}</span>
+        <span><i data-kind="gnd" />{{ t('ground') }}</span
+        ><span><i data-kind="dap" />{{ t('debug') }}</span> <span><i data-kind="uart" />UART</span
+        ><span><i data-kind="aux" />AUX</span> <span><i data-kind="can" />CAN</span
+        ><span><i data-kind="rs485" />RS485</span>
+        <span class="row-hint">{{ t(filter?.optional.length ? 'dashed' : 'oddEven') }}</span>
       </div>
     </section>
 
     <div class="details">
       <section class="panel inspector">
         <div class="panel-head">
-          <h2><MousePointer2 />引脚详情</h2>
+          <h2><MousePointer2 />{{ t('details') }}</h2>
           <span class="position"
-            >{{ detail.port }} · {{ detail.num % 2 ? '上排' : '下排' }} · 左起第 {{ column }} 列</span
+            >{{ detail.port }} · {{ t(detail.num % 2 ? 'rowTop' : 'rowBottom') }} ·
+            {{ t('column', { n: column }) }}</span
           >
         </div>
         <div class="identity" aria-live="polite">
           <strong>{{ detail.id }}</strong>
           <h3>{{ detail.name }}</h3>
-          <span class="tag">{{ detail.direction }}</span>
+          <span class="tag">{{ t(detail.direction) }}</span>
         </div>
         <div class="pin-net">
           <span
-            >丝印 <code>{{ detail.mark }}</code></span
+            >{{ t('label') }} <code>{{ detail.mark }}</code></span
           ><span
-            >网络 <code>{{ detail.net }}</code></span
+            >{{ t('net') }} <code>{{ detail.net }}</code></span
           >
         </div>
         <div class="connection-line">
@@ -207,24 +220,24 @@ async function copyList() {
           <ArrowRight v-if="arrow(detail) === '→'" /><ArrowLeft v-else-if="arrow(detail) === '←'" />
           <MoveHorizontal v-else-if="arrow(detail) === '↔'" /><b v-else>—</b>
           <span
-            >{{ detail.target.startsWith('J3-') || detail.direction === '预留' ? '' : '目标板 '
-            }}{{ detail.target }}</span
+            >{{ isJumper(detail) || detail.direction === 'reserved' ? '' : t('target') + ' '
+            }}{{ target(detail) }}</span
           >
         </div>
-        <p class="pin-note">{{ detail.note }}</p>
+        <p class="pin-note">{{ t(detail.note) }}</p>
         <div class="readings">
           <div class="panel-head">
-            <h2><Activity />电压读数</h2>
+            <h2><Activity />{{ t('voltages') }}</h2>
             <button
               v-if="!status && supported"
               class="text-link"
               :disabled="busy"
               @click="emit('connect')"
             >
-              <Cable />连接设备
+              <Cable />{{ t('connect') }}
             </button>
-            <a v-else-if="status" href="#control" class="text-link">输出控制 →</a>
-            <span v-else>离线查看</span>
+            <a v-else-if="status" href="#control" class="text-link">{{ t('outputControl') }} →</a>
+            <span v-else>{{ t('offlineView') }}</span>
           </div>
           <div class="rail-grid">
             <div v-for="r in rails" :key="r.id">
@@ -237,16 +250,15 @@ async function copyList() {
 
       <section class="panel guide">
         <div class="panel-head">
-          <h2><ListChecks />{{ guide.label }} 接线清单</h2>
+          <h2><ListChecks />{{ t('wireTitle', { name: guideName(guide) }) }}</h2>
           <button class="text-link" @click="copyList">
-            <Check v-if="copied" /><Copy v-else />复制接线
+            <Check v-if="copied" /><Copy v-else />{{ t('copyWiring') }}
           </button>
         </div>
-        <p class="hint">{{ guide.tip }}</p>
+        <p class="hint">{{ t(guide.tip) }}</p>
         <div class="wire-row captions">
-          <span>针号</span><span>信号</span><span /><span>{{
-            guide.label === '供电' ? '连接位置' : '目标板'
-          }}</span
+          <span>{{ t('pin') }}</span><span>{{ t('signal') }}</span
+          ><span /><span>{{ t(guide.label === 'supply' ? 'destination' : 'target') }}</span
           ><span />
         </div>
         <button
@@ -258,14 +270,14 @@ async function copyList() {
         >
           <code>{{ w.id }}</code><span>{{ w.name }}</span
           ><b>{{ arrow(w) }}</b
-          ><span>{{ w.target }}</span>
-          <small v-if="w.optional">可选</small>
+          ><span>{{ target(w) }}</span>
+          <small v-if="w.optional">{{ t('optional') }}</small>
         </button>
       </section>
     </div>
     <div class="safety">
       <TriangleAlert />
-      <span>目标板自供电时，J3-1 和 J3-2 留空，移除 VOUT 与 VREF_IO 之间的跳帽。</span>
+      <span>{{ t('selfPowered') }}</span>
     </div>
   </div>
 </template>

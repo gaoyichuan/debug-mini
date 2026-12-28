@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { t, language, errorMessage, UiError, type Message } from './i18n'
 import { computed, onMounted, ref, shallowRef } from 'vue'
 import {
   Cable,
@@ -31,9 +32,9 @@ const release = ref<Release>()
 const local = shallowRef<Firmware>()
 const fileInput = ref<HTMLInputElement>()
 const loading = ref(false)
-const error = ref('')
+const error = ref<Message>()
 const progress = ref(0)
-const detail = ref('')
+const detail = ref<Message>()
 const manual = ref(false)
 const phase = ref<'ready' | 'prepare' | 'rom' | 'write' | 'return' | 'done'>('ready')
 let image: Firmware | undefined
@@ -41,19 +42,17 @@ let serial: string | undefined
 const target = computed(() => local.value ?? release.value)
 const current = computed(() => props.info?.version && props.info.version === target.value?.version)
 const idle = computed(() => phase.value === 'ready' || phase.value === 'done')
-function explain(e: unknown) {
-  error.value =
-    e instanceof DOMException
-      ? 'USB 访问失败。请检查设备连接、权限及其他程序占用情况。'
-      : e instanceof Error
-        ? e.message
-        : '操作失败，请重试'
-}
+const notes = computed(() => {
+  const r = release.value
+  if (local.value) return local.value.name
+  const note = language.value === 'en' ? r?.changelogEn || r?.changelog : r?.changelog || r?.changelogEn
+  return note || t('useBin')
+})
 function reset() {
   phase.value = 'ready'
   emit('lock', false)
-  error.value = ''
-  detail.value = ''
+  error.value = undefined
+  detail.value = undefined
   progress.value = 0
 }
 function useOnline() {
@@ -72,7 +71,7 @@ async function refresh() {
     release.value = await latest()
   } catch {
     release.value = undefined
-    error.value = '在线版本暂不可用，可以直接选择本地 BIN 文件。'
+    error.value = 'unavailable'
   } finally {
     loading.value = false
   }
@@ -86,10 +85,10 @@ async function pick() {
   reset()
   loading.value = true
   try {
-    if (file.size > 1048576) throw new Error('请选择小于 1 MiB 的固件文件')
+    if (file.size > 1048576) throw new UiError('tooLarge')
     local.value = firmware(await file.arrayBuffer(), file.name)
   } catch (e) {
-    explain(e)
+    error.value = errorMessage(e)
   } finally {
     loading.value = false
   }
@@ -98,27 +97,27 @@ async function start() {
   const d = props.device
   serial = manual.value ? undefined : props.info?.serial
   if (!manual.value && (!d || !serial)) return
-  error.value = ''
+  error.value = undefined
   phase.value = 'prepare'
   emit('lock', true)
-  detail.value = '准备固件'
+  detail.value = 'preparing'
   try {
     image = local.value ?? (await download(release.value!))
     if (!manual.value && d && serial) {
-      detail.value = '设备正在关闭输出并进入升级模式'
+      detail.value = 'enteringRom'
       await enterRom(d, serial)
       await props.detach()
       await sleep(850)
     }
     phase.value = 'rom'
-    detail.value = '请选择 Boot ROM Open'
+    detail.value = 'pickRom'
   } catch (e) {
     reset()
-    explain(e)
+    error.value = errorMessage(e)
   }
 }
 async function reconnect(automatic: boolean) {
-  error.value = ''
+  error.value = undefined
   try {
     if (automatic && serial) {
       for (let i = 0; i < 20; i++) {
@@ -143,19 +142,19 @@ async function reconnect(automatic: boolean) {
     if (!props.device) return
     if (!props.info || props.info.version !== image?.version) {
       await props.detach()
-      throw new Error('已完成写入，未能确认运行版本，请重新连接检查。')
+      throw new UiError('checkVersion')
     }
     phase.value = 'done'
     emit('lock', false)
     manual.value = false
-    detail.value = '设备已重启，运行版本 ' + props.info.version
+    detail.value = { key: 'rebooted', values: { version: props.info.version } }
   } catch (e) {
-    explain(e)
+    error.value = errorMessage(e)
   }
 }
 const returning = ref(false)
 async function program() {
-  error.value = ''
+  error.value = undefined
   try {
     const d = await choose(romFilter)
     if (!d || !image) return
@@ -166,13 +165,13 @@ async function program() {
     })
     phase.value = 'return'
     progress.value = 100
-    detail.value = '固件已写入并校验，等待重新连接'
+    detail.value = 'verified'
     returning.value = !!serial
     if (serial) await reconnect(true)
   } catch (e) {
     phase.value = 'rom'
-    detail.value = '请重新选择 Boot ROM Open'
-    explain(e)
+    detail.value = 'repickRom'
+    error.value = errorMessage(e)
   } finally {
     returning.value = false
   }
@@ -182,28 +181,26 @@ async function program() {
   <div class="sub-wrap">
     <div class="sub-head">
       <div>
-        <h1>固件升级</h1>
-        <p>从发布站点获取版本，或选择本地固件，通过 USB 更新设备。</p>
+        <h1>{{ t('updateFirmware') }}</h1>
+        <p>{{ t('updateIntro') }}</p>
       </div>
       <button class="outline" :disabled="!idle || loading" @click="refresh">
-        <RefreshCw :class="{ spin: loading }" />检查更新
+        <RefreshCw :class="{ spin: loading }" />{{ t('checkUpdates') }}
       </button>
     </div>
     <section class="panel firmware">
       <div class="versions">
         <div>
-          <span><CircuitBoard />当前固件</span
-          ><strong>{{ info?.version ?? (device ? '旧版固件' : '未连接') }}</strong>
-          <small>{{
-            info?.serial ?? (device ? '请用 CLI 或 BOOT 模式完成首次更新' : '连接 Debug Mini 后读取版本')
-          }}</small>
+          <span><CircuitBoard />{{ t('installed') }}</span
+          ><strong>{{ info?.version ?? t(device ? 'legacy' : 'offline') }}</strong>
+          <small>{{ info?.serial ?? t(device ? 'initialUpdate' : 'connectVersion') }}</small>
         </div>
         <ChevronRight />
         <div>
-          <span><CloudDownload />{{ local ? '本地版本' : '在线版本' }}</span
+          <span><CloudDownload />{{ t(local ? 'localVersion' : 'onlineVersion') }}</span
           ><strong>{{ target?.version ?? '—' }}</strong>
           <small
-            >{{ local?.name ?? release?.file ?? '等待固件' }}
+            >{{ local?.name ?? release?.file ?? t('waitFirmware') }}
             {{
               target ? ' · ' + ((local?.data.length ?? release!.size) / 1024).toFixed(1) + ' KiB' : ''
             }}</small
@@ -213,19 +210,19 @@ async function program() {
       <div class="update-content">
         <div v-if="idle">
           <div class="panel-head">
-            <h2><HardDriveUpload />{{ local ? '本地固件' : '版本说明' }}</h2>
-            <span v-if="current && !local" class="tag good"><CheckCircle2 />已是当前版本</span>
+            <h2><HardDriveUpload />{{ t(local ? 'localFile' : 'releaseNotes') }}</h2>
+            <span v-if="current && !local" class="tag good"><CheckCircle2 />{{ t('upToDate') }}</span>
             <a v-if="!local && release" class="text-link" :href="releaseUrl(release)" download
-              ><Download />下载 BIN</a
+              ><Download />{{ t('downloadBin') }}</a
             >
           </div>
-          <p>{{ local ? local.name : release?.changelog || '可选择本地 .bin 文件进行更新。' }}</p>
+          <p>{{ notes }}</p>
           <div class="file-row">
             <input hidden type="file" ref="fileInput" accept=".bin" @change="pick" />
             <button class="outline" :disabled="loading" @click="fileInput?.click()">
-              <FileUp />{{ local ? '更换文件' : '选择本地 BIN' }}
+              <FileUp />{{ t(local ? 'changeFile' : 'selectBin') }}
             </button>
-            <button v-if="local" class="text-link" @click="useOnline">使用在线版本</button>
+            <button v-if="local" class="text-link" @click="useOnline">{{ t('useRelease') }}</button>
           </div>
         </div>
         <div v-else class="update-steps">
@@ -234,34 +231,29 @@ async function program() {
               <LoaderCircle
                 v-if="phase === 'write' || phase === 'prepare' || returning"
                 class="spin"
-              /><Cable v-else />{{ detail }}
+              /><Cable v-else />{{ detail && t(detail) }}
             </h2>
             <code>{{ progress }}%</code>
           </div>
           <progress max="100" :value="progress"></progress>
           <p v-if="phase === 'rom'">
-            升级模式使用独立的 USB 设备。点击下方按钮，在浏览器中选择 Boot ROM Open
-            并授权，随后自动写入和校验。
+            {{ t('romPrompt') }}
           </p>
-          <p v-else-if="phase === 'write'">正在通过 USB 更新设备，请勿拔线或关闭页面。</p>
-          <p v-else-if="phase === 'return'">如浏览器未自动恢复连接，请重新选择 Debug Mini 以读取版本。</p>
+          <p v-else-if="phase === 'write'">{{ t('keepConnected') }}</p>
+          <p v-else-if="phase === 'return'">{{ t('reconnectHint') }}</p>
         </div>
-        <div v-if="error" role="alert" class="alert"><TriangleAlert />{{ error }}</div>
-        <div v-if="phase === 'done'" class="success"><CheckCircle2 />{{ detail }}</div>
+        <div v-if="error" role="alert" class="alert"><TriangleAlert />{{ t(error) }}</div>
+        <div v-if="phase === 'done'" class="success"><CheckCircle2 />{{ detail && t(detail) }}</div>
         <div v-if="idle" class="advice">
-          <TriangleAlert /><span>{{
-            manual
-              ? '按住 BOOT 插入 USB，松开后仅保留一个待更新的 Boot ROM Open。ROM 无序列号，务必选对设备。'
-              : '请停止串口传输、调试和 CAN。升级时设备自动关闭输出，重启后按 SW2 档位供电。'
-          }}</span>
+          <TriangleAlert /><span>{{ t(manual ? 'recoveryAdvice' : 'upgradeAdvice') }}</span>
         </div>
       </div>
       <div class="update-actions">
         <template v-if="idle">
           <button v-if="!device" class="text-link" @click="toggleBoot">
-            <RotateCcw />{{ manual ? '返回常规升级' : 'BOOT 恢复模式' }}
+            <RotateCcw />{{ t(manual ? 'standardUpdate' : 'recovery') }}
           </button>
-          <button v-else-if="!info" class="text-link" @click="toggleBoot">断开并使用 BOOT 模式</button>
+          <button v-else-if="!info" class="text-link" @click="toggleBoot">{{ t('enterBoot') }}</button>
           <span v-else />
           <button
             v-if="!device && !manual"
@@ -269,7 +261,7 @@ async function program() {
             :disabled="busy || !supported"
             @click="emit('connect')"
           >
-            <Cable />连接设备
+            <Cable />{{ t('connect') }}
           </button>
           <button
             v-else
@@ -277,18 +269,20 @@ async function program() {
             :disabled="!target || (!manual && !info) || loading || busy || !supported"
             @click="start"
           >
-            <HardDriveUpload />{{ manual ? '准备恢复' : current ? '重新安装' : '开始升级' }}
+            <HardDriveUpload />{{ t(manual ? 'prepareRecovery' : current ? 'reinstall' : 'startUpdate') }}
           </button>
         </template>
         <template v-else-if="phase === 'rom'">
-          <button class="text-link" @click="reset">退出升级流程</button>
-          <button class="primary" @click="program"><Cable />选择 ROM 并写入</button>
+          <button class="text-link" @click="reset">{{ t('exitUpdate') }}</button>
+          <button class="primary" @click="program"><Cable />{{ t('pickAndWrite') }}</button>
         </template>
         <template v-else-if="phase === 'return' && !returning">
-          <button class="text-link" @click="reset">稍后检查</button>
-          <button class="primary" @click="reconnect(false)">重新连接</button>
+          <button class="text-link" @click="reset">{{ t('later') }}</button>
+          <button class="primary" @click="reconnect(false)">{{ t('reconnect') }}</button>
         </template>
-        <button v-else disabled class="primary"><LoaderCircle class="spin" />处理中</button>
+        <button v-else disabled class="primary">
+          <LoaderCircle class="spin" />{{ t('processing') }}
+        </button>
       </div>
     </section>
   </div>

@@ -1,3 +1,4 @@
+import { UiError, type MessageKey } from './i18n'
 import { check, product, matches, romFilter } from './hid'
 
 export interface Release {
@@ -6,6 +7,7 @@ export interface Release {
   file: string
   size: number
   changelog: string
+  changelogEn?: string
 }
 export interface Firmware {
   data: Uint8Array
@@ -17,7 +19,7 @@ export const releaseUrl = (release: Release) => new URL(release.file, manifestUr
 
 export async function latest(): Promise<Release> {
   const response = await fetch(manifestUrl, { cache: 'no-store' })
-  check(response.ok, '无法获取在线版本')
+  check(response.ok, 'noRelease')
   const r = await response.json()
   check(
     r.product === product &&
@@ -25,7 +27,7 @@ export async function latest(): Promise<Release> {
       typeof r.file === 'string' &&
       r.file.endsWith('.bin') &&
       r.size > 0,
-    '固件清单格式有误',
+    'badManifest',
   )
   return r
 }
@@ -44,23 +46,23 @@ export function firmware(buffer: ArrayBuffer, name: string): Firmware {
       word(8) === 0x1000 &&
       word(12) === 0 &&
       word(0xc14) + 0x2c00 === buffer.byteLength,
-    '请选择完整的 Debug Mini XIP 固件 BIN',
+    'badImage',
   )
   const text = new TextDecoder('latin1').decode(buffer)
   const version = text.match(/2651-(0\.\d+\.\d+-isp)\x00/)?.[1]
-  check(version && text.includes('Debug Mini\0') && text.includes('DMUPISP1'), '固件名称或版本不匹配')
+  check(version && text.includes('Debug Mini\0') && text.includes('DMUPISP1'), 'wrongProduct')
   return { data: new Uint8Array(buffer), version, name }
 }
 
 export async function download(release: Release) {
   const response = await fetch(releaseUrl(release), { cache: 'no-store' })
-  check(response.ok, '固件下载失败，请重试')
+  check(response.ok, 'downloadFailed')
   const image = firmware(await response.arrayBuffer(), release.file)
-  check(image.version === release.version && image.data.length === release.size, '固件与版本清单不一致')
+  check(image.version === release.version && image.data.length === release.size, 'fileMismatch')
   return image
 }
 
-type Progress = (percent: number, message: string) => void
+type Progress = (percent: number, message: MessageKey) => void
 
 // HPM5300 USB ISP. Chromium supplies report ID 2 separately from the 515 bytes.
 // A response or the next read chunk can arrive before sendReport resolves.
@@ -80,7 +82,7 @@ class Rom {
     return new Promise<Uint8Array>((resolve, reject) => {
       const timer = setTimeout(() => {
         this.wake = undefined
-        reject(new Error('等待 Boot ROM 响应超时，请重新选择设备'))
+        reject(new UiError('romTimeout'))
       }, 6000)
       this.wake = (data) => {
         clearTimeout(timer)
@@ -100,9 +102,9 @@ class Rom {
   }
   private async receive(kind: number) {
     const frame = await this.next()
-    check(frame.length >= 3 && frame[0] === kind, 'Boot ROM 拒绝了请求')
+    check(frame.length >= 3 && frame[0] === kind, 'romRejected')
     const length = frame[1] | (frame[2] << 8)
-    check(length + 3 <= frame.length, 'Boot ROM 响应不完整')
+    check(length + 3 <= frame.length, 'romShort')
     if (kind === 0xa5) await this.send(0xa1)
     return frame.subarray(3, 3 + length)
   }
@@ -118,9 +120,9 @@ class Rom {
   }
   private async response(op: number) {
     const reply = await this.receive(0xa5)
-    check(reply.length >= 8 && reply[0] === op, 'Boot ROM 返回了意外的命令')
+    check(reply.length >= 8 && reply[0] === op, 'romUnexpected')
     const code = new DataView(reply.buffer, reply.byteOffset).getUint32(4, true)
-    check(!code, 'Boot ROM 命令 ' + op + ' 失败，状态码 ' + code)
+    check(!code, { key: 'romCommand', values: { op, code } })
   }
   private async write(address: number, memory: number, data: Uint8Array, progress?: (n: number) => void) {
     await this.command(4, [address, data.length, memory], 0, data.subarray(0, 496))
@@ -136,7 +138,7 @@ class Rom {
     await this.response(5)
     for (let i = 0; i < size;) {
       const next = (await this.receive(0xa5)).subarray(4)
-      check(next.length && i + next.length <= size, 'Flash 读回数据长度异常')
+      check(next.length && i + next.length <= size, 'flashLength')
       data.set(next, i)
       i += next.length
       progress(i / size)
@@ -146,24 +148,24 @@ class Rom {
   async program(image: Firmware, progress: Progress) {
     this.device.addEventListener('inputreport', this.input)
     try {
-      progress(1, '配置 Flash')
+      progress(1, 'configureFlash')
       // Load the same NOR options as the application into ILM, then configure XPI0.
       await this.write(0x200, 0, image.data.subarray(0, 12))
       await this.command(3, [XPI0, 0x200], 2)
       await this.response(3)
       // Preserve the first 1 KiB and the trailing bytes of the last 4 KiB sector.
       const span = Math.ceil((OFFSET + image.data.length) / 4096) * 4096
-      const expected = await this.read(span, (n) => progress(2 + n * 18, '读取原有扇区'))
+      const expected = await this.read(span, (n) => progress(2 + n * 18, 'readSectors'))
       expected.set(image.data, OFFSET)
       await this.write(FLASH_BASE + OFFSET, XPI0, expected.subarray(OFFSET), (n) =>
-        progress(20 + n * 54, '写入固件'),
+        progress(20 + n * 54, 'writeFirmware'),
       )
-      const actual = await this.read(span, (n) => progress(74 + n * 24, '读回校验'))
+      const actual = await this.read(span, (n) => progress(74 + n * 24, 'verifying'))
       check(
         actual.every((byte, i) => byte === expected[i]),
-        'Flash 读回校验失败，请重新写入',
+        'verifyFailed',
       )
-      progress(99, '校验通过，正在重启')
+      progress(99, 'restarting')
       await this.command(8, [0], 1)
       await this.response(8)
     } finally {
@@ -173,7 +175,7 @@ class Rom {
 }
 
 export async function flash(d: HIDDevice, image: Firmware, progress: Progress) {
-  check(matches(d, romFilter), '请在浏览器中选择 Boot ROM Open')
+  check(matches(d, romFilter), 'selectRom')
   await d.open()
   try {
     await new Rom(d).program(image, progress)

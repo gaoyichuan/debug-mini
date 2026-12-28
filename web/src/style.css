@@ -282,6 +282,36 @@ nav a.locked {
   align-items: center;
   gap: 9px;
 }
+.languages {
+  display: inline-flex;
+  padding: 3px;
+  gap: 2px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.languages button {
+  min-width: 36px;
+  min-height: 25px;
+  padding: 0 5px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--secondary);
+}
+.languages button:hover {
+  color: var(--txt);
+}
+.languages button[aria-pressed='true'] {
+  color: var(--orange);
+  background: var(--card);
+  box-shadow: 0 1px 3px #16171b17;
+}
+.rule-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 10px;
+}
 .help-btn {
   color: var(--secondary);
   font-size: 13px;
@@ -365,6 +395,7 @@ main {
   overflow: visible;
 }
 .device-copy {
+  width: 56%;
   padding: 28px 38px;
   min-width: 0;
 }
@@ -888,10 +919,16 @@ footer b {
 }
 .update-content p,
 .cli p {
+  overflow-wrap: anywhere;
   margin: 12px 0 19px;
 }
 .update-content .panel-head .text-link {
   margin-left: auto;
+}
+.file-row,
+.update-content .panel-head,
+.update-actions {
+  flex-wrap: wrap;
 }
 .file-row,
 .advice,
@@ -979,7 +1016,8 @@ progress {
   background: #1e2228;
   padding: 13px 22px;
   border-radius: 12px;
-  white-space: nowrap;
+  width: max-content;
+  max-width: calc(100vw - 32px);
   box-shadow: 0 10px 42px #0003;
 }
 .toast svg {
@@ -1040,6 +1078,14 @@ dialog::backdrop {
     gap: 12px;
   }
 }
+@media (max-width: 945px) {
+  .help-btn span {
+    display: none;
+  }
+  nav {
+    gap: 18px;
+  }
+}
 @media (max-width: 820px) {
   .wrap {
     width: calc(100% - 32px);
@@ -1056,12 +1102,7 @@ dialog::backdrop {
   .hero h1 {
     font-size: 34px;
   }
-  nav {
-    gap: 18px;
-  }
-  .help-btn span {
-    display: none;
-  }
+
   .interfaces {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -1085,6 +1126,8 @@ dialog::backdrop {
   .wrap {
     width: calc(100% - 28px);
   }
+}
+@media (max-width: 760px) {
   .bar {
     height: auto;
     flex-wrap: wrap;
@@ -1112,6 +1155,8 @@ dialog::backdrop {
   nav a .lucide {
     width: 16px;
   }
+}
+@media (max-width: 660px) {
   main {
     padding-top: 14px;
   }
@@ -1119,6 +1164,7 @@ dialog::backdrop {
     min-height: 178px;
   }
   .device-copy {
+    width: 100%;
     padding: 21px 18px;
   }
   .device-copy > .primary,
@@ -1305,6 +1351,63 @@ dialog::backdrop {
 }
 @media (max-width: 460px) {
   nav a .lucide {
+    display: none;
+  }
+}
+@media (max-width: 420px) {
+  .bar .divider {
+    display: none;
+  }
+  .bar .tools {
+    gap: 6px;
+  }
+  .languages button {
+    min-width: 32px;
+  }
+  .brand {
+    font-size: 18px;
+    gap: 7px;
+  }
+  .bar .plain {
+    width: 24px;
+  }
+  .scope .panel-head,
+  .supply .panel-head {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .supply .tag {
+    font-size: 11px;
+  }
+  .power-actions button {
+    padding: 0 10px;
+  }
+  footer {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 360px) {
+  .brand img {
+    width: 25px;
+  }
+  .brand {
+    font-size: 16px;
+  }
+  .hero h1 {
+    font-size: 23px;
+  }
+  .hero .connect {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+  .scope .panel-head h2,
+  .supply .panel-head h2 {
+    font-size: 14px;
+  }
+  .scope .tools {
+    gap: 4px;
+  }
+  .scope .panel-head h2 .lucide {
     display: none;
   }
 }

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { t } from './i18n'
 import { computed, ref, watch } from 'vue'
 import { SlidersHorizontal, Minus, Plus, Power, PowerOff } from 'lucide-vue-next'
 import { fixed, modes, faultNames, type Reading } from './hid'
@@ -13,17 +14,18 @@ const mv = computed(() => (manual.value ? Math.round(Number(setpoint.value) * 10
 const valid = computed(() => mv.value >= 1800 && mv.value <= 5000)
 const message = computed(() => {
   const st = props.status
-  if (!st) return '连接设备后可控制输出'
-  if (st.resetRequired) return faultNames[st.fault] + ' · 请检查电源并复位设备'
-  if (st.alert || st.currentWarning) return '电流告警 · 额定 500 mA，750 mA 告警，1 A 关断'
-  if (mode.value === 3) return '请检查 SW2 档位'
-  if (!st.timer || !st.ina) return '请检查电源监测状态'
-  if (st.pending) return '正在等待 VOUT 降至 150 mV 以内，随后自动启动'
-  if (st.ramp) return '正在调节输出电压'
-  if (!st.armed && st.mv > 150) return '请等待 VOUT 降至 150 mV 以内'
-  if (st.fault) return '上次关断 · ' + (faultNames[st.fault] ?? st.fault) + '，可重新开启'
-  if (!manual.value) return '电压由实体开关 SW2 决定'
-  return active.value ? '在线改压时保持供电，每 2 ms 调整 20 mV' : '页面关闭后仍保持供电'
+  if (!st) return t('connectFirst')
+  const fault = t(faultNames[st.fault] ?? 'fault')
+  if (st.resetRequired) return t('resetFault', { fault })
+  if (st.alert || st.currentWarning) return t('currentWarning')
+  if (mode.value === 3) return t('checkSwitch')
+  if (!st.timer || !st.ina) return t('checkMonitor')
+  if (st.pending) return t('waiting')
+  if (st.ramp) return t('ramping')
+  if (!st.armed && st.mv > 150) return t('discharge')
+  if (st.fault) return t('lastFault', { fault })
+  if (!manual.value) return t('fixedVoltage')
+  return t(active.value ? 'liveVoltage' : 'staysOn')
 })
 const canStart = computed(() => {
   const s = props.status
@@ -53,29 +55,32 @@ function step(n: number) {
 <template>
   <section class="panel supply">
     <div class="panel-head">
-      <h2><SlidersHorizontal />输出控制</h2>
+      <h2><SlidersHorizontal />{{ t('outputControl') }}</h2>
       <span :class="['tag', { good: status?.en, bad: status?.fault }]"
         ><i />{{
-          !status
-            ? '未连接'
-            : status.fault
-              ? '故障'
-              : status.en
-                ? '输出中'
-                : status.pending || status.armed
-                  ? '等待开启'
-                  : '已关闭'
+          t(
+            !status
+              ? 'offline'
+              : status.fault
+                ? 'fault'
+                : status.en
+                  ? 'running'
+                  : status.pending || status.armed
+                    ? 'pending'
+                    : 'off',
+          )
         }}</span
       >
     </div>
     <div class="field-caption">
-      <label for="mv">目标电压</label
-      ><span
-        >SW2 <b>{{ status ? modes[mode] : '—' }}</b></span
+      <label for="mv">{{ t('targetVoltage') }}</label><span
+        >SW2 <b>{{ status ? (modes[mode] ?? t('invalid')) : '—' }}</b></span
       >
     </div>
     <div class="setpoint">
-      <button title="降低 0.1 V" @click="step(-100)" :disabled="!manual || mv <= 1800"><Minus /></button>
+      <button :title="t('decrease')" @click="step(-100)" :disabled="!manual || mv <= 1800">
+        <Minus />
+      </button>
       <div>
         <input
           id="mv"
@@ -90,12 +95,14 @@ function step(n: number) {
         />
         <span>V</span>
       </div>
-      <button title="升高 0.1 V" @click="step(100)" :disabled="!manual || mv >= 5000"><Plus /></button>
+      <button :title="t('increase')" @click="step(100)" :disabled="!manual || mv >= 5000">
+        <Plus />
+      </button>
     </div>
     <input
       class="slide"
       type="range"
-      aria-label="调节目标电压"
+      :aria-label="t('adjust')"
       min="1800"
       max="5000"
       step="10"
@@ -121,13 +128,15 @@ function step(n: number) {
         { danger: !valid || status?.fault || status?.currentWarning || status?.alert },
       ]"
     >
-      {{ valid ? message : '电压范围 1.8–5 V' }}
+      {{ valid ? message : t('invalidVoltage') }}
     </p>
     <div class="power-actions">
       <button class="primary" :disabled="!canStart" @click="emit('power', mv, mode)">
-        <Power />{{ active ? '应用电压' : '开启输出' }}
+        <Power />{{ t(active ? 'apply' : 'turnOn') }}
       </button>
-      <button class="outline" :disabled="!status || busy" @click="emit('off')"><PowerOff />关闭</button>
+      <button class="outline" :disabled="!status || busy" @click="emit('off')">
+        <PowerOff />{{ t('turnOff') }}
+      </button>
     </div>
   </section>
 </template>

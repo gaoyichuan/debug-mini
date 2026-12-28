@@ -19,6 +19,7 @@ import {
   WifiOff,
   CheckCircle2,
 } from 'lucide-vue-next'
+import { t, language, setLanguage, errorMessage, UiError, type Message, type MessageKey } from './i18n'
 import DeviceArt from './DeviceArt.vue'
 import Pinout from './Pinout.vue'
 import Scope from './Scope.vue'
@@ -40,11 +41,11 @@ import {
 } from './hid'
 
 const tabs = [
-  { key: 'control', title: '设备控制', icon: LayoutDashboard },
-  { key: 'pinout', title: '引脚图', icon: CircuitBoard },
-  { key: 'firmware', title: '固件升级', icon: HardDriveUpload },
-  { key: 'cli', title: '命令行', icon: SquareTerminal },
-]
+  { key: 'control', icon: LayoutDashboard },
+  { key: 'pinout', icon: CircuitBoard },
+  { key: 'firmware', icon: HardDriveUpload },
+  { key: 'cli', icon: SquareTerminal },
+] as const
 function currentTab() {
   return tabs.find((t) => t.key === location.hash.slice(1))?.key ?? 'control'
 }
@@ -57,8 +58,8 @@ const reading = shallowRef<Reading>()
 const samples = shallowRef<Reading[]>([])
 const busy = ref(false)
 const locked = ref(false)
-const notice = ref('')
-const message = ref('')
+const notice = ref<Message>()
+const message = ref<MessageKey>()
 const copied = ref(false)
 const help = ref<HTMLDialogElement>()
 const dark = ref(false)
@@ -68,7 +69,7 @@ let timer = 0,
 
 function hash() {
   tab.value = locked.value ? 'firmware' : currentTab()
-  notice.value = ''
+  notice.value = undefined
 }
 function theme() {
   dark.value = !dark.value
@@ -76,10 +77,10 @@ function theme() {
     localStorage.setItem('mini-theme', dark.value ? 'dark' : 'light')
   } catch {}
 }
-function toast(s: string) {
+function toast(s: MessageKey) {
   message.value = s
   clearTimeout(timer)
-  timer = window.setTimeout(() => (message.value = ''), 3000)
+  timer = window.setTimeout(() => (message.value = undefined), 3000)
 }
 async function copy() {
   try {
@@ -87,7 +88,7 @@ async function copy() {
     copied.value = true
     setTimeout(() => (copied.value = false), 1600)
   } catch {
-    notice.value = '无法复制，请手动选择序列号'
+    notice.value = 'copySerialFailed'
   }
 }
 function report(st: Reading) {
@@ -102,7 +103,7 @@ function input(e: HIDInputReportEvent) {
     report(r)
     samples.value = [...samples.value.slice(-599), r]
   } catch {
-    notice.value = '收到无法识别的 HID 报文，请重新连接'
+    notice.value = 'unexpectedHid'
   }
 }
 function clear() {
@@ -120,39 +121,35 @@ async function disconnect() {
 function unplug(e: HIDConnectionEvent) {
   if (device.value && (e.device === device.value || !device.value.opened)) {
     clear()
-    if (!locked.value) notice.value = '设备连接已断开'
+    if (!locked.value) notice.value = 'disconnected'
   }
 }
 async function attach(d: HIDDevice, expected?: string) {
-  if (!matches(d) || !d.productName.startsWith(product)) throw new Error('请选择 Debug Mini 控制接口')
+  if (!matches(d) || !d.productName.startsWith(product)) throw new UiError('pickMini')
   await d.open()
   try {
     const r = await snapshot(d)
     const id = await readInfo(d)
-    if (expected && id?.serial !== expected) throw new Error('设备序列号不一致')
+    if (expected && id?.serial !== expected) throw new UiError('serialMismatch')
     info.value = id
     device.value = d
     report(r)
     d.addEventListener('inputreport', input)
-    notice.value = ''
+    notice.value = undefined
     return id
   } catch (error) {
     await d.close().catch(() => {})
     throw error
   }
 }
-function describe(error: unknown) {
-  if (error instanceof DOMException) return 'USB 通信失败，请检查权限、数据线及其他程序占用情况'
-  return error instanceof Error ? error.message : String(error)
-}
 async function action(fn: () => Promise<void>) {
   if (busy.value || locked.value) return
   busy.value = true
-  notice.value = ''
+  notice.value = undefined
   try {
     await fn()
   } catch (err) {
-    notice.value = describe(err)
+    notice.value = errorMessage(err)
   } finally {
     busy.value = false
   }
@@ -169,7 +166,7 @@ function power(mv: number, mode: number) {
     const st = await enable(d, mode, mv)
     if (device.value === d) {
       report(st)
-      toast(st.pending ? '已关断，放电后自动启动' : '输出已稳定')
+      toast(st.pending ? 'autoStart' : 'stable')
     }
   })
 }
@@ -179,14 +176,14 @@ function stop() {
     const st = await off(d)
     if (device.value === d) {
       report(st)
-      toast('输出已关闭，请留意残压')
+      toast('stopped')
     }
   })
 }
 function lock(v: boolean) {
   locked.value = v
   if (v) {
-    notice.value = ''
+    notice.value = undefined
     tab.value = 'firmware'
   }
 }
@@ -200,9 +197,12 @@ const stats = computed(() => {
   const r = reading.value
   return [
     ['CPU', r ? r.cpu / 1e6 + ' MHz' : '—'],
-    ['DAP', r ? (r.dap ? '已启用' : r.dapRef ? '就绪' : '无参考电压') : '—'],
-    ['UART / AUX', r ? (r.ioRef ? '参考有效' : '无参考电压') : '—'],
-    ['CAN-FD', r ? (r.canFault ? '故障 ' + r.canFault : canStates[r.can]) : '—'],
+    ['DAP', r ? (r.dap ? t('enabled') : r.dapRef ? t('ready') : t('noRef')) : '—'],
+    ['UART / AUX', r ? (r.ioRef ? t('refValid') : t('noRef')) : '—'],
+    [
+      'CAN-FD',
+      r ? (r.canFault ? t('canFault', { code: r.canFault }) : t(canStates[r.can] ?? 'invalid')) : '—',
+    ],
     ['CAN TX / RX', r ? r.tx + ' / ' + r.rx : '—'],
   ]
 })
@@ -227,7 +227,7 @@ onMounted(() => {
       Date.now() - lastReport > 3500 &&
       !document.hidden
     ) {
-      notice.value = '遥测已中断，请重新连接并确认输出状态'
+      notice.value = 'lost'
       disconnect()
     }
   }, 1000)
@@ -246,19 +246,40 @@ onUnmounted(() => {
     <header class="top">
       <div class="wrap bar">
         <a href="#control" class="brand"><img src="/mini.svg" alt="" width="32" />Debug Mini</a>
-        <nav>
+        <nav :aria-label="t('navigation')">
           <a
-            v-for="t in tabs"
-            :key="t.key"
-            :href="'#' + t.key"
-            :class="{ active: tab === t.key, locked }"
-            :aria-current="tab === t.key ? 'page' : undefined"
-            ><component :is="t.icon" />{{ t.title }}</a
+            v-for="item in tabs"
+            :key="item.key"
+            :href="'#' + item.key"
+            :class="{ active: tab === item.key, locked }"
+            :aria-current="tab === item.key ? 'page' : undefined"
+            ><component :is="item.icon" />{{ t(item.key) }}</a
           >
         </nav>
         <div class="tools">
-          <button class="help-btn" @click="help?.showModal()"><CircleHelp /><span>使用帮助</span></button
-          ><span class="divider" /><button class="plain" aria-label="切换主题" @click="theme">
+          <div class="languages" role="group" :aria-label="t('language')">
+            <button
+              lang="en"
+              aria-label="English"
+              :aria-pressed="language === 'en'"
+              @click="setLanguage('en')"
+            >
+              EN
+            </button>
+            <button
+              lang="zh-CN"
+              aria-label="简体中文"
+              :aria-pressed="language === 'zh-CN'"
+              @click="setLanguage('zh-CN')"
+            >
+              中文
+            </button>
+          </div>
+          <span class="divider" />
+          <button class="help-btn" :aria-label="t('help')" @click="help?.showModal()">
+            <CircleHelp /><span>{{ t('help') }}</span>
+          </button>
+          <button class="plain" :aria-label="t('theme')" @click="theme">
             <Sun v-if="dark" /><Moon v-else />
           </button>
         </div>
@@ -266,21 +287,17 @@ onUnmounted(() => {
     </header>
     <main class="wrap">
       <div v-if="!supported && tab !== 'pinout'" class="alert">
-        <WifiOff />{{
-          !secure
-            ? 'WebHID 需要 HTTPS 或 localhost，请通过静态服务器访问。'
-            : '此浏览器不支持 WebHID，请使用桌面 Chrome、Edge 或命令行。'
-        }}
+        <WifiOff />{{ t(!secure ? 'secureOrigin' : 'unsupported') }}
       </div>
       <div v-if="notice" class="alert" role="alert">
-        <TriangleAlert />{{ notice
-        }}<button class="plain" aria-label="关闭提示" @click="notice = ''"><X /></button>
+        <TriangleAlert />{{ t(notice)
+        }}<button class="plain" :aria-label="t('dismiss')" @click="notice = undefined"><X /></button>
       </div>
       <template v-if="tab === 'control'">
         <div class="hero">
           <div class="device-copy">
             <div class="connection" :class="{ online: device }">
-              <i />{{ device ? '已连接' : '未连接' }} <span /> USB HID
+              <i />{{ t(device ? 'connected' : 'offline') }} <span /> USB HID
               <template v-if="device"><span /> {{ uptime }}</template>
             </div>
             <h1>
@@ -288,12 +305,12 @@ onUnmounted(() => {
             </h1>
             <div class="id-line" v-if="info">
               <code>SN&nbsp; {{ info.serial }}</code
-              ><button class="plain" title="复制序列号" @click="copy">
+              ><button class="plain" :title="t('copySerial')" @click="copy">
                 <Check v-if="copied" /><Copy v-else />
               </button>
             </div>
-            <p v-else-if="device">当前固件未提供 INFO，仍可监测和控制输出。</p>
-            <p v-else>接入 USB 数据线，在浏览器中选择 <span class="nowrap">Debug Mini</span>。</p>
+            <p v-else-if="device">{{ t('noInfo') }}</p>
+            <p v-else>{{ t('connectHint') }}</p>
             <button
               v-if="!device"
               class="primary connect"
@@ -301,15 +318,15 @@ onUnmounted(() => {
               :disabled="busy || !supported"
             >
               <LoaderCircle v-if="busy" class="spin" /><Cable v-else />{{
-                busy ? '正在连接' : '连接设备'
+                t(busy ? 'connecting' : 'connect')
               }}
             </button>
             <button v-else class="disconnect" @click="disconnect" :disabled="busy">
-              <Unplug />断开连接
+              <Unplug />{{ t('disconnect') }}
             </button>
           </div>
           <div class="grid-art"><i /><i /><i /><i /></div>
-          <a class="art-link" href="#pinout" title="查看引脚接线图" aria-label="查看引脚接线图">
+          <a class="art-link" href="#pinout" :title="t('viewPinout')" :aria-label="t('viewPinout')">
             <DeviceArt :status="reading" />
           </a>
         </div>
@@ -318,7 +335,7 @@ onUnmounted(() => {
           <Power :status="reading" :busy="busy" @power="power" @off="stop" />
         </div>
         <section class="panel interfaces">
-          <h2><Cpu />接口状态</h2>
+          <h2><Cpu />{{ t('interfaces') }}</h2>
           <div v-for="[k, v] in stats" :key="k">
             <span>{{ k }}</span><b>{{ v }}</b>
           </div>
@@ -349,32 +366,25 @@ onUnmounted(() => {
       </KeepAlive>
     </main>
     <footer class="wrap">
-      <span>Debug Mini <b>·</b> Rev2651</span><span>WebHID <b>·</b> 数据仅在本机处理</span>
+      <span>Debug Mini <b>·</b> Rev2651</span><span>WebHID <b>·</b> {{ t('privacy') }}</span>
     </footer>
-    <div v-if="message" class="toast" role="status"><CheckCircle2 />{{ message }}</div>
+    <div v-if="message" class="toast" role="status"><CheckCircle2 />{{ t(message) }}</div>
     <dialog ref="help" @click.self="help?.close()">
       <div class="dialog-body">
         <div class="panel-head">
-          <h2><CircleHelp />使用帮助</h2>
-          <button class="plain" @click="help?.close()" aria-label="关闭"><X /></button>
+          <h2><CircleHelp />{{ t('help') }}</h2>
+          <button class="plain" @click="help?.close()" :aria-label="t('close')"><X /></button>
         </div>
-        <h3>连接设备</h3>
-        <p>
-          使用桌面版 Chrome 或 Edge，通过 HTTPS 或 localhost 访问。接入 USB 数据线，点击「连接设备」，选择
-          Debug Mini。Linux 需要 <a href="./70-debug-mini.rules" download>应用规则</a> 和
-          <a href="./70-debug-mini-isp.rules" download>升级规则</a>，安装到 /etc/udev/rules.d/
-          后重载并重新插拔。
+        <h3>{{ t('connect') }}</h3>
+        <p>{{ t('helpConnection') }}</p>
+        <p class="rule-links">
+          <a href="./70-debug-mini.rules" download>{{ t('appRule') }}</a>
+          <a href="./70-debug-mini-isp.rules" download>{{ t('romRule') }}</a>
         </p>
-        <h3>控制输出</h3>
-        <p>
-          3V3 和 5V 档上电自动输出。若需默认关闭，请在接入前拨至 ADJ。独立供电的目标应断开
-          VOUT。关闭网页后仍保持输出。固定档互切和 ADJ 在线改压时保持供电，拨入 ADJ 后关闭输出。
-        </p>
-        <h3>更新固件</h3>
-        <p>
-          移除负载并选 ADJ，关闭调试器、串口和 CAN 客户端。仅保留一台待升级设备。升级时需再次选择 Boot ROM
-          Open，校验完成前不要拔线。旧固件可使用 CLI 或按住 BOOT 接入后选择恢复模式。
-        </p>
+        <h3>{{ t('outputControl') }}</h3>
+        <p>{{ t('helpOutput') }}</p>
+        <h3>{{ t('updateFirmware') }}</h3>
+        <p>{{ t('helpUpdate') }}</p>
       </div>
     </dialog>
   </div>

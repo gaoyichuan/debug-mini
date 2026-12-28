@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { t } from './i18n'
 import { computed, ref, shallowRef, watch } from 'vue'
 import { Activity, Download, Pause, Play, ChartNoAxesCombined, ChevronDown } from 'lucide-vue-next'
 import type { Reading } from './hid'
@@ -59,33 +60,33 @@ function csv() {
 <template>
   <section class="panel scope">
     <div class="panel-head">
-      <h2><Activity />实时监测</h2>
+      <h2><Activity />{{ t('monitoring') }}</h2>
       <div class="tools">
         <label class="time-select">
-          <select v-model="seconds" aria-label="波形显示时长">
+          <select v-model="seconds" :aria-label="t('timeWindow')">
             <option v-for="s in [10, 30, 60]" :value="s" :key="s">{{ s }} s</option></select
           ><ChevronDown />
         </label>
         <button
           class="square"
           :disabled="!samples.length"
-          :title="frozen ? '继续显示' : '暂停显示'"
+          :title="t(frozen ? 'resume' : 'pause')"
           @click="frozen = frozen ? null : [...props.samples]"
         >
           <Play v-if="frozen" /><Pause v-else />
         </button>
-        <button class="square" :disabled="!samples.length" title="导出当前时间窗口 CSV" @click="csv">
+        <button class="square" :disabled="!samples.length" :title="t('exportCsv')" @click="csv">
           <Download />
         </button>
       </div>
     </div>
     <div class="meters">
-      <div v-for="(label, i) in ['输出电压', '输出电流', '输出功率']" :key="label">
+      <div v-for="(label, i) in [t('voltage'), t('current'), t('power')]" :key="i">
         <button
           v-if="i < 2"
           :class="['legend', { muted: !channels[i] }]"
           :aria-pressed="channels[i]"
-          :title="'显示或隐藏' + label + '曲线'"
+          :title="t('toggleTrace', { signal: label })"
           @click="channels[i] = !channels[i]"
         >
           <i :class="i === 0 ? 'orange' : 'blue'" />{{ label }}
@@ -100,8 +101,7 @@ function csv() {
                   selected.mw.toFixed(2),
                 ][i]
               : '—'
-          }}</strong
-          ><span>{{ ['V', 'mA', 'mW'][i] }}</span>
+          }}</strong><span>{{ ['V', 'mA', 'mW'][i] }}</span>
         </div>
       </div>
     </div>
@@ -136,9 +136,9 @@ function csv() {
           stroke-dasharray="3 3"
         />
       </svg>
-      <div v-if="!points.length" class="plot-empty"><ChartNoAxesCombined />等待设备数据</div>
+      <div v-if="!points.length" class="plot-empty"><ChartNoAxesCombined />{{ t('noSamples') }}</div>
       <div v-else-if="frozen || hover !== undefined" class="plot-note">
-        {{ frozen ? '已暂停显示 · ' : '' }}{{ selected?.uptime }} ms
+        {{ frozen ? t('paused') + ' · ' : '' }}{{ selected?.uptime }} ms
       </div>
       <div class="x-axis">
         <span v-for="i in 6" :key="i">{{ i === 6 ? '0 s' : '−' + ((6 - i) * seconds) / 5 + ' s' }}</span>
